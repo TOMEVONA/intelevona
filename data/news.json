@@ -1,6 +1,13 @@
 {
-  "updated": "2026-11-29T21:31:25.460Z",
+  "updated": "2026-12-01T03:40:25.705Z",
   "articles": [
+    {
+      "sourceId": "spacenews",
+      "title": "OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight",
+      "summary": "The Spanish company’s orbital transfer vehicle has reached a major operational and technological milestone: ten internally developed components and systems have been validated in orbit, while the platform has successfully",
+      "date": "2026-11-30",
+      "link": "https://spacenews.com/ossie-from-in-house-technology-to-orbital-operations-uarx-space-validates-ten-homegrown-technologies-on-its-maiden-flight/"
+    },
     {
       "sourceId": "spacenews",
       "title": "Governments Invest $71.8B in Space Defense as Militarization of Space Accelerates",
@@ -28,13 +35,6 @@
       "summary": "In this episode of Space Minds, SpaceNews’ Mike Gruss speaks with Jan Smolders, the chief commercial officer at Space Inventor. During a conversation at Space Tech Expo Europe, they discuss",
       "date": "2026-11-19",
       "link": "https://spacenews.com/the-sweet-spot-for-constellation-size/"
-    },
-    {
-      "sourceId": "spacenews",
-      "title": "Making the case for optical",
-      "summary": "In this episode of Space Minds, SpaceNews’ Mike Gruss speaks with Jean-François Morizur, the co-founder and CEO of Cailabs, at Space Tech Expo Europe. Morizur discusses the misconceptions with laser",
-      "date": "2026-11-19",
-      "link": "https://spacenews.com/making-the-case-for-optical/"
     },
     {
       "sourceId": "tectonic",
@@ -178,6 +178,13 @@
     },
     {
       "sourceId": "ussf",
+      "title": "CSO promotes Guardian Ethos at SSC all-call",
+      "summary": "During the session, CSO outlined his three primary Lines of Effort, discussed the service's fiscal year 2027 budget request and joint force integration, highlighted commitments to military families, and recognized six SSC members for their outstanding leadership.<br/> <img…",
+      "date": "2026-11-30",
+      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4660923/cso-promotes-guardian-ethos-at-ssc-all-call/"
+    },
+    {
+      "sourceId": "ussf",
       "title": "OTS graduates first all-Guardian squadron",
       "summary": "OTS at Maxwell AFB graduated the Wolfpack Squadron, marking the school's first squadron composed entirely of U.S. Space Force officer trainees.<br/> <img src='https://media.defense.gov/2026/Nov/20/2004037128/300/300/0/261012-F-CU756-1004.JPG' alt='Guardians walk in formation' />…",
       "date": "2026-11-23",
@@ -205,11 +212,25 @@
       "link": "https://www.spaceforce.mil/News/Article-Display/Article/4649749/guardian-week-to-build-readiness-connection-across-space-force/"
     },
     {
-      "sourceId": "ussf",
-      "title": "DAF Chaplain Corps designates new role to support Guardians",
-      "summary": "The DAF designated U.S. Air Force Chaplain (Brig. Gen.) David Kelley as the Chaplain of the Space Force to provide senior-level religious support advocacy for Guardians and their families.<br/> <img…",
-      "date": "2026-11-13",
-      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4648106/daf-chaplain-corps-designates-new-role-to-support-guardians/"
+      "sourceId": "dod",
+      "title": "Turkey Taking Key Role in Establishing NATO 3.0",
+      "summary": "Secretary of War Pete Hegseth held a bilateral discussion with Turkish Defense Minister Yaşar Güler at the Pentagon.",
+      "date": "2026-11-30",
+      "link": "https://www.war.gov/News/News-Stories/Article/Article/4661453/turkey-taking-key-role-in-establishing-nato-30/"
+    },
+    {
+      "sourceId": "dod",
+      "title": "War Department Leaders Aim to Improve Service Members' Quality of Life",
+      "summary": "Dakota Meyer, senior advisor to the secretary of war and leader of the Barracks Task Force, toured base housing and dining facilities at Fort Jackson in Columbia, S.C.",
+      "date": "2026-11-30",
+      "link": "https://www.war.gov/News/News-Stories/Article/Article/4661118/war-department-leaders-aim-to-improve-service-members-quality-of-life/"
+    },
+    {
+      "sourceId": "dod",
+      "title": "Centcom Forces Destroy Iranian Sea Drone in Strait of Hormuz",
+      "summary": "U.S. Central Command forces struck an Iranian unmanned surface vessel that was attempting to lay sea mines in the Strait of Hormuz.",
+      "date": "2026-11-30",
+      "link": "https://www.war.gov/News/News-Stories/Article/Article/4660964/centcom-forces-destroy-iranian-sea-drone-in-strait-of-hormuz/"
     },
     {
       "sourceId": "dod",
@@ -226,95 +247,74 @@
       "link": "https://www.war.gov/News/News-Stories/Article/Article/4660227/us-mexican-army-leaders-strengthen-bilateral-partnership/"
     },
     {
-      "sourceId": "dod",
-      "title": "Hegseth Directs Military Pay System Modernization Prioritizing Warfighters",
-      "summary": "Secretary of War Pete Hegseth announced a Warrior Pay Modernization initiative that will serve as a comprehensive transformation of military pay systems to ensure warfighters are paid first and errors are reduced.",
-      "date": "2026-11-25",
-      "link": "https://www.war.gov/News/News-Stories/Article/Article/4660118/hegseth-directs-military-pay-system-modernization-prioritizing-warfighters/"
-    },
-    {
-      "sourceId": "dod",
-      "title": "Fort Buchanan Brings Military Community Together for Thanksgiving",
-      "summary": "Military leaders at Fort Buchanan, Puerto Rico, served Thanksgiving lunch to service members and civilians, bringing the military community together and recognizing the sacrifices of those who serve and their families.",
-      "date": "2026-11-25",
-      "link": "https://www.war.gov/News/News-Stories/Article/Article/4659988/fort-buchanan-brings-military-community-together-for-thanksgiving/"
-    },
-    {
-      "sourceId": "dod",
-      "title": "Corps of Engineers Navigates Historic Archaeological Discoveries in Hungary",
-      "summary": "The U.S. Army Corps of Engineers, Europe District, began construction to increase the capacity of Kecskemét Air Base in Hungary, only to stumble upon archaeological sites across the footprint of the planned construction project.",
-      "date": "2026-11-24",
-      "link": "https://www.war.gov/News/News-Stories/Article/Article/4659247/corps-of-engineers-navigates-historic-archaeological-discoveries-in-hungary/"
+      "sourceId": "viasat",
+      "title": "MDA Space Closes Blue Canyon Technologies Acquisition",
+      "summary": "Canadian space company MDA Space closed its acquisition of Colorado-based Blue Canyon Technologies, which will now operate as MDA Space USA. The deal was announced in mid-June as a $620",
+      "date": "2026-11-30",
+      "link": "https://www.satellitetoday.com/finance/2026/11/30/mda-space-closes-blue-canyon-technologies-acquisition/"
     },
     {
       "sourceId": "viasat",
-      "title": "At NATO Edge, Alliance Leaders Say Speed of Tech Adoption is the New Measure of Power",
-      "summary": "IZMIR, Turky — Warfare in the present and future will be about who best uses and weaponizes AI and data as NATO nations gear up to a new reality. This",
-      "date": "2026-11-25",
-      "link": "https://www.satellitetoday.com/government-military/2026/11/25/at-nato-edge-alliance-leaders-say-speed-of-tech-adoption-is-the-new-measure-of-power/"
+      "title": "Isar Aerospace Targets Reusable Heavy-Lift Vehicle in 5 Years",
+      "summary": "German launcher Isar Aerospace plans to build a reusable, heavy-lift launch vehicle called Spectrum Super Heavy, targeting a first test flight within five years. Isar Aerospace had its first successful",
+      "date": "2026-11-30",
+      "link": "https://www.satellitetoday.com/launch/2026/11/30/isar-aerospace-targets-reusable-heavy-lift-vehicle-in-5-years/"
     },
     {
       "sourceId": "viasat",
-      "title": "Northwood Space Demonstrates Full-Duplex Contacts With Government Satellite For Space Force",
-      "summary": "Northwood Space said it has demonstrated full-duplex contacts with a government satellite in Geosynchronous Orbit (GEO) using a company-developed ground-based antenna, a key milestone for the company’s technology that showcased",
-      "date": "2026-11-25",
-      "link": "https://www.satellitetoday.com/technology/2026/11/25/northwood-space-demonstrates-full-duplex-contacts-with-government-satellite-for-space-force/"
+      "title": "ITU Calls for Spectrum Work to Support Lunar Missions",
+      "summary": "Member states of the International Telecommunication Union (ITU) adopted a resolution that strengthens its role in radiocommunications around the Moon and calls for spectrum work to support future lunar missions.",
+      "date": "2026-11-30",
+      "link": "https://www.satellitetoday.com/space-economy/2026/11/30/itu-calls-for-spectrum-work-to-support-lunar-missions/"
     },
     {
       "sourceId": "viasat",
-      "title": "EnduroSat Buys 2 Dedicated Launches from Blue Origin",
-      "summary": "Bulgarian satellite manufacturer EnduroSat signed a launch deal with Blue Origin for two dedicated launches on New Glenn, with the first mission targeted for 2029. EnduroSat said the missions will",
-      "date": "2026-11-25",
-      "link": "https://www.satellitetoday.com/launch/2026/11/25/endurosat-buys-2-dedicated-launches-from-blue-origin/"
+      "title": "Kepler Raises $430M for Space Data Relay Infrastructure",
+      "summary": "Kepler Communications raised $430 million in a Series D financing round as the company is commercially operating its optical data relay network constellation. Kepler plans to further expand its space",
+      "date": "2026-11-30",
+      "link": "https://www.satellitetoday.com/finance/2026/11/30/kepler-raises-430m-for-space-data-relay-infrastructure/"
     },
     {
       "sourceId": "viasat",
-      "title": "FCC Approves SpaceX’s 1-Million Satellite Orbital Data Center Constellation",
-      "summary": "The FCC granted SpaceX a sweeping approval for 1 million satellites to form an orbital data center constellation. Granting the approval on Nov. 25, the FCC said it enables SpaceX",
-      "date": "2026-11-25",
-      "link": "https://www.satellitetoday.com/connectivity/2026/11/25/fcc-approves-spacexs-1-million-satellite-orbital-data-center-constellation/"
-    },
-    {
-      "sourceId": "viasat",
-      "title": "BlackSky Acquires Data Fusion Company EpochGeo To Enhance Solutions",
-      "summary": "BlackSky Technology on Tuesday said it has acquired EpochGeo, a data science company whose artificial intelligence and machine learning (AI/ML) technology fuses multiple types of data sources in a deal",
-      "date": "2026-11-24",
-      "link": "https://www.satellitetoday.com/imagery-and-sensing/2026/11/24/blacksky-acquires-data-fusion-company-epochgeo-to-enhance-solutions/"
+      "title": "Beyond Capacity: How the Middle East Is Building Its Own Satcom Infrastructure",
+      "summary": "Historically, Middle East satellite communications followed a wholesale model: operators supplied capacity, service providers leased bandwidth, and users bought connectivity. Competition centered on footprint, availability, price, and service quality. That",
+      "date": "2026-11-30",
+      "link": "https://www.satellitetoday.com/opinion/2026/11/30/beyond-capacity-how-the-middle-east-is-building-its-own-satcom-infrastructure/"
     },
     {
       "sourceId": "spacecom",
-      "title": "Looking to explore our solar system for less? Save $39 on our best budget telescope for planet-spotting",
-      "summary": "Our expert ranks this Celestron StarSense Explorer LT 114AZ as the best budget telescope for observing our planetary neighbors and it's just $221 this Cyber Monday but you'll have to hurry.",
-      "date": "2026-11-29",
-      "link": "https://www.space.com/stargazing/skywatching-kit/looking-to-explore-our-solar-system-for-less-save-39-dollars-on-our-best-budget-telescope-for-planet-spotting"
+      "title": "Private Cygnus XL spacecraft delivering 11,000 pounds of cargo to the ISS early on Dec. 1: Watch it live",
+      "summary": "Northrop Grumman's robotic Cygnus XL freighter will arrive at the International Space Station early Tuesday morning (Dec. 1), and you can watch the rendezvous live.",
+      "date": "2026-11-30",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/northrop-grumman-cyngus-xl-25-arrive-iss"
     },
     {
       "sourceId": "spacecom",
-      "title": "The best telescopes we've ever tested on last-minute Cyber Monday deals",
-      "summary": "From investment telescopes that will last you years and are fully customizable to perfectly portable beginner telescopes, these are the best telescopes we've ever tested, now on offer over Black Friday and Cyber Monday",
-      "date": "2026-11-29",
-      "link": "https://www.space.com/entertainment/space-movies-shows/the-best-telescopes-weve-ever-tested-on-last-minute-cyber-monday-deals"
+      "title": "The Phantom Galaxy doubled its size in record time and, astronomers may finally know why",
+      "summary": "Scientists are reconstructing a cosmic crime scene to detect the fingerprints of a very unusual suspect: dark matter, the universe's most ubiquitous.",
+      "date": "2026-11-30",
+      "link": "https://www.space.com/astronomy/galaxies/the-phantom-galaxy-doubled-its-size-in-record-time-and-astronomers-may-finally-know-why"
     },
     {
       "sourceId": "spacecom",
-      "title": "This Disney+ deal is your chance to catch up on the MCU's wildest movies and shows ahead of Avengers: Doomsday",
-      "summary": "Could Avengers: Doomsday give us live-action Marvel Zombies? I'm hoping against hope and with this $4.99 Disney+ / Hulu Black Friday deal you can explore a whole multiverse of MCU weirdness.",
-      "date": "2026-11-29",
-      "link": "https://www.space.com/entertainment/space-movies-shows/this-disney-deal-is-your-chance-to-catch-up-on-the-mcus-wildest-movies-and-shows-ahead-of-avengers-doomsday"
+      "title": "Beginner binoculars are great for exploring the night sky for less — only hours left on these Cyber Monday deals",
+      "summary": "Cyber Monday binocular deals are now as low as under $30 on the models we've tested and rate highly.",
+      "date": "2026-11-30",
+      "link": "https://www.space.com/stargazing/skywatching-kit/beginner-binoculars-are-great-for-exploring-the-night-sky-for-less-only-hours-left-on-these-cyber-monday-deals"
     },
     {
       "sourceId": "spacecom",
-      "title": "Streaming price hikes are out of control. Watch more for less for longer with these five Black Friday streaming deals",
-      "summary": "From Alien and the Avengers through to Severance and Star Trek, these Black Friday streaming deals will protect you from next year's inevitable streaming price rises.",
-      "date": "2026-11-29",
-      "link": "https://www.space.com/entertainment/space-movies-shows/streaming-price-hikes-are-out-of-control-watch-more-for-less-for-longer-with-these-five-black-friday-streaming-deals"
+      "title": "\"Canon's finest ever technical achievement\" is a huge $899 off this Cyber Monday",
+      "summary": "The OG Canon EOS R5 is, insanely, $899 cheaper at Amazon this Cyber Monday and it's absolutely perfect for astrophotography and general shooting.",
+      "date": "2026-11-30",
+      "link": "https://www.space.com/stargazing/skywatching-kit/canons-finest-ever-technical-achievement-is-a-huge-usd899-off-this-cyber-monday"
     },
     {
       "sourceId": "spacecom",
-      "title": "On this day in space! Nov. 29, 1969: Australia launches its 1st spacecraft, the Weapons Research Establishment Satellite, on a Redstone rocket",
-      "summary": "On Nov. 29, 1969, the first Australian satellite launched. It was called the Weapons Research Establishment Satellite. Here's why it mattered.",
-      "date": "2026-11-29",
-      "link": "https://www.space.com/space-exploration/on-this-day-in-space-november-29-2026"
+      "title": "Could there be life on icy moons in our solar system like Europa?",
+      "summary": "Given the evidence pointing to a liquid ocean beneath Europa's ice, scientists wonder whether life might potentially thrive beneath the moon's icy shell.",
+      "date": "2026-11-30",
+      "link": "https://www.space.com/space-exploration/search-for-life/could-there-be-life-on-icy-moons-in-our-solar-system-like-europa"
     },
     {
       "sourceId": "rspace",
@@ -423,6 +423,27 @@
     },
     {
       "sourceId": "nasa",
+      "title": "Hubble Studies Galaxy Similar to Milky Way",
+      "summary": "A brilliant galaxy with a distinct galactic bar called NGC 4394 takes center stage in this NASA/ESA Hubble Space Telescope image released Nov. 24, 2026.",
+      "date": "2026-11-30",
+      "link": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/"
+    },
+    {
+      "sourceId": "nasa",
+      "title": "APOD: 2026 November 30 – Supermoon Before Star Cluster",
+      "summary": "APOD Science APOD APOD: 2026 November 30 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+      "date": "2026-11-30",
+      "link": "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/"
+    },
+    {
+      "sourceId": "nasa",
+      "title": "Alpenglow Bathes Himalayas in Gold",
+      "summary": "Low-angle sunlight illuminated the highest peaks while the surrounding valleys fell into shadow.",
+      "date": "2026-11-30",
+      "link": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/"
+    },
+    {
+      "sourceId": "nasa",
       "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
       "summary": "NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency’s Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman CRS-25.",
       "date": "2026-11-29",
@@ -434,27 +455,6 @@
       "summary": "APOD Science APOD APOD: 2026 November 29 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
       "date": "2026-11-29",
       "link": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/"
-    },
-    {
-      "sourceId": "nasa",
-      "title": "APOD: 2026 November 28 – Apollo 17 VIP Site Anaglyph",
-      "summary": "APOD Science APOD APOD: 2026 November 28 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
-      "date": "2026-11-28",
-      "link": "https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/"
-    },
-    {
-      "sourceId": "nasa",
-      "title": "Artemis III Astronaut Andre Douglas Visits VAB",
-      "summary": "NASA astronaut Andre Douglas, Artemis III mission specialist, stands inside an RS-25 engine test article during a visit to the Vehicle Assembly Building at NASA’s Kennedy Space Center in Florida on Tuesday, Nov. 17, 2026.",
-      "date": "2026-11-27",
-      "link": "https://www.nasa.gov/image-article/artemis-iii-astronaut-andre-douglas-visits-vab/"
-    },
-    {
-      "sourceId": "nasa",
-      "title": "NASA’s NG-25 Mission to Launch Pioneering Space Crops Research",
-      "summary": "NASA experiments, including a first-of-its-kind space crop production system, will travel to the International Space Station aboard Northrop Grumman’s 25th Commercial Resupply Services mission for the agency.",
-      "date": "2026-11-27",
-      "link": "https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/"
     }
   ]
 }
