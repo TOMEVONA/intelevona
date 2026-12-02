@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-01T04:22:24.540Z",
+  "updated": "2026-12-02T11:39:38.619Z",
   "articles": [
+    {
+      "sourceId": "spacenews",
+      "title": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit",
+      "summary": "TURIN, Italy — Tyvak International has successfully completed LIDE (LIve DEmonstration), a nanosatellite mission that demonstrated two-way 5G communications between ground terminals through a satellite in low Earth orbit (LEO).",
+      "date": "2026-12-02",
+      "link": "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/"
+    },
+    {
+      "sourceId": "spacenews",
+      "title": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists",
+      "summary": "A buyer may spot a supplier’s name on a space-industry exhibitor list, open its homepage on a phone and later search for the company. Osom Studio measured what that buyer",
+      "date": "2026-12-01",
+      "link": "https://spacenews.com/what-buyers-see-on-a-phone-a-study-of-2593-company-websites-from-space-industry-exhibitor-and-member-lists/"
+    },
+    {
+      "sourceId": "spacenews",
+      "title": "Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering",
+      "summary": "LOS ANGELES, Tuesday, Dec 1st, 2026 – Proteus Space today announced that Lockheed Martin Ventures has invested in the Company to support digital transformation of rapid custom spacecraft engineering. Proteus",
+      "date": "2026-12-01",
+      "link": "https://spacenews.com/lockheed-martin-ventures-invests-in-proteus-space-to-advance-ai-enabled-autonomous-engineering/"
+    },
     {
       "sourceId": "spacenews",
       "title": "OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight",
@@ -14,27 +35,6 @@
       "summary": "Paris, France | November 2026 — Novaspace’s Space Defense & Security, 2nd Edition finds that governments invested approximately $71.8 billion in space defense and security activities globally in 2025, reflecting",
       "date": "2026-11-27",
       "link": "https://spacenews.com/governments-invest-71-8b-in-space-defense-as-militarization-of-space-accelerates/"
-    },
-    {
-      "sourceId": "spacenews",
-      "title": "The ‘bare-knuckled’ future of life in space with Tim Marshall",
-      "summary": "In this episode, Mike Gruss speaks with journalist and best-selling author Tim Marshall. They discuss how the war in Ukraine represented a wakeup call for how Europe and the United",
-      "date": "2026-11-26",
-      "link": "https://spacenews.com/the-bare-knuckled-future-of-life-in-space-with-tim-marshall/"
-    },
-    {
-      "sourceId": "spacenews",
-      "title": "Simera Sense, Spacemanic, Zaitra and World from Space Join Forces on an End-to-End Dual-Use Mission Solution",
-      "summary": "Bremen, 18 November 2026 – Simera Sense, Spacemanic, Zaitra and World from Space have signed a Memorandum of Understanding in Bremen to cooperate on a complete mission solution built around",
-      "date": "2026-11-24",
-      "link": "https://spacenews.com/simera-sense-spacemanic-zaitra-and-world-from-space-join-forces-on-an-end-to-end-dual-use-mission-solution/"
-    },
-    {
-      "sourceId": "spacenews",
-      "title": "The sweet spot for constellation size",
-      "summary": "In this episode of Space Minds, SpaceNews’ Mike Gruss speaks with Jan Smolders, the chief commercial officer at Space Inventor. During a conversation at Space Tech Expo Europe, they discuss",
-      "date": "2026-11-19",
-      "link": "https://spacenews.com/the-sweet-spot-for-constellation-size/"
     },
     {
       "sourceId": "tectonic",
@@ -213,6 +213,20 @@
     },
     {
       "sourceId": "dod",
+      "title": "Army Helicopter Crews Conduct Live-Fire Training in Japan",
+      "summary": "Soldiers assigned to 2nd Assault Helicopter Battalion, 2nd Combat Aviation Brigade, 2nd Infantry Division, conducted Table IX aerial gunnery qualification training in Japan.",
+      "date": "2026-12-01",
+      "link": "https://www.war.gov/News/News-Stories/Article/Article/4662078/army-helicopter-crews-conduct-live-fire-training-in-japan/"
+    },
+    {
+      "sourceId": "dod",
+      "title": "Barracks Task Force Visits Alaskan Installation",
+      "summary": "Airmen and soldiers at Joint Base Elmendorf-Richardson, Alaska, recently shared perspectives on enlisted housing with Dakota Meyer, senior advisor to the secretary of war and leader of the Barracks Task Force.",
+      "date": "2026-12-01",
+      "link": "https://www.war.gov/News/News-Stories/Article/Article/4661971/barracks-task-force-visits-alaskan-installation/"
+    },
+    {
+      "sourceId": "dod",
       "title": "Turkey Taking Key Role in Establishing NATO 3.0",
       "summary": "Secretary of War Pete Hegseth held a bilateral discussion with Turkish Defense Minister Yaşar Güler at the Pentagon.",
       "date": "2026-11-30",
@@ -233,88 +247,74 @@
       "link": "https://www.war.gov/News/News-Stories/Article/Article/4660964/centcom-forces-destroy-iranian-sea-drone-in-strait-of-hormuz/"
     },
     {
-      "sourceId": "dod",
-      "title": "Hegseth Extends Thanksgiving Greetings to Troops Deployed at Home, Abroad",
-      "summary": "Secretary of War Pete Hegseth made a series of video morale calls from the Pentagon to service members, thanking the troops for their service and wishing them a happy Thanksgiving.",
-      "date": "2026-11-26",
-      "link": "https://www.war.gov/News/News-Stories/Article/Article/4659678/hegseth-extends-thanksgiving-greetings-to-troops-deployed-at-home-abroad/"
-    },
-    {
-      "sourceId": "dod",
-      "title": "U.S., Mexican Army Leaders Strengthen Bilateral Partnership",
-      "summary": "U.S. and Mexican army leaders met in Mexico City and finalized a plan to expand joint training, improve information sharing and strengthen border security cooperation through fiscal year 2027.",
-      "date": "2026-11-25",
-      "link": "https://www.war.gov/News/News-Stories/Article/Article/4660227/us-mexican-army-leaders-strengthen-bilateral-partnership/"
+      "sourceId": "viasat",
+      "title": "Azercosmos Signs MoU with Baltic University Vilnius Tech",
+      "summary": "Azercosmos is looking to enhance its space capabilities thanks to a new internationally-focused MoU. It has signed an MoU with Lithuania’s Vilnius Gediminas Technical University (Vilnius Tech) to strengthen cooperation",
+      "date": "2026-12-01",
+      "link": "https://www.satellitetoday.com/people/2026/12/01/azercosmos-signs-mou-with-baltic-university-vilnius-tech/"
     },
     {
       "sourceId": "viasat",
-      "title": "MDA Space Closes Blue Canyon Technologies Acquisition",
-      "summary": "Canadian space company MDA Space closed its acquisition of Colorado-based Blue Canyon Technologies, which will now operate as MDA Space USA. The deal was announced in mid-June as a $620",
-      "date": "2026-11-30",
-      "link": "https://www.satellitetoday.com/finance/2026/11/30/mda-space-closes-blue-canyon-technologies-acquisition/"
+      "title": "NRO Adds BlackSky Gen-3 Assured Access to EOCL Contract",
+      "summary": "The National Reconnaissance Office (NRO) awarded BlackSky a one-year renewal to its Electro-Optical Commercial Layer (EOCL) contract, including adding an assured access service with BlackSky’s Gen-3 satellites. BlackSky said the",
+      "date": "2026-12-01",
+      "link": "https://www.satellitetoday.com/government-military/2026/12/01/nro-adds-blacksky-gen-3-assured-access-to-eocl-contract/"
     },
     {
       "sourceId": "viasat",
-      "title": "Isar Aerospace Targets Reusable Heavy-Lift Vehicle in 5 Years",
-      "summary": "German launcher Isar Aerospace plans to build a reusable, heavy-lift launch vehicle called Spectrum Super Heavy, targeting a first test flight within five years. Isar Aerospace had its first successful",
-      "date": "2026-11-30",
-      "link": "https://www.satellitetoday.com/launch/2026/11/30/isar-aerospace-targets-reusable-heavy-lift-vehicle-in-5-years/"
+      "title": "Nvidia Debuts Computing Platform for Space, Working With SpaceX",
+      "summary": "Nvidia has redesigned its Vera Rubin AI computing platform for the space environment through a codesign with SpaceX. On Tuesday, Nvidia unveiled the Kyber Galaxy, which is a Vera Rubin NVL72,",
+      "date": "2026-12-01",
+      "link": "https://www.satellitetoday.com/technology/2026/12/01/nvidia-debuts-computing-platform-for-space-working-with-spacex/"
     },
     {
       "sourceId": "viasat",
-      "title": "ITU Calls for Spectrum Work to Support Lunar Missions",
-      "summary": "Member states of the International Telecommunication Union (ITU) adopted a resolution that strengthens its role in radiocommunications around the Moon and calls for spectrum work to support future lunar missions.",
-      "date": "2026-11-30",
-      "link": "https://www.satellitetoday.com/space-economy/2026/11/30/itu-calls-for-spectrum-work-to-support-lunar-missions/"
+      "title": "SIA President Tom Stroup Talks Midterm Impact on Satellite Priorities in Video Interview",
+      "summary": "With leadership in Congress set to change in the New Year after the midterm elections, the space and satellite industry will have to adjust to changing priorities and potential funding",
+      "date": "2026-12-01",
+      "link": "https://www.satellitetoday.com/video/2026/12/01/sia-president-tom-stroup-talks-midterm-impact-on-satellite-priorities-in-video-interview/"
     },
     {
       "sourceId": "viasat",
-      "title": "Kepler Raises $430M for Space Data Relay Infrastructure",
-      "summary": "Kepler Communications raised $430 million in a Series D financing round as the company is commercially operating its optical data relay network constellation. Kepler plans to further expand its space",
-      "date": "2026-11-30",
-      "link": "https://www.satellitetoday.com/finance/2026/11/30/kepler-raises-430m-for-space-data-relay-infrastructure/"
-    },
-    {
-      "sourceId": "viasat",
-      "title": "Beyond Capacity: How the Middle East Is Building Its Own Satcom Infrastructure",
-      "summary": "Historically, Middle East satellite communications followed a wholesale model: operators supplied capacity, service providers leased bandwidth, and users bought connectivity. Competition centered on footprint, availability, price, and service quality. That",
-      "date": "2026-11-30",
-      "link": "https://www.satellitetoday.com/opinion/2026/11/30/beyond-capacity-how-the-middle-east-is-building-its-own-satcom-infrastructure/"
+      "title": "The 2026 Via Satellite Wrapped is Here!",
+      "summary": "The year is quickly coming to an end, and we are so excited to look back on it with you. We turned 40, and you were right there with",
+      "date": "2026-12-01",
+      "link": "https://www.satellitetoday.com/video/2026/12/01/the-2026-via-satellite-wrapped-is-here/"
     },
     {
       "sourceId": "spacecom",
-      "title": "Private Cygnus XL spacecraft delivering 11,000 pounds of cargo to the ISS early on Dec. 1: Watch it live",
-      "summary": "Northrop Grumman's robotic Cygnus XL freighter will arrive at the International Space Station early Tuesday morning (Dec. 1), and you can watch the rendezvous live.",
-      "date": "2026-11-30",
-      "link": "https://www.space.com/space-exploration/launches-spacecraft/northrop-grumman-cyngus-xl-25-arrive-iss"
+      "title": "China just tested a mysterious satellite-smashing weapon in Earth orbit: report",
+      "summary": "China tried out a new space weapon high above Earth in in October, according to Reuters. Details about the weapon and the test are scarce at the moment.",
+      "date": "2026-12-02",
+      "link": "https://www.space.com/space-exploration/satellites/china-just-tested-a-mysterious-satellite-smashing-weapon-in-earth-orbit-report"
     },
     {
       "sourceId": "spacecom",
-      "title": "The Phantom Galaxy doubled its size in record time and, astronomers may finally know why",
-      "summary": "Scientists are reconstructing a cosmic crime scene to detect the fingerprints of a very unusual suspect: dark matter, the universe's most ubiquitous.",
-      "date": "2026-11-30",
-      "link": "https://www.space.com/astronomy/galaxies/the-phantom-galaxy-doubled-its-size-in-record-time-and-astronomers-may-finally-know-why"
+      "title": "Watch live: Europe unveils Gaia space telescope's largest 'goldmine of cosmic data' today",
+      "summary": "While the European Space Agency's Gaia star-mapping mission ceased in 2025, science continues with its largest-ever science release on Dec. 2.",
+      "date": "2026-12-02",
+      "link": "https://www.space.com/astronomy/watch-live-europe-unveils-gaia-space-telescopes-largest-goldmine-of-cosmic-data-today"
     },
     {
       "sourceId": "spacecom",
-      "title": "Beginner binoculars are great for exploring the night sky for less — only hours left on these Cyber Monday deals",
-      "summary": "Cyber Monday binocular deals are now as low as under $30 on the models we've tested and rate highly.",
-      "date": "2026-11-30",
-      "link": "https://www.space.com/stargazing/skywatching-kit/beginner-binoculars-are-great-for-exploring-the-night-sky-for-less-only-hours-left-on-these-cyber-monday-deals"
+      "title": "Robert Pattinson is the new James Bond, and we think it's high time that 007 went back to space with a 'Moonraker' reboot",
+      "summary": "The name's Raker. Moonraker.",
+      "date": "2026-12-01",
+      "link": "https://www.space.com/entertainment/space-movies-shows/robert-pattinson-is-the-new-james-bond-and-we-think-its-high-time-that-007-went-back-to-space-with-a-moonraker-reboot"
     },
     {
       "sourceId": "spacecom",
-      "title": "\"Canon's finest ever technical achievement\" is a huge $899 off this Cyber Monday",
-      "summary": "The OG Canon EOS R5 is, insanely, $899 cheaper at Amazon this Cyber Monday and it's absolutely perfect for astrophotography and general shooting.",
-      "date": "2026-11-30",
-      "link": "https://www.space.com/stargazing/skywatching-kit/canons-finest-ever-technical-achievement-is-a-huge-usd899-off-this-cyber-monday"
+      "title": "The heart of Starmind: NVIDIA announces new computing platform for SpaceX AI satellites",
+      "summary": "NVIDIA just unveiled a new orbital-compute platform, which will be integrated into SpaceX's Starmind satellites and, potentially, other AI spacecraft as well.",
+      "date": "2026-12-01",
+      "link": "https://www.space.com/space-exploration/satellites/the-heart-of-starmind-nvidia-announces-new-computing-platform-for-spacex-ai-satellites"
     },
     {
       "sourceId": "spacecom",
-      "title": "Could there be life on icy moons in our solar system like Europa?",
-      "summary": "Given the evidence pointing to a liquid ocean beneath Europa's ice, scientists wonder whether life might potentially thrive beneath the moon's icy shell.",
-      "date": "2026-11-30",
-      "link": "https://www.space.com/space-exploration/search-for-life/could-there-be-life-on-icy-moons-in-our-solar-system-like-europa"
+      "title": "Meet Spectrum Super Heavy: Isar Aerospace announces powerful new reusable rocket",
+      "summary": "The German company Isar Aerospace announced on Nov. 30 that it's developing a partially reusable heavy-lift rocket called Spectrum Super Heavy, which it expects to start flying within five years.",
+      "date": "2026-12-01",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/meet-spectrum-super-heavy-isar-aerospace-announces-powerful-new-reusable-rocket"
     },
     {
       "sourceId": "rspace",
@@ -423,38 +423,38 @@
     },
     {
       "sourceId": "nasa",
-      "title": "Hubble Studies Galaxy Similar to Milky Way",
-      "summary": "A brilliant galaxy with a distinct galactic bar called NGC 4394 takes center stage in this NASA/ESA Hubble Space Telescope image released Nov. 24, 2026.",
-      "date": "2026-11-30",
-      "link": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/"
+      "title": "APOD: 2026 December 2 – The Curious Case of Abell 35",
+      "summary": "APOD Science APOD APOD: 2026 December 2 – The… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+      "date": "2026-12-02",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35/"
     },
     {
       "sourceId": "nasa",
-      "title": "APOD: 2026 November 30 – Supermoon Before Star Cluster",
-      "summary": "APOD Science APOD APOD: 2026 November 30 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
-      "date": "2026-11-30",
-      "link": "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/"
+      "title": "Shades of Autumn and Winter in Japan",
+      "summary": "Early-season snowfall topped mountains whose slopes were still tinged with fall color.",
+      "date": "2026-12-02",
+      "link": "https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/"
     },
     {
       "sourceId": "nasa",
-      "title": "Alpenglow Bathes Himalayas in Gold",
-      "summary": "Low-angle sunlight illuminated the highest peaks while the surrounding valleys fell into shadow.",
-      "date": "2026-11-30",
-      "link": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/"
+      "title": "NASA Launches Foundation Model to Support Medical Research",
+      "summary": "Scientists at NASA have created BridgeRNA, an open-source machine learning model trained on biological data, opening the door for studies that could improve health outcomes in space and on Earth.",
+      "date": "2026-12-01",
+      "link": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/"
     },
     {
       "sourceId": "nasa",
-      "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
-      "summary": "NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency’s Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman CRS-25.",
-      "date": "2026-11-29",
-      "link": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/"
+      "title": "What’s Up: December 2026 Skywatching Tips from NASA",
+      "summary": "A Spacecraft Visit, a Meteor Shower, and a Supermoon Europa Clipper swings past Earth, the Geminids meteor shower peaks under dark skies, and a supermoon closes out the year.",
+      "date": "2026-12-01",
+      "link": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/"
     },
     {
       "sourceId": "nasa",
-      "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
-      "summary": "APOD Science APOD APOD: 2026 November 29 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
-      "date": "2026-11-29",
-      "link": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/"
+      "title": "Hubble Spots Sea of Stars",
+      "summary": "An expanse of stars gleams in a rainbow of colors in this Nov. 25, 2026, image from NASA’s Hubble Space Telescope. This image, along with two others, focuses on an area of sky toward the galactic bulge, a densely packed, spherical region of stars that surrounds the center of a…",
+      "date": "2026-12-01",
+      "link": "https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/"
     }
   ]
 }
