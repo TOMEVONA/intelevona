@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-02T12:09:45.286Z",
+  "updated": "2026-12-03T15:43:42.256Z",
   "articles": [
+    {
+      "sourceId": "spacenews",
+      "title": "Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy",
+      "summary": "IRVINE, Calif. — Terran Orbital announced that its subsidiary, Tyvak International, has supported MapSat with the installation of new S-band and X-band antenna, expanding the capacity of the Terran Orbital",
+      "date": "2026-12-03",
+      "link": "https://spacenews.com/terran-orbital-expands-ground-network-with-new-s-and-x-band-antenna-in-italy/"
+    },
+    {
+      "sourceId": "spacenews",
+      "title": "Basalt Space: Why we’re here.",
+      "summary": "Bringing scalable space to market. It’s been an exciting year for space. Basalt saw this excitement years ago. Founded in 2023, our mission at Basalt is to develop Constellations as",
+      "date": "2026-12-02",
+      "link": "https://spacenews.com/basalt-space-why-were-here/"
+    },
     {
       "sourceId": "spacenews",
       "title": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit",
@@ -21,20 +35,6 @@
       "summary": "LOS ANGELES, Tuesday, Dec 1st, 2026 – Proteus Space today announced that Lockheed Martin Ventures has invested in the Company to support digital transformation of rapid custom spacecraft engineering. Proteus",
       "date": "2026-12-01",
       "link": "https://spacenews.com/lockheed-martin-ventures-invests-in-proteus-space-to-advance-ai-enabled-autonomous-engineering/"
-    },
-    {
-      "sourceId": "spacenews",
-      "title": "OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight",
-      "summary": "The Spanish company’s orbital transfer vehicle has reached a major operational and technological milestone: ten internally developed components and systems have been validated in orbit, while the platform has successfully",
-      "date": "2026-11-30",
-      "link": "https://spacenews.com/ossie-from-in-house-technology-to-orbital-operations-uarx-space-validates-ten-homegrown-technologies-on-its-maiden-flight/"
-    },
-    {
-      "sourceId": "spacenews",
-      "title": "Governments Invest $71.8B in Space Defense as Militarization of Space Accelerates",
-      "summary": "Paris, France | November 2026 — Novaspace’s Space Defense & Security, 2nd Edition finds that governments invested approximately $71.8 billion in space defense and security activities globally in 2025, reflecting",
-      "date": "2026-11-27",
-      "link": "https://spacenews.com/governments-invest-71-8b-in-space-defense-as-militarization-of-space-accelerates/"
     },
     {
       "sourceId": "tectonic",
@@ -178,6 +178,27 @@
     },
     {
       "sourceId": "ussf",
+      "title": "Space Force Fully Qualified Enlisted Promotion System takes effect in January",
+      "summary": "The U.S. Space Force will replace its competitive promotion board for sergeant with the Fully Qualified Enlisted Promotion System, effective Jan. 1, 2027, with the first promotions under the new system taking place Feb.",
+      "date": "2026-12-02",
+      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4662764/space-force-fully-qualified-enlisted-promotion-system-takes-effect-in-january/"
+    },
+    {
+      "sourceId": "ussf",
+      "title": "DAF launches Modern Mobile Work initiative",
+      "summary": "The DAF launched the Modern Mobile Work initiative to provide Airmen, Guardians and civilian employees secure access to Microsoft 365 applications on eligible personal devices.<br/>",
+      "date": "2026-12-02",
+      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4662059/daf-launches-modern-mobile-work-initiative/"
+    },
+    {
+      "sourceId": "ussf",
+      "title": "DAF publishes updated sexual assault prevention and response program instruction, enhancing victim support and independent oversight",
+      "summary": "The Department of the Air Force published DAFI 90-6001, consolidating statutory mandates and Department of War policy to transition installation sexual assault response coordinators to command-level oversight while expanding reporting avenues, recovery care and advocacy services…",
+      "date": "2026-12-02",
+      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4661438/daf-publishes-updated-sexual-assault-prevention-and-response-program-instructio/"
+    },
+    {
+      "sourceId": "ussf",
       "title": "CSO promotes Guardian Ethos at SSC all-call",
       "summary": "During the session, CSO outlined his three primary Lines of Effort, discussed the service's fiscal year 2027 budget request and joint force integration, highlighted commitments to military families, and recognized six SSC members for their outstanding leadership.<br/> <img…",
       "date": "2026-11-30",
@@ -191,25 +212,25 @@
       "link": "https://www.spaceforce.mil/News/Article-Display/Article/4658301/ots-graduates-first-all-guardian-squadron/"
     },
     {
-      "sourceId": "ussf",
-      "title": "DAF fast-tracks Space Data Network to secure Joint Force connectivity",
-      "summary": "Scheduled to deliver regional capability this year and global coverage next year, the government-owned system will provide persistent, high-speed mesh network connectivity for U.S.",
-      "date": "2026-11-21",
-      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4657839/daf-fast-tracks-space-data-network-to-secure-joint-force-connectivity/"
+      "sourceId": "dod",
+      "title": "Pentagon Celebrates Second Annual Christmas Tree Lighting Ceremony",
+      "summary": "Secretary of War Pete Hegseth and his family illuminated the Pentagon Christmas tree and, along with hundreds gathered in the Pentagon courtyard, welcomed Santa Claus and some holiday cheer.",
+      "date": "2026-12-03",
+      "link": "https://www.war.gov/News/News-Stories/Article/Article/4663350/pentagon-celebrates-second-annual-christmas-tree-lighting-ceremony/"
     },
     {
-      "sourceId": "ussf",
-      "title": "Vice Chief of Space Operations visits Thomas Jefferson High School for Guardian Spark outreach",
-      "summary": "Guardian Spark is a U.S. Space Force outreach program that connects Guardians with students in grades 3 through 12 and introduces them to the service’s mission, personnel and career opportunities.<br/> <img…",
-      "date": "2026-11-20",
-      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4656331/vice-chief-of-space-operations-visits-thomas-jefferson-high-school-for-guardian/"
+      "sourceId": "dod",
+      "title": "Recruiting Community's Top Performers Recognized at Pentagon",
+      "summary": "For the second year in a row, top recruiters from across the War Department were recognized by department leaders at the Pentagon.",
+      "date": "2026-12-02",
+      "link": "https://www.war.gov/News/News-Stories/Article/Article/4663196/recruiting-communitys-top-performers-recognized-at-pentagon/"
     },
     {
-      "sourceId": "ussf",
-      "title": "Guardian Week to build readiness, connection across Space Force",
-      "summary": "Through competition, professional development and family-focused events, participants will explore their roles in the Space Force mission and strengthen relationships across the service.<br/> <img…",
-      "date": "2026-11-17",
-      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4649749/guardian-week-to-build-readiness-connection-across-space-force/"
+      "sourceId": "dod",
+      "title": "Allied Maintenance Team Successfully Completes Submarine Maintenance Period",
+      "summary": "The fast-attack submarine USS Colorado successfully completed a scheduled, monthlong maintenance and repair period in Western Australia as part of an enhanced security partnership between the U.S. , U.K., and Australia.",
+      "date": "2026-12-02",
+      "link": "https://www.war.gov/News/News-Stories/Article/Article/4662837/allied-maintenance-team-successfully-completes-submarine-maintenance-period/"
     },
     {
       "sourceId": "dod",
@@ -226,95 +247,74 @@
       "link": "https://www.war.gov/News/News-Stories/Article/Article/4661971/barracks-task-force-visits-alaskan-installation/"
     },
     {
-      "sourceId": "dod",
-      "title": "Turkey Taking Key Role in Establishing NATO 3.0",
-      "summary": "Secretary of War Pete Hegseth held a bilateral discussion with Turkish Defense Minister Yaşar Güler at the Pentagon.",
-      "date": "2026-11-30",
-      "link": "https://www.war.gov/News/News-Stories/Article/Article/4661453/turkey-taking-key-role-in-establishing-nato-30/"
-    },
-    {
-      "sourceId": "dod",
-      "title": "War Department Leaders Aim to Improve Service Members' Quality of Life",
-      "summary": "Dakota Meyer, senior advisor to the secretary of war and leader of the Barracks Task Force, toured base housing and dining facilities at Fort Jackson in Columbia, S.C.",
-      "date": "2026-11-30",
-      "link": "https://www.war.gov/News/News-Stories/Article/Article/4661118/war-department-leaders-aim-to-improve-service-members-quality-of-life/"
-    },
-    {
-      "sourceId": "dod",
-      "title": "Centcom Forces Destroy Iranian Sea Drone in Strait of Hormuz",
-      "summary": "U.S. Central Command forces struck an Iranian unmanned surface vessel that was attempting to lay sea mines in the Strait of Hormuz.",
-      "date": "2026-11-30",
-      "link": "https://www.war.gov/News/News-Stories/Article/Article/4660964/centcom-forces-destroy-iranian-sea-drone-in-strait-of-hormuz/"
-    },
-    {
       "sourceId": "viasat",
-      "title": "Azercosmos Signs MoU with Baltic University Vilnius Tech",
-      "summary": "Azercosmos is looking to enhance its space capabilities thanks to a new internationally-focused MoU. It has signed an MoU with Lithuania’s Vilnius Gediminas Technical University (Vilnius Tech) to strengthen cooperation",
-      "date": "2026-12-01",
-      "link": "https://www.satellitetoday.com/people/2026/12/01/azercosmos-signs-mou-with-baltic-university-vilnius-tech/"
-    },
-    {
-      "sourceId": "viasat",
-      "title": "NRO Adds BlackSky Gen-3 Assured Access to EOCL Contract",
-      "summary": "The National Reconnaissance Office (NRO) awarded BlackSky a one-year renewal to its Electro-Optical Commercial Layer (EOCL) contract, including adding an assured access service with BlackSky’s Gen-3 satellites. BlackSky said the",
-      "date": "2026-12-01",
-      "link": "https://www.satellitetoday.com/government-military/2026/12/01/nro-adds-blacksky-gen-3-assured-access-to-eocl-contract/"
-    },
-    {
-      "sourceId": "viasat",
-      "title": "Nvidia Debuts Computing Platform for Space, Working With SpaceX",
-      "summary": "Nvidia has redesigned its Vera Rubin AI computing platform for the space environment through a codesign with SpaceX. On Tuesday, Nvidia unveiled the Kyber Galaxy, which is a Vera Rubin NVL72,",
-      "date": "2026-12-01",
-      "link": "https://www.satellitetoday.com/technology/2026/12/01/nvidia-debuts-computing-platform-for-space-working-with-spacex/"
-    },
-    {
-      "sourceId": "viasat",
-      "title": "SIA President Tom Stroup Talks Midterm Impact on Satellite Priorities in Video Interview",
-      "summary": "With leadership in Congress set to change in the New Year after the midterm elections, the space and satellite industry will have to adjust to changing priorities and potential funding",
-      "date": "2026-12-01",
-      "link": "https://www.satellitetoday.com/video/2026/12/01/sia-president-tom-stroup-talks-midterm-impact-on-satellite-priorities-in-video-interview/"
-    },
-    {
-      "sourceId": "viasat",
-      "title": "The 2026 Via Satellite Wrapped is Here!",
-      "summary": "The year is quickly coming to an end, and we are so excited to look back on it with you. We turned 40, and you were right there with",
-      "date": "2026-12-01",
-      "link": "https://www.satellitetoday.com/video/2026/12/01/the-2026-via-satellite-wrapped-is-here/"
-    },
-    {
-      "sourceId": "spacecom",
-      "title": "China just tested a mysterious satellite-smashing weapon in Earth orbit: report",
-      "summary": "China tried out a new space weapon high above Earth in in October, according to Reuters. Details about the weapon and the test are scarce at the moment.",
+      "title": "SatPort Continues Acquisitions With Pivotel Australian Teleport",
+      "summary": "SatPort is continuing its teleport acquisitions, announcing a deal Wednesday to acquire a teleport owned by Australian telecommunications company Pivotel. The teleport, located in Dubbo, New South Wales, has been",
       "date": "2026-12-02",
-      "link": "https://www.space.com/space-exploration/satellites/china-just-tested-a-mysterious-satellite-smashing-weapon-in-earth-orbit-report"
+      "link": "https://www.satellitetoday.com/technology/2026/12/02/satport-continues-acquisitions-with-pivotel-australian-teleport/"
     },
     {
-      "sourceId": "spacecom",
-      "title": "Watch live: Europe unveils Gaia space telescope's largest 'goldmine of cosmic data' today",
-      "summary": "While the European Space Agency's Gaia star-mapping mission ceased in 2025, science continues with its largest-ever science release on Dec. 2.",
+      "sourceId": "viasat",
+      "title": "Allegiant Selects Amazon Leo as Airlines’ First IFC Provider",
+      "summary": "Amazon Leo has signed a new deal in the aviation market and will be the first in-flight connectivity partner for the combined Allegiant and Sun Country fleet. The service is",
       "date": "2026-12-02",
-      "link": "https://www.space.com/astronomy/watch-live-europe-unveils-gaia-space-telescopes-largest-goldmine-of-cosmic-data-today"
+      "link": "https://www.satellitetoday.com/mobility/2026/12/02/allegiant-selects-amazon-leo-as-airlines-first-ifc-provider/"
+    },
+    {
+      "sourceId": "viasat",
+      "title": "Space Force Awards KMI Space a $34M STRATFI for Maneuverable Spacecraft",
+      "summary": "The U.S. Space Force has awarded KMI Space a $34 million contract to design and operate a maneuverable spacecraft for on-orbit logistics demonstrations, including relocating satellites in orbit. KMI stated",
+      "date": "2026-12-02",
+      "link": "https://www.satellitetoday.com/government-military/2026/12/02/space-force-awards-kmi-space-a-34m-stratfi-for-maneuverable-spacecraft/"
+    },
+    {
+      "sourceId": "viasat",
+      "title": "Cisco to Work With Thales in Major European Space Compute Deal",
+      "summary": "In a major space infrastructure announcement in Europe, Cisco and Thales Alenia Space will develop what they claim is Europe’s first secure, resilient and energy efficient space computing infrastructure. The",
+      "date": "2026-12-02",
+      "link": "https://www.satellitetoday.com/technology/2026/12/02/cisco-to-work-with-thales-in-major-european-space-compute-deal/"
+    },
+    {
+      "sourceId": "viasat",
+      "title": "Contested Skies: The Push to Build Drone Satcom for a New Era of Conflict",
+      "summary": "Drones are increasingly mission-critical to military operations, and the satellite links that connect them are now a point of vulnerability. In October, Ukrainian officials reported speed restrictions on SpaceX’s Starshield",
+      "date": "2026-12-02",
+      "link": "https://www.satellitetoday.com/technology/2026/12/02/contested-skies-the-push-to-build-drone-satcom-for-a-new-era-of-conflict/"
     },
     {
       "sourceId": "spacecom",
-      "title": "Robert Pattinson is the new James Bond, and we think it's high time that 007 went back to space with a 'Moonraker' reboot",
-      "summary": "The name's Raker. Moonraker.",
-      "date": "2026-12-01",
-      "link": "https://www.space.com/entertainment/space-movies-shows/robert-pattinson-is-the-new-james-bond-and-we-think-its-high-time-that-007-went-back-to-space-with-a-moonraker-reboot"
+      "title": "Robotic arm snags cargo spacecraft high above Earth | Space photo of the day for Dec. 3, 2026",
+      "summary": "Hanging in the balance between Earth and the final frontier, astronauts watch the complicated dance of a spacecraft arriving at the International Space Station.",
+      "date": "2026-12-03",
+      "link": "https://www.space.com/space-exploration/international-space-station/robotic-arm-snags-cargo-spacecraft-high-above-earth-space-photo-of-the-day-for-dec-3-2026"
     },
     {
       "sourceId": "spacecom",
-      "title": "The heart of Starmind: NVIDIA announces new computing platform for SpaceX AI satellites",
-      "summary": "NVIDIA just unveiled a new orbital-compute platform, which will be integrated into SpaceX's Starmind satellites and, potentially, other AI spacecraft as well.",
-      "date": "2026-12-01",
-      "link": "https://www.space.com/space-exploration/satellites/the-heart-of-starmind-nvidia-announces-new-computing-platform-for-spacex-ai-satellites"
+      "title": "Russia tells the UN it will no longer report its military satellites, violating a 50-year agreement",
+      "summary": "\"This is a very clear statement that they don't want to play anymore.\"",
+      "date": "2026-12-03",
+      "link": "https://www.space.com/space-exploration/satellites/russia-stops-reporting-its-military-satellites-violating-a-50-year-international-agreement"
     },
     {
       "sourceId": "spacecom",
-      "title": "Meet Spectrum Super Heavy: Isar Aerospace announces powerful new reusable rocket",
-      "summary": "The German company Isar Aerospace announced on Nov. 30 that it's developing a partially reusable heavy-lift rocket called Spectrum Super Heavy, which it expects to start flying within five years.",
-      "date": "2026-12-01",
-      "link": "https://www.space.com/space-exploration/launches-spacecraft/meet-spectrum-super-heavy-isar-aerospace-announces-powerful-new-reusable-rocket"
+      "title": "NASA's Europa Clipper slingshots around Earth today on its way to the Jupiter system",
+      "summary": "Europa Clipper will fly by Earth on Thursday (Dec. 3) and test out its instruments ahead of its historic arrival at Jupiter’s moon.",
+      "date": "2026-12-03",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/nasas-europa-clipper-slingshots-around-earth-today-on-its-way-to-the-jupiter-system"
+    },
+    {
+      "sourceId": "spacecom",
+      "title": "Apple TV's 'Fraggle Rock: A Holiday Gift' has the Fraggles exploring NASA's Kennedy Space Center (video)",
+      "summary": "'I am enjoying my travels in outer space, dazzling new friends with my natural charisma'",
+      "date": "2026-12-02",
+      "link": "https://www.space.com/entertainment/space-movies-shows/apple-tvs-fraggle-rock-a-holiday-gift-has-the-fraggles-exploring-nasas-kennedy-space-center-video"
+    },
+    {
+      "sourceId": "spacecom",
+      "title": "Dark energy may emerge from the same force that holds the universe together",
+      "summary": "For decades, scientists have hunted new physics to explain dark energy, the mysterious force driving the universe's accelerated expansion, but the answer could have been under their noses the whole time.",
+      "date": "2026-12-02",
+      "link": "https://www.space.com/astronomy/dark-universe/dark-energy-may-emerge-from-the-same-force-that-holds-the-universe-together"
     },
     {
       "sourceId": "rspace",
