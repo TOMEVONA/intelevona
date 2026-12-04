@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-03T16:12:36.837Z",
+  "updated": "2026-12-04T21:24:57.982Z",
   "articles": [
+    {
+      "sourceId": "spacenews",
+      "title": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware",
+      "summary": "SPARK, the formally verifiable subset of the Ada language, has been adopted by Cimarron for the control-critical core of its Advanced Unified Runtime for On-orbit Resilient Applications product, AURORA, a",
+      "date": "2026-12-03",
+      "link": "https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/"
+    },
+    {
+      "sourceId": "spacenews",
+      "title": "The threats to space and the space industry in 2027",
+      "summary": "In this episode, SpaceNews’ Jeff Foust talks with Even Rogers, the CEO of True Anomaly, and Ghonhee Lee, the CEO of Katalyst Space, at SpaceNews’ annual Icon awards. The two",
+      "date": "2026-12-03",
+      "link": "https://spacenews.com/the-threats-to-space-and-the-space-industry-in-2027/"
+    },
     {
       "sourceId": "spacenews",
       "title": "Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy",
@@ -21,20 +35,6 @@
       "summary": "TURIN, Italy — Tyvak International has successfully completed LIDE (LIve DEmonstration), a nanosatellite mission that demonstrated two-way 5G communications between ground terminals through a satellite in low Earth orbit (LEO).",
       "date": "2026-12-02",
       "link": "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/"
-    },
-    {
-      "sourceId": "spacenews",
-      "title": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists",
-      "summary": "A buyer may spot a supplier’s name on a space-industry exhibitor list, open its homepage on a phone and later search for the company. Osom Studio measured what that buyer",
-      "date": "2026-12-01",
-      "link": "https://spacenews.com/what-buyers-see-on-a-phone-a-study-of-2593-company-websites-from-space-industry-exhibitor-and-member-lists/"
-    },
-    {
-      "sourceId": "spacenews",
-      "title": "Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering",
-      "summary": "LOS ANGELES, Tuesday, Dec 1st, 2026 – Proteus Space today announced that Lockheed Martin Ventures has invested in the Company to support digital transformation of rapid custom spacecraft engineering. Proteus",
-      "date": "2026-12-01",
-      "link": "https://spacenews.com/lockheed-martin-ventures-invests-in-proteus-space-to-advance-ai-enabled-autonomous-engineering/"
     },
     {
       "sourceId": "tectonic",
@@ -178,6 +178,27 @@
     },
     {
       "sourceId": "ussf",
+      "title": "AFAS offers free GED program for spouses, children",
+      "summary": "The initiative covers study materials, 24/7 tutoring, practice tests, academic advising and exam vouchers for active-duty, Guard, Reserve and retired Department of the Air Force families.<br/> <img…",
+      "date": "2026-12-04",
+      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4668520/afas-offers-free-ged-program-for-spouses-children/"
+    },
+    {
+      "sourceId": "ussf",
+      "title": "Space Force releases framework for senior master sergeants, chief master sergeants",
+      "summary": "The new document defines the five core competencies required of senior enlisted leaders and establishes a common baseline for mentoring and force development across the service, building upon the Core Enlisted Framework for grades E-1 through E-7 released in April.<br/>",
+      "date": "2026-12-03",
+      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4663100/space-force-releases-framework-for-senior-master-sergeants-chief-master-sergean/"
+    },
+    {
+      "sourceId": "ussf",
+      "title": "Guardians, international allies launch inaugural ‘Partner to Win’ wargame at UCF",
+      "summary": "Guardians and international military representatives from six nations gathered at the University of Central Florida’s Tech Grove for the inaugural “Partner to Win” wargame, an unclassified simulation designed to build multinational space operational cooperation.<br/> <img…",
+      "date": "2026-12-03",
+      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4668169/guardians-international-allies-launch-inaugural-partner-to-win-wargame-at-ucf/"
+    },
+    {
+      "sourceId": "ussf",
       "title": "Space Force Fully Qualified Enlisted Promotion System takes effect in January",
       "summary": "The U.S. Space Force will replace its competitive promotion board for sergeant with the Fully Qualified Enlisted Promotion System, effective Jan. 1, 2027, with the first promotions under the new system taking place Feb.",
       "date": "2026-12-02",
@@ -191,25 +212,32 @@
       "link": "https://www.spaceforce.mil/News/Article-Display/Article/4662059/daf-launches-modern-mobile-work-initiative/"
     },
     {
-      "sourceId": "ussf",
-      "title": "DAF publishes updated sexual assault prevention and response program instruction, enhancing victim support and independent oversight",
-      "summary": "The Department of the Air Force published DAFI 90-6001, consolidating statutory mandates and Department of War policy to transition installation sexual assault response coordinators to command-level oversight while expanding reporting avenues, recovery care and advocacy services…",
-      "date": "2026-12-02",
-      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4661438/daf-publishes-updated-sexual-assault-prevention-and-response-program-instructio/"
+      "sourceId": "dod",
+      "title": "173rd Fighter Wing Strengthens Defense Against Emerging Drone Threats",
+      "summary": "Airmen assigned to the 173rd Fighter Wing trained to spot and report suspicious drone activity at Kingsley Field in Klamath Falls, Ore. The training emphasized how prompt reports from airmen and civilians help security forces protect personnel, aircraft and flight operations.",
+      "date": "2026-12-04",
+      "link": "https://www.war.gov/News/News-Stories/Article/Article/4669042/173rd-fighter-wing-strengthens-defense-against-emerging-drone-threats/"
     },
     {
-      "sourceId": "ussf",
-      "title": "CSO promotes Guardian Ethos at SSC all-call",
-      "summary": "During the session, CSO outlined his three primary Lines of Effort, discussed the service's fiscal year 2027 budget request and joint force integration, highlighted commitments to military families, and recognized six SSC members for their outstanding leadership.<br/> <img…",
-      "date": "2026-11-30",
-      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4660923/cso-promotes-guardian-ethos-at-ssc-all-call/"
+      "sourceId": "dod",
+      "title": "Inaugural UAS Specialist Class Graduates",
+      "summary": "Twelve soldiers graduated from an inaugural transition course at Fort Indiantown Gap, Pa., becoming the Army National Guard's first tactical unmanned aircraft system specialists.",
+      "date": "2026-12-03",
+      "link": "https://www.war.gov/News/News-Stories/Article/Article/4668139/inaugural-uas-specialist-class-graduates/"
     },
     {
-      "sourceId": "ussf",
-      "title": "OTS graduates first all-Guardian squadron",
-      "summary": "OTS at Maxwell AFB graduated the Wolfpack Squadron, marking the school's first squadron composed entirely of U.S. Space Force officer trainees.<br/> <img src='https://media.defense.gov/2026/Nov/20/2004037128/300/300/0/261012-F-CU756-1004.JPG' alt='Guardians walk in formation' />…",
-      "date": "2026-11-23",
-      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4658301/ots-graduates-first-all-guardian-squadron/"
+      "sourceId": "dod",
+      "title": "Fabrication Flight Keeps 62nd Airlift Wing Mission Ready",
+      "summary": "Airmen and civilians assigned to the 62nd Maintenance Squadron make, repair and inspect aircraft parts on base, helping the 62nd Airlift Wing return C-17 Globemaster III aircraft to service faster.",
+      "date": "2026-12-03",
+      "link": "https://www.war.gov/News/News-Stories/Article/Article/4668075/fabrication-flight-keeps-62nd-airlift-wing-mission-ready/"
+    },
+    {
+      "sourceId": "dod",
+      "title": "DOW Leader Says NATO 3.0 Moving Forward, Credits American, European Leadership",
+      "summary": "Under the leadership of American and key European leaders, a top Pentagon policy leader said, NATO is moving quickly toward NATO 3.0, a new model that relies more on European nations' self-defense.",
+      "date": "2026-12-03",
+      "link": "https://www.war.gov/News/News-Stories/Article/Article/4668091/dow-leader-says-nato-30-moving-forward-credits-american-european-leadership/"
     },
     {
       "sourceId": "dod",
@@ -219,102 +247,74 @@
       "link": "https://www.war.gov/News/News-Stories/Article/Article/4663350/pentagon-celebrates-second-annual-christmas-tree-lighting-ceremony/"
     },
     {
-      "sourceId": "dod",
-      "title": "Recruiting Community's Top Performers Recognized at Pentagon",
-      "summary": "For the second year in a row, top recruiters from across the War Department were recognized by department leaders at the Pentagon.",
-      "date": "2026-12-02",
-      "link": "https://www.war.gov/News/News-Stories/Article/Article/4663196/recruiting-communitys-top-performers-recognized-at-pentagon/"
-    },
-    {
-      "sourceId": "dod",
-      "title": "Allied Maintenance Team Successfully Completes Submarine Maintenance Period",
-      "summary": "The fast-attack submarine USS Colorado successfully completed a scheduled, monthlong maintenance and repair period in Western Australia as part of an enhanced security partnership between the U.S. , U.K., and Australia.",
-      "date": "2026-12-02",
-      "link": "https://www.war.gov/News/News-Stories/Article/Article/4662837/allied-maintenance-team-successfully-completes-submarine-maintenance-period/"
-    },
-    {
-      "sourceId": "dod",
-      "title": "Army Helicopter Crews Conduct Live-Fire Training in Japan",
-      "summary": "Soldiers assigned to 2nd Assault Helicopter Battalion, 2nd Combat Aviation Brigade, 2nd Infantry Division, conducted Table IX aerial gunnery qualification training in Japan.",
-      "date": "2026-12-01",
-      "link": "https://www.war.gov/News/News-Stories/Article/Article/4662078/army-helicopter-crews-conduct-live-fire-training-in-japan/"
-    },
-    {
-      "sourceId": "dod",
-      "title": "Barracks Task Force Visits Alaskan Installation",
-      "summary": "Airmen and soldiers at Joint Base Elmendorf-Richardson, Alaska, recently shared perspectives on enlisted housing with Dakota Meyer, senior advisor to the secretary of war and leader of the Barracks Task Force.",
-      "date": "2026-12-01",
-      "link": "https://www.war.gov/News/News-Stories/Article/Article/4661971/barracks-task-force-visits-alaskan-installation/"
+      "sourceId": "viasat",
+      "title": "Space ISAC Signs New Asia Partnership Deal",
+      "summary": "The Space Information Sharing and Analysis Center (Space ISAC) has improved its reach into the Asia Pacific region. It has signed a new strategic partnership deal with the Space Industry",
+      "date": "2026-12-04",
+      "link": "https://www.satellitetoday.com/cybersecurity/2026/12/04/space-isac-signs-new-asia-partnership-deal/"
     },
     {
       "sourceId": "viasat",
-      "title": "SatPort Continues Acquisitions With Pivotel Australian Teleport",
-      "summary": "SatPort is continuing its teleport acquisitions, announcing a deal Wednesday to acquire a teleport owned by Australian telecommunications company Pivotel. The teleport, located in Dubbo, New South Wales, has been",
-      "date": "2026-12-02",
-      "link": "https://www.satellitetoday.com/technology/2026/12/02/satport-continues-acquisitions-with-pivotel-australian-teleport/"
+      "title": "India’s InspeCity to Supply 17 Propulsion Systems to Taiwanese Firm Letscom",
+      "summary": "Indian space startup InspeCity signed its first international customer with Taiwan-based Letscom in a deal to provide 17 satellite propulsion systems. Letscom is a Taiwan-based startup focused on radio frequency",
+      "date": "2026-12-04",
+      "link": "https://www.satellitetoday.com/technology/2026/12/04/indias-inspecity-to-supply-17-propulsion-systems-to-taiwanese-firm-letscom/"
     },
     {
       "sourceId": "viasat",
-      "title": "Allegiant Selects Amazon Leo as Airlines’ First IFC Provider",
-      "summary": "Amazon Leo has signed a new deal in the aviation market and will be the first in-flight connectivity partner for the combined Allegiant and Sun Country fleet. The service is",
-      "date": "2026-12-02",
-      "link": "https://www.satellitetoday.com/mobility/2026/12/02/allegiant-selects-amazon-leo-as-airlines-first-ifc-provider/"
+      "title": "NASA’s Strategic Finance Initiative Releases Targeted Focus Areas",
+      "summary": "NASA’s recently established Office of Strategic Capital has released its investment focus areas, with priorities including power generation in orbit, high-bandwidth data transmission, and scaling component manufacturing. NASA established the",
+      "date": "2026-12-04",
+      "link": "https://www.satellitetoday.com/finance/2026/12/04/nasas-strategic-finance-initiative-releases-targeted-focus-areas/"
     },
     {
       "sourceId": "viasat",
-      "title": "Space Force Awards KMI Space a $34M STRATFI for Maneuverable Spacecraft",
-      "summary": "The U.S. Space Force has awarded KMI Space a $34 million contract to design and operate a maneuverable spacecraft for on-orbit logistics demonstrations, including relocating satellites in orbit. KMI stated",
-      "date": "2026-12-02",
-      "link": "https://www.satellitetoday.com/government-military/2026/12/02/space-force-awards-kmi-space-a-34m-stratfi-for-maneuverable-spacecraft/"
+      "title": "SpaceX Launches MDA Space’s Chorus SAR Mission",
+      "summary": "SpaceX launched two synthetic aperture radar (SAR) satellites on Friday morning for MDA Space’s Chorus constellation, along with three rideshare payloads. The pair — one X-band SAR satellite and one",
+      "date": "2026-12-04",
+      "link": "https://www.satellitetoday.com/launch/2026/12/04/spacex-launches-mda-spaces-chorus-sar-mission/"
     },
     {
       "sourceId": "viasat",
-      "title": "Cisco to Work With Thales in Major European Space Compute Deal",
-      "summary": "In a major space infrastructure announcement in Europe, Cisco and Thales Alenia Space will develop what they claim is Europe’s first secure, resilient and energy efficient space computing infrastructure. The",
-      "date": "2026-12-02",
-      "link": "https://www.satellitetoday.com/technology/2026/12/02/cisco-to-work-with-thales-in-major-european-space-compute-deal/"
-    },
-    {
-      "sourceId": "viasat",
-      "title": "Contested Skies: The Push to Build Drone Satcom for a New Era of Conflict",
-      "summary": "Drones are increasingly mission-critical to military operations, and the satellite links that connect them are now a point of vulnerability. In October, Ukrainian officials reported speed restrictions on SpaceX’s Starshield",
-      "date": "2026-12-02",
-      "link": "https://www.satellitetoday.com/technology/2026/12/02/contested-skies-the-push-to-build-drone-satcom-for-a-new-era-of-conflict/"
-    },
-    {
-      "sourceId": "spacecom",
-      "title": "Robotic arm snags cargo spacecraft high above Earth | Space photo of the day for Dec. 3, 2026",
-      "summary": "Hanging in the balance between Earth and the final frontier, astronauts watch the complicated dance of a spacecraft arriving at the International Space Station.",
+      "title": "The UK Sanctions Russian Equivalent to Starlink",
+      "summary": "The UK is to sanction the lead developer and operator of Russia’s answer to Starlink in a move that once again underlines the importance of space now as a conflict",
       "date": "2026-12-03",
-      "link": "https://www.space.com/space-exploration/international-space-station/robotic-arm-snags-cargo-spacecraft-high-above-earth-space-photo-of-the-day-for-dec-3-2026"
+      "link": "https://www.satellitetoday.com/government-military/2026/12/03/the-uk-sanctions-russian-equivalent-to-starlink/"
     },
     {
       "sourceId": "spacecom",
-      "title": "Russia tells the UN it will no longer report its military satellites, violating a 50-year agreement",
-      "summary": "\"This is a very clear statement that they don't want to play anymore.\"",
-      "date": "2026-12-03",
-      "link": "https://www.space.com/space-exploration/satellites/russia-stops-reporting-its-military-satellites-violating-a-50-year-international-agreement"
+      "title": "We chat to Fraggles Gobo and Wembley about rockets, 'outer space', and spreading holiday cheer in Apple TV's 'Fraggle Rock: A Holiday Gift' (video)",
+      "summary": "'It's frosty magic. We’ve got the glow grapes up here in the Great Hall and the pond is almost frozen'",
+      "date": "2026-12-04",
+      "link": "https://www.space.com/entertainment/space-movies-shows/we-chat-to-fraggles-gobo-and-wembley-about-rockets-outer-space-and-spreading-holiday-cheer-in-apple-tvs-fraggle-rock-a-holiday-gift-video"
     },
     {
       "sourceId": "spacecom",
-      "title": "NASA's Europa Clipper slingshots around Earth today on its way to the Jupiter system",
-      "summary": "Europa Clipper will fly by Earth on Thursday (Dec. 3) and test out its instruments ahead of its historic arrival at Jupiter’s moon.",
-      "date": "2026-12-03",
-      "link": "https://www.space.com/space-exploration/launches-spacecraft/nasas-europa-clipper-slingshots-around-earth-today-on-its-way-to-the-jupiter-system"
+      "title": "Private Blue Ghost moon lander passes critical review ahead of 2029 launch to the lunar south pole",
+      "summary": "The company behind the first completely successful commercial moon landing mission just took a big step toward launching another one.",
+      "date": "2026-12-04",
+      "link": "https://www.space.com/space-exploration/private-blue-ghost-moon-lander-passes-critical-review-ahead-of-2029-launch-to-the-lunar-south-pole"
     },
     {
       "sourceId": "spacecom",
-      "title": "Apple TV's 'Fraggle Rock: A Holiday Gift' has the Fraggles exploring NASA's Kennedy Space Center (video)",
-      "summary": "'I am enjoying my travels in outer space, dazzling new friends with my natural charisma'",
-      "date": "2026-12-02",
-      "link": "https://www.space.com/entertainment/space-movies-shows/apple-tvs-fraggle-rock-a-holiday-gift-has-the-fraggles-exploring-nasas-kennedy-space-center-video"
+      "title": "The crescent moon forms a cosmic triangle with Venus and the bright star Spica before dawn on Dec. 5",
+      "summary": "The waning crescent moon meets Venus and the bright star Spica in the predawn sky on Dec. 5.",
+      "date": "2026-12-04",
+      "link": "https://www.space.com/stargazing/the-crescent-moon-forms-a-cosmic-triangle-with-venus-and-the-bright-star-spica-before-dawn-on-dec-5"
     },
     {
       "sourceId": "spacecom",
-      "title": "Dark energy may emerge from the same force that holds the universe together",
-      "summary": "For decades, scientists have hunted new physics to explain dark energy, the mysterious force driving the universe's accelerated expansion, but the answer could have been under their noses the whole time.",
-      "date": "2026-12-02",
-      "link": "https://www.space.com/astronomy/dark-universe/dark-energy-may-emerge-from-the-same-force-that-holds-the-universe-together"
+      "title": "A stolen NASA moon rover wheel ended up for sale on Facebook — and landed a contractor in handcuffs",
+      "summary": "A former NASA contractor pleaded guilty after a wheel from the NASA VIPER mission was listed on Facebook, according to the U.S. Justice Department.",
+      "date": "2026-12-04",
+      "link": "https://www.space.com/space-exploration/a-stolen-nasa-moon-rover-wheel-ended-up-for-sale-on-facebook-and-landed-a-contractor-in-handcuffs"
+    },
+    {
+      "sourceId": "spacecom",
+      "title": "'Alien Trilogy: Definitive Edition' is bringing the classic 90s sci-fi shooter to modern consoles and PC in 2027",
+      "summary": "The retro FPS experts at Nightdive Studios are visiting LV-426 next with a snazzy remaster of 1996's bug hunt.",
+      "date": "2026-12-04",
+      "link": "https://www.space.com/entertainment/space-games/alien-trilogy-definitive-edition-is-bringing-the-classic-90s-sci-fi-shooter-to-modern-consoles-and-pc-in-2027"
     },
     {
       "sourceId": "rspace",
@@ -423,38 +423,38 @@
     },
     {
       "sourceId": "nasa",
-      "title": "Astronaut Installs IROSA",
-      "summary": "NASA astronaut Anil Menon installs an undeployed International Space Station Roll-Out Solar Array (IROSA) panel on the station’s exterior in this Nov. 5. 2026, photo.",
-      "date": "2026-12-03",
-      "link": "https://www.nasa.gov/image-article/astronaut-installs-irosa/"
+      "title": "Artemis III Crew Inspects Orion",
+      "summary": "In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window panel.",
+      "date": "2026-12-04",
+      "link": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/"
     },
     {
       "sourceId": "nasa",
-      "title": "Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science",
-      "summary": "Written by Catherine O’Connell-Cooper, Research Scientist, APXS Strategic Planner and Payload Uplink/Downlink Lead, University New Brunswick, NB, Canada Earth planning date: Monday, Nov.",
-      "date": "2026-12-03",
-      "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/"
+      "title": "NASA, Italy to Provide Update on Moon Base Plans",
+      "summary": "NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners.",
+      "date": "2026-12-04",
+      "link": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/"
     },
     {
       "sourceId": "nasa",
-      "title": "Curiosity Blog, Sols 5077-5083: Investigating the Layers",
-      "summary": "Written by Amelie Roberts, Research Scientist at Johns Hopkins University Earth planning date: Friday, Nov. 19, 2026 This week, Curiosity dedicated a large portion of its dedicated science time to image these beautifully striped buttes towering hundreds of meters above the…",
-      "date": "2026-12-03",
-      "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/"
+      "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
+      "summary": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth.",
+      "date": "2026-12-04",
+      "link": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/"
     },
     {
       "sourceId": "nasa",
-      "title": "APOD: 2026 December 3 – The Dragon’s Egg",
-      "summary": "APOD Science APOD APOD: 2026 December 3 – The… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
-      "date": "2026-12-03",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/"
+      "title": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
+      "summary": "APOD Science APOD APOD: 2026 December 4 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+      "date": "2026-12-04",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/"
     },
     {
       "sourceId": "nasa",
-      "title": "America’s First Homestead Claim",
-      "summary": "The rectangular grid that covers portions of the U.S. Great Plains region is partly the result of the Homestead Act of 1862.",
-      "date": "2026-12-03",
-      "link": "https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim/"
+      "title": "Major Storm Soaks Southern California",
+      "summary": "A low-pressure system intensified over record-warm coastal waters and delivered extreme rainfall to coastal, mountain, and desert regions.",
+      "date": "2026-12-04",
+      "link": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/"
     }
   ]
 }
