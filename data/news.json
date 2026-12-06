@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T21:40:29.307Z",
+  "updated": "2026-12-06T21:08:58.142Z",
   "articles": [
     {
       "sourceId": "spacenews",
@@ -178,6 +178,13 @@
     },
     {
       "sourceId": "ussf",
+      "title": "Guardian Week kicks off by welcoming top 40 elite Space Force teams to Guardian Arena IV",
+      "summary": "The Space Force launched the highly competitive Guardian Arena IV at the Kennedy Space Center, bringing together 120 elite competitors to test their physical and mental readiness through challenges designed to forge the core Guardian ethos.<br/> <img…",
+      "date": "2026-12-05",
+      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4669600/guardian-week-kicks-off-by-welcoming-top-40-elite-space-force-teams-to-guardian/"
+    },
+    {
+      "sourceId": "ussf",
       "title": "AFAS offers free GED program for spouses, children",
       "summary": "The initiative covers study materials, 24/7 tutoring, practice tests, academic advising and exam vouchers for active-duty, Guard, Reserve and retired Department of the Air Force families.<br/> <img…",
       "date": "2026-12-04",
@@ -205,11 +212,11 @@
       "link": "https://www.spaceforce.mil/News/Article-Display/Article/4662764/space-force-fully-qualified-enlisted-promotion-system-takes-effect-in-january/"
     },
     {
-      "sourceId": "ussf",
-      "title": "DAF launches Modern Mobile Work initiative",
-      "summary": "The DAF launched the Modern Mobile Work initiative to provide Airmen, Guardians and civilian employees secure access to Microsoft 365 applications on eligible personal devices.<br/>",
-      "date": "2026-12-02",
-      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4662059/daf-launches-modern-mobile-work-initiative/"
+      "sourceId": "dod",
+      "title": "At Defense Forum, Hegseth Outlines War Department Initiatives",
+      "summary": "The U.S. military is the strongest it's ever been, and over the past two years, it has demonstrated how a focus on peace through strength is prioritizing American security, Secretary of War Pete Hegseth told attendees at the 2026 Reagan National Defense Forum in Simi Valley,…",
+      "date": "2026-12-06",
+      "link": "https://www.war.gov/News/News-Stories/Article/Article/4669580/at-defense-forum-hegseth-outlines-war-department-initiatives/"
     },
     {
       "sourceId": "dod",
@@ -238,13 +245,6 @@
       "summary": "Airmen and civilians assigned to the 62nd Maintenance Squadron make, repair and inspect aircraft parts on base, helping the 62nd Airlift Wing return C-17 Globemaster III aircraft to service faster.",
       "date": "2026-12-03",
       "link": "https://www.war.gov/News/News-Stories/Article/Article/4668075/fabrication-flight-keeps-62nd-airlift-wing-mission-ready/"
-    },
-    {
-      "sourceId": "dod",
-      "title": "DOW Leader Says NATO 3.0 Moving Forward, Credits American, European Leadership",
-      "summary": "Under the leadership of American and key European leaders, a top Pentagon policy leader said, NATO is moving quickly toward NATO 3.0, a new model that relies more on European nations' self-defense.",
-      "date": "2026-12-03",
-      "link": "https://www.war.gov/News/News-Stories/Article/Article/4668091/dow-leader-says-nato-30-moving-forward-credits-american-european-leadership/"
     },
     {
       "sourceId": "viasat",
@@ -283,38 +283,38 @@
     },
     {
       "sourceId": "spacecom",
+      "title": "'Star Trek VI: The Undiscovered Country' at 35: This Cold War allegory was a fitting send-off for the Enterprise crew",
+      "summary": "The 1991 'Trek' that waved farewell to the original USS Enterprise crew",
+      "date": "2026-12-06",
+      "link": "https://www.space.com/entertainment/space-movies-shows/star-trek-vi-the-undiscovered-country-at-35-this-cold-war-allegory-was-a-fitting-send-off-for-the-enterprise-crew"
+    },
+    {
+      "sourceId": "spacecom",
+      "title": "On this day in space! Dec. 6, 1998: Astronauts officially begin construction of the International Space Station",
+      "summary": "On Dec. 6, 1998, astronauts on the space shuttle Endeavour officially began the construction of the International Space Station. Here's why it mattered.",
+      "date": "2026-12-06",
+      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-6-2026"
+    },
+    {
+      "sourceId": "spacecom",
+      "title": "Do black holes destroy information?",
+      "summary": "The universe needs to conserve information to satisfy quantum physics, and the loss of that information down black holes is a paradox that has puzzled theoretical physicists for decades.",
+      "date": "2026-12-06",
+      "link": "https://www.space.com/astronomy/black-holes/do-black-holes-destroy-information"
+    },
+    {
+      "sourceId": "spacecom",
+      "title": "SpaceX launches classified spy satellites from California for US National Reconnaissance Office (video, photos)",
+      "summary": "SpaceX launched another batch of classified satellites for the U.S. National Reconnaissance Office today (Dec. 5), adding to the agency's proliferated satellite intelligence operations.",
+      "date": "2026-12-06",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-classified-spy-satellites-from-california-for-us-national-reconnaissance-office-photos"
+    },
+    {
+      "sourceId": "spacecom",
       "title": "On this day in space! Dec. 5, 2014: NASA's Orion spacecraft for the moon launches on 1st uncrewed test flight",
       "summary": "On Dec. 5, 2014, NASA's Orion space capsule launched for the first time. Here's why the Orion test flight mattered, even without its main rocket.",
       "date": "2026-12-05",
       "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-5-2026"
-    },
-    {
-      "sourceId": "spacecom",
-      "title": "Where do fast radio bursts come from?",
-      "summary": "Fast radio bursts are rapid blasts of radio waves that come from somewhere deep in the universe and are so powerful that they almost defy belief – and explanation.",
-      "date": "2026-12-05",
-      "link": "https://www.space.com/astronomy/where-do-fast-radio-bursts-come-from"
-    },
-    {
-      "sourceId": "spacecom",
-      "title": "Hazy exoplanet atmospheres might fuel the chemistry of life, scientists say",
-      "summary": "The haze that conceals many exoplanet surfaces could also offer important clues — and may even contribute — to their habitability, a new study reports.",
-      "date": "2026-12-05",
-      "link": "https://www.space.com/astronomy/exoplanets/hazy-exoplanet-atmospheres-might-fuel-the-chemistry-of-life-scientists-say"
-    },
-    {
-      "sourceId": "spacecom",
-      "title": "How Brad Bird's 'Ray Gunn' blends Art Deco, film noir, jet packs, and laser guns to build the sci-fi megacity of Metropia (interview)",
-      "summary": "'The idea of doing a retrofuturistic, Art Deco, film noir combination and the visual possibilities of it was a big draw for me.'",
-      "date": "2026-12-04",
-      "link": "https://www.space.com/entertainment/space-movies-shows/how-brad-birds-ray-gunn-blends-art-deco-film-noir-jet-packs-and-laser-guns-to-build-the-sci-fi-megacity-of-metropia-interview"
-    },
-    {
-      "sourceId": "spacecom",
-      "title": "On this day in space! Dec. 4, 1965: NASA launches Gemini 7 astronauts on 2-week test flight to make the 1st-ever orbital rendezvous",
-      "summary": "On this day in space! Dec. 4, 1965: NASA launches Gemini 7 astronauts on 2-week test flight to make the 1st-ever orbital rendezvous",
-      "date": "2026-12-04",
-      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-4-2026"
     },
     {
       "sourceId": "rspace",
@@ -423,6 +423,13 @@
     },
     {
       "sourceId": "nasa",
+      "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
+      "summary": "APOD Science APOD APOD: 2026 December 6: Parker:… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+      "date": "2026-12-06",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/"
+    },
+    {
+      "sourceId": "nasa",
       "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
       "summary": "APOD Science APOD APOD: 2026 December 5 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
       "date": "2026-12-05",
@@ -448,13 +455,6 @@
       "summary": "NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners.",
       "date": "2026-12-04",
       "link": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/"
-    },
-    {
-      "sourceId": "nasa",
-      "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
-      "summary": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth.",
-      "date": "2026-12-04",
-      "link": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/"
     }
   ]
 }
