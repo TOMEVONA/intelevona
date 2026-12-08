@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-08T03:17:58.031Z",
+  "updated": "2026-12-08T23:57:53.790Z",
   "articles": [
+    {
+      "sourceId": "spacenews",
+      "title": "Craft Prospect builds the foundations of Smart, Secure, Space",
+      "summary": "The future of space is intelligent, connected and secure As satellite networks become more capable and mission requirements become increasingly complex, operators need technologies that enable greater autonomy, higher performance",
+      "date": "2026-12-08",
+      "link": "https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/"
+    },
     {
       "sourceId": "spacenews",
       "title": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware",
@@ -28,13 +35,6 @@
       "summary": "Bringing scalable space to market. It’s been an exciting year for space. Basalt saw this excitement years ago. Founded in 2023, our mission at Basalt is to develop Constellations as",
       "date": "2026-12-02",
       "link": "https://spacenews.com/basalt-space-why-were-here/"
-    },
-    {
-      "sourceId": "spacenews",
-      "title": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit",
-      "summary": "TURIN, Italy — Tyvak International has successfully completed LIDE (LIve DEmonstration), a nanosatellite mission that demonstrated two-way 5G communications between ground terminals through a satellite in low Earth orbit (LEO).",
-      "date": "2026-12-02",
-      "link": "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/"
     },
     {
       "sourceId": "tectonic",
@@ -178,6 +178,20 @@
     },
     {
       "sourceId": "ussf",
+      "title": "Mission Delta 3 tops record field of 40 teams to win Guardian Arena IV",
+      "summary": "USSF named Mission Delta 3’s Team B the Guardian Arena IV champion at the Space Force Association’s Spacepower Conference. The competition tested how well three-person teams solved problems and worked together through physical and academic challenges.<br/>",
+      "date": "2026-12-08",
+      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4671791/mission-delta-3-tops-record-field-of-40-teams-to-win-guardian-arena-iv/"
+    },
+    {
+      "sourceId": "ussf",
+      "title": "Guardian Arena IV | Day 2",
+      "summary": "The world’s largest Space Force competition will bring together Guardians, Airmen and civilian partners to test their capabilities, build camaraderie and cultivate a combat-ready mindset through academic and physical events designed to strengthen critical thinking, teamwork and…",
+      "date": "2026-12-08",
+      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4670563/guardian-arena-iv-day-2/"
+    },
+    {
+      "sourceId": "ussf",
       "title": "DAF Civilian Annual Employee Survey now open",
       "summary": "The 2026 Annual Employee Survey, formerly FEVS, is open through Dec. 31 for Department of the Air Force civilian employees.<br/> <img src='https://media.defense.gov/2026/Dec/01/2004041202/300/300/0/261201-F-YT892-1002.PNG' alt='Graphic for 2026 Annual Employee Survey Now Open'…",
       "date": "2026-12-07",
@@ -198,18 +212,25 @@
       "link": "https://www.spaceforce.mil/News/Article-Display/Article/4669766/guardian-arena-iv-day-1/"
     },
     {
-      "sourceId": "ussf",
-      "title": "Guardian Week kicks off by welcoming top 40 elite Space Force teams to Guardian Arena IV",
-      "summary": "The Space Force launched the highly competitive Guardian Arena IV at the Kennedy Space Center, bringing together 120 elite competitors to test their physical and mental readiness through challenges designed to forge the core Guardian ethos.<br/> <img…",
-      "date": "2026-12-05",
-      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4669600/guardian-week-kicks-off-by-welcoming-top-40-elite-space-force-teams-to-guardian/"
+      "sourceId": "dod",
+      "title": "Service Academy Spirit Teams Battle Before Army-Navy Game",
+      "summary": "Ahead of the Army-Navy football game, spirit teams from the U.S. Military Academy and the U.S. Naval Academy went head-to-head during a \"battle of the bands\" in the Pentagon courtyard.",
+      "date": "2026-12-08",
+      "link": "https://www.war.gov/News/News-Stories/Article/Article/4671824/service-academy-spirit-teams-battle-before-army-navy-game/"
     },
     {
-      "sourceId": "ussf",
-      "title": "AFAS offers free GED program for spouses, children",
-      "summary": "The initiative covers study materials, 24/7 tutoring, practice tests, academic advising and exam vouchers for active-duty, Guard, Reserve and retired Department of the Air Force families.<br/> <img…",
-      "date": "2026-12-04",
-      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4668520/afas-offers-free-ged-program-for-spouses-children/"
+      "sourceId": "dod",
+      "title": "Army Showcases Self-Navigating Black Hawk Helicopter",
+      "summary": "The Army completed a live flight demonstration of the Responsive Uncrewed Capability-60, a standard UH-60L Black Hawk helicopter equipped with four-axis autopilot control, an intelligent computer \"brain\" and advanced laser vision sensors.",
+      "date": "2026-12-08",
+      "link": "https://www.war.gov/News/News-Stories/Article/Article/4671455/army-showcases-self-navigating-black-hawk-helicopter/"
+    },
+    {
+      "sourceId": "dod",
+      "title": "Navy Successfully Tests Adaptable Deck Launcher",
+      "summary": "A series of live-fire tests of the Adaptable Deck Launcher marked an important milestone in developing a next-generation shipboard capability, successfully launching a RIM-162 Evolved Sea Sparrow Missile and completing a separate restrained firing event.",
+      "date": "2026-12-08",
+      "link": "https://www.war.gov/News/News-Stories/Article/Article/4671238/navy-successfully-tests-adaptable-deck-launcher/"
     },
     {
       "sourceId": "dod",
@@ -226,25 +247,32 @@
       "link": "https://www.war.gov/News/News-Stories/Article/Article/4670033/thomas-begay-one-of-last-surviving-navajo-code-talkers-dead-at-101/"
     },
     {
-      "sourceId": "dod",
-      "title": "At Defense Forum, Hegseth Outlines War Department Initiatives",
-      "summary": "The U.S. military is the strongest it's ever been, and over the past two years, it has demonstrated how a focus on peace through strength is prioritizing American security, Secretary of War Pete Hegseth told attendees at the 2026 Reagan National Defense Forum in Simi Valley,…",
-      "date": "2026-12-06",
-      "link": "https://www.war.gov/News/News-Stories/Article/Article/4669580/at-defense-forum-hegseth-outlines-war-department-initiatives/"
+      "sourceId": "viasat",
+      "title": "Honeywell Aerospace Adds OneWeb LEO to Defense Connectivity Portfolio",
+      "summary": "Honeywell Aerospace has signed a new LEO connectivity deal to boost its offerings to defense and government customers. It will now be adding LEO satellite communications capabilities through an agreement",
+      "date": "2026-12-08",
+      "link": "https://www.satellitetoday.com/government-military/2026/12/08/honeywell-aerospace-adds-oneweb-leo-to-defense-connectivity-portfolio/"
     },
     {
-      "sourceId": "dod",
-      "title": "Trump Highlights Military Successes During Defense Forum",
-      "summary": "In Simi Valley, Calif., during the opening day of the Reagan National Defense Forum, President Donald J. Trump touched on an array of successes from the first 22 months of his second presidency — including those by the armed forces.",
-      "date": "2026-12-05",
-      "link": "https://www.war.gov/News/News-Stories/Article/Article/4669438/trump-highlights-military-successes-during-defense-forum/"
+      "sourceId": "viasat",
+      "title": "Elveo Mobile and SES Demonstrate Multi-Orbit Relay Capabilities for D2D Partnership",
+      "summary": "Elveo Mobile and SES report the companies have demonstrated multi-orbit relay capabilities between Elveo’s direct-to-device (D2D) satellites and SES’s network in orbit. The partners reported a trial that linked Elveo’s",
+      "date": "2026-12-08",
+      "link": "https://www.satellitetoday.com/connectivity/2026/12/08/elveo-mobile-and-ses-demonstrate-multi-orbit-relay-capabilities-for-d2d-partnership/"
     },
     {
-      "sourceId": "dod",
-      "title": "173rd Fighter Wing Strengthens Defense Against Emerging Drone Threats",
-      "summary": "Airmen assigned to the 173rd Fighter Wing trained to spot and report suspicious drone activity at Kingsley Field in Klamath Falls, Ore. The training emphasized how prompt reports from airmen and civilians help security forces protect personnel, aircraft and flight operations.",
-      "date": "2026-12-04",
-      "link": "https://www.war.gov/News/News-Stories/Article/Article/4669042/173rd-fighter-wing-strengthens-defense-against-emerging-drone-threats/"
+      "sourceId": "viasat",
+      "title": "NATO DIANA Picks 6 Technologies for In-Orbit Demonstration Mission",
+      "summary": "NATO’s DIANA program has picked six commercial space startups for an in-orbit demonstration mission planned for 2027 and 2028 as an opportunity to demonstrate their technologies. The mission is called Silver",
+      "date": "2026-12-08",
+      "link": "https://www.satellitetoday.com/government-military/2026/12/08/nato-diana-picks-6-technologies-for-in-orbit-demonstration-mission/"
+    },
+    {
+      "sourceId": "viasat",
+      "title": "Viasat Wins Contract to Support Australian Military Ground Station",
+      "summary": "Australia’s Department of Defence awarded Viasat a contract to serve the long-term sustainment provider for a military ground station site in New South Wales. Under an initial five-year, $80 million",
+      "date": "2026-12-08",
+      "link": "https://www.satellitetoday.com/government-military/2026/12/08/viasat-wins-contract-to-support-australian-military-ground-station/"
     },
     {
       "sourceId": "viasat",
@@ -254,67 +282,39 @@
       "link": "https://www.satellitetoday.com/podcast/2026/12/07/inside-keplers-orbital-infrastructure-linking-lasers-compute-and-customers-with-ceo-mina-mitry/"
     },
     {
-      "sourceId": "viasat",
-      "title": "Space42 Taps Amazon Leo for Major New Middle East LEO Partnership",
-      "summary": "Amazon Leo has gained critical momentum in the Middle East by signing a major new deal with Space42, one of the biggest space companies in the region. Under the agreement,",
-      "date": "2026-12-07",
-      "link": "https://www.satellitetoday.com/connectivity/2026/12/07/space42-taps-amazon-leo-for-major-new-middle-east-leo-partnership/"
-    },
-    {
-      "sourceId": "viasat",
-      "title": "Eutelsat’s OneWeb Renewal Program Lifts Off in First Launch",
-      "summary": "Eutelsat’s OneWeb renewal program kicked off with a SpaceX launch on Monday morning, marking OneWeb’s first launch since October of 2024. SpaceX launched 32 satellites for Eutelsat OneWeb at 7:50",
-      "date": "2026-12-07",
-      "link": "https://www.satellitetoday.com/connectivity/2026/12/07/eutelsats-oneweb-renewal-program-lifts-off-in-first-launch/"
-    },
-    {
-      "sourceId": "viasat",
-      "title": "SatVu Releases First Images From Third Satellite of Ras Laffan in Qatar",
-      "summary": "U.K.-based thermal intelligence satellite company SatVu released the first images from its third satellite, with SatVu stating the spacecraft doubles its collection capacity. HotSat-3 launched on SpaceX’s Transporter-18 rideshare mission",
-      "date": "2026-12-07",
-      "link": "https://www.satellitetoday.com/earth-observation/2026/12/07/satvu-releases-first-images-from-third-satellite-of-ras-laffan-in-qatar/"
-    },
-    {
-      "sourceId": "viasat",
-      "title": "Blue Origin Raises Outside Capital for First Time in $10B Raise",
-      "summary": "Blue Origin raised outside capital for the first time in the company’s history in a $10 billion Series A round announced Monday. Coatue and Blue Origin founder Jeff Bezos co-led",
-      "date": "2026-12-07",
-      "link": "https://www.satellitetoday.com/finance/2026/12/07/blue-origin-raises-outside-capital-for-first-time-in-10b-raise/"
-    },
-    {
       "sourceId": "spacecom",
-      "title": "How to watch 'Klara and the Sun' online — stream the Kazuo Ishiguro adaptation from anywhere",
-      "summary": "How to watch \"Klara and the Sun\", the sci-fi adaptation starring Jenna Ortega, Amy Adams and Natasha Lyonne. Cheapest options, where to watch in US, UK, Canada, Australia and beyond.",
+      "title": "On this day space! Dec. 8, 1990: NASA's Galileo probe to Jupiter flies by Earth (for the 1st time!) before heading on to the outer solar system",
+      "summary": "On Dec. 8, 1990, NASA's Galileo spacecraft flew by Earth on its way to Jupiter. Here's why the gravity boost flyby mattered for the spacecraft.",
       "date": "2026-12-08",
-      "link": "https://www.space.com/entertainment/space-movies-shows/watch-klara-and-the-sun-online-stream-the-kazuo-ishiguro-adaptation-from-anywhere"
+      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-8-2026"
     },
     {
       "sourceId": "spacecom",
-      "title": "On this day in space! Dec. 7, 1972: NASA launches Apollo 17 astronauts on the last crewed flight to the moon of the 20th century",
-      "summary": "On Dec. 7, 1972, NASA launched the last crew to land on the moon with the Apollo 17 mission. Here's why it mattered.",
-      "date": "2026-12-07",
-      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-7-2026"
+      "title": "American satellites capture interior of China's mysterious Shenlong space plane (photos)",
+      "summary": "Two private American Earth-observing satellites have captured imagery of the interior of China's robotic Shenlong space plane, whose activities are shrouded in secrecy.",
+      "date": "2026-12-08",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/american-satellites-capture-interior-of-chinas-mysterious-shenlong-space-plane-photos"
     },
     {
       "sourceId": "spacecom",
-      "title": "NASA unveils stunning 1st images from Nancy Grace Roman Space Telescope to reveal 'just how extraordinarily beautiful the universe really is'",
-      "summary": "NASA revealed the first science images from its powerful Nancy Grace Roman Space Telescope today (Dec. 7), and they did not disappoint.",
-      "date": "2026-12-07",
-      "link": "https://www.space.com/astronomy/nasa-unveils-first-photos-nancy-grace-roman-space-telescope-stunning-images"
+      "title": "Ripples in spacetime from black hole collisions fail to reveal the secrets of event horizons",
+      "summary": "Ripples in space detected last year aren't a probe of the mysterious outer boundary of a black hole, the point of no return called the event horizon, as was previously hoped.",
+      "date": "2026-12-08",
+      "link": "https://www.space.com/astronomy/black-holes/ripples-in-spacetime-from-black-hole-collisions-fail-to-reveal-the-secrets-of-event-horizons"
     },
     {
       "sourceId": "spacecom",
-      "title": "1st trailer for 'The Simpsons vs. The Future' drops, spoofing 'Avengers: Doomsday' with Homer as Captain America and Bart as Thor (video)",
-      "summary": "Homer's Captain America teams up with Bart's Thor for an electrifying parody",
-      "date": "2026-12-07",
-      "link": "https://www.space.com/entertainment/space-movies-shows/1st-trailer-for-the-simpsons-vs-the-future-drops-spoofing-avengers-doomsday-with-homer-as-captain-america-and-bart-as-thor-video"
+      "title": "'Zoom in!' Scientists urge you to explore amazing 1st images from the Roman Space Telescope",
+      "summary": "If there's one thing that scientists want you to do when exploring the first images from NASA's new Nancy Grace Roman Space Telescope, it's this: Zoom in!",
+      "date": "2026-12-08",
+      "link": "https://www.space.com/astronomy/zoom-in-scientists-urge-you-to-explore-amazing-1st-images-from-the-roman-space-telescope"
     },
     {
       "sourceId": "spacecom",
-      "title": "Watch China's Tianwen-2 asteroid probe collect rare samples from Earth's 'mini-moon' Kamo'oalewa (video)",
-      "summary": "China has now become the third nation to collect samples of an asteroid in space after its Tianwen-2 probe grabbed a piece of Earth's quasi-moon, Kamo'oalewa.",
-      "date": "2026-12-07",
-      "link": "https://www.space.com/space-exploration/asteroid-comet-missions/watch-chinas-tianwen-2-asteroid-probe-collect-rare-samples-from-earths-mini-moon-kamooalewa-video"
+      "title": "Earth's 'temporary moon' QQ8 drifts away from our planet into deep space",
+      "summary": "A small space rock that had become a temporary companion of the Earth and moon has slipped free of our planet's gravitational grip after a seven-month-long visit.",
+      "date": "2026-12-08",
+      "link": "https://www.space.com/astronomy/earth/earths-temporary-moon-qq8-drifts-away-from-our-planet-into-deep-space"
     },
     {
       "sourceId": "rspace",
@@ -423,38 +423,38 @@
     },
     {
       "sourceId": "nasa",
-      "title": "NASA’s Roman Space Telescope First Images Revealed",
-      "summary": "NASA administrator Jared Isaacman presents one of the first images from NASA’s Nancy Grace Roman Space Telescope to the American Geophysical Union (AGU) audience in this Dec. 7, 2026, photo.",
-      "date": "2026-12-07",
-      "link": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/"
+      "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
+      "summary": "Marking the first major partnership agreement since announcing the Moon Base earlier this year, NASA signed an agreement with the Italian Space Agency (ASI) on Tuesday for the design and development of a lunar habitation module.",
+      "date": "2026-12-08",
+      "link": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/"
     },
     {
       "sourceId": "nasa",
-      "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
-      "summary": "Seven new views from NASA’s Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the universe in high resolution and prove new technologies that ultimately will be used to directly image planets outside our solar system.",
-      "date": "2026-12-07",
-      "link": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+      "title": "December 2026 Satellite Puzzler",
+      "summary": "Your challenge is to tell us the location of the satellite image and why it is interesting.",
+      "date": "2026-12-08",
+      "link": "https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler/"
     },
     {
       "sourceId": "nasa",
-      "title": "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth",
-      "summary": "Explore Roman’s Orion image to learn how the observatory extends the patchwork of small, high-res windows from previous telescopes over the entire nebula, revealing more of the star factory’s cosmic ecosystem with crisp detail.",
-      "date": "2026-12-07",
-      "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/"
+      "title": "NASA Selects First Vendors for Space Weather Constellation",
+      "summary": "The first vendors to work with NASA’s reformulated Geospace Dynamics Constellation mission are Rocket Lab and Impulse Space, the agency announced Tuesday.",
+      "date": "2026-12-08",
+      "link": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/"
     },
     {
       "sourceId": "nasa",
-      "title": "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
-      "summary": "A new image from NASA’s Nancy Grace Roman Space Telescope showcases a large chunk of the band of the Milky Way, our edge-on view of our own spiral galaxy.",
-      "date": "2026-12-07",
-      "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/"
+      "title": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
+      "summary": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward the layered slopes of an area nicknamed “Singing Canyon.” Bands of light-toned rocky outcrops and boulders trace across the broad, rising hillside above a darker, wind-rippled lower slope, where a…",
+      "date": "2026-12-08",
+      "link": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/"
     },
     {
       "sourceId": "nasa",
-      "title": "NASA’s Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster",
-      "summary": "With just a single snapshot, Roman revealed an incredibly rich new view of Abell 3128, a cluster of galaxies over 800 million light-years away.",
-      "date": "2026-12-07",
-      "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/"
+      "title": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
+      "summary": "Summary Results from the first six months of NASA’s IMAP (Interstellar Mapping and Acceleration Probe) mission reveal new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from…",
+      "date": "2026-12-08",
+      "link": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/"
     }
   ]
 }
