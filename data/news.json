@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-09T00:28:45.556Z",
+  "updated": "2026-12-10T03:59:02.630Z",
   "articles": [
+    {
+      "sourceId": "spacenews",
+      "title": "Finding the gaps in space situational awareness",
+      "summary": "In this episode, SpaceNews’ Mike Gruss sits down with Michel Friedling, the CEO of Look Up Space. Friedling explains the demand for space surveillance data, the difference between threats and",
+      "date": "2026-12-09",
+      "link": "https://spacenews.com/finding-the-gaps-in-space-situational-awareness/"
+    },
+    {
+      "sourceId": "spacenews",
+      "title": "AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale",
+      "summary": "The AnySignal AstroModem S1 radio enables both commercial communications and secure military waveforms in a compact, reconfigurable radio for missions across all domains. AnySignal, a U.S.-based aerospace company expands its",
+      "date": "2026-12-09",
+      "link": "https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale/"
+    },
     {
       "sourceId": "spacenews",
       "title": "Craft Prospect builds the foundations of Smart, Secure, Space",
@@ -21,20 +35,6 @@
       "summary": "In this episode, SpaceNews’ Jeff Foust talks with Even Rogers, the CEO of True Anomaly, and Ghonhee Lee, the CEO of Katalyst Space, at SpaceNews’ annual Icon awards. The two",
       "date": "2026-12-03",
       "link": "https://spacenews.com/the-threats-to-space-and-the-space-industry-in-2027/"
-    },
-    {
-      "sourceId": "spacenews",
-      "title": "Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy",
-      "summary": "IRVINE, Calif. — Terran Orbital announced that its subsidiary, Tyvak International, has supported MapSat with the installation of new S-band and X-band antenna, expanding the capacity of the Terran Orbital",
-      "date": "2026-12-03",
-      "link": "https://spacenews.com/terran-orbital-expands-ground-network-with-new-s-and-x-band-antenna-in-italy/"
-    },
-    {
-      "sourceId": "spacenews",
-      "title": "Basalt Space: Why we’re here.",
-      "summary": "Bringing scalable space to market. It’s been an exciting year for space. Basalt saw this excitement years ago. Founded in 2023, our mission at Basalt is to develop Constellations as",
-      "date": "2026-12-02",
-      "link": "https://spacenews.com/basalt-space-why-were-here/"
     },
     {
       "sourceId": "tectonic",
@@ -178,8 +178,22 @@
     },
     {
       "sourceId": "ussf",
+      "title": "Department of the Air Force declares Initial Capability for Space PAEs",
+      "summary": "The U.S. Space Force is advancing its acquisition transformation with all nine Portfolio Acquisition Executive mission areas, achieving initial operational capability. <br/>",
+      "date": "2026-12-09",
+      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4672367/department-of-the-air-force-declares-initial-capability-for-space-paes/"
+    },
+    {
+      "sourceId": "ussf",
+      "title": "Dr. Hernandez-Baquero highlights acquisition speed, budget urgency at Spacepower Conference",
+      "summary": "The speech highlighted the transition of five Portfolio Acquisition Executives toward full operating capability, rapid satellite contract awards and the urgency of passing the Space Force’s $71.07 billion fiscal year 2027 budget request.<br/> <img…",
+      "date": "2026-12-09",
+      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4672197/dr-hernandez-baquero-highlights-acquisition-speed-budget-urgency-at-spacepower/"
+    },
+    {
+      "sourceId": "ussf",
       "title": "Mission Delta 3 tops record field of 40 teams to win Guardian Arena IV",
-      "summary": "USSF named Mission Delta 3’s Team B the Guardian Arena IV champion at the Space Force Association’s Spacepower Conference. The competition tested how well three-person teams solved problems and worked together through physical and academic challenges.<br/>",
+      "summary": "USSF named Mission Delta 3’s Team B the Guardian Arena IV champion at the Space Force Association’s Spacepower Conference. The competition tested how well three-person teams solved problems and worked together through physical and academic challenges.<br/> <img…",
       "date": "2026-12-08",
       "link": "https://www.spaceforce.mil/News/Article-Display/Article/4671791/mission-delta-3-tops-record-field-of-40-teams-to-win-guardian-arena-iv/"
     },
@@ -198,18 +212,32 @@
       "link": "https://www.spaceforce.mil/News/Article-Display/Article/4670095/daf-civilian-annual-employee-survey-now-open/"
     },
     {
-      "sourceId": "ussf",
-      "title": "US Space Force unveils hero workout in Guardian Arena 'Guardian Strike' event",
-      "summary": "Guardian Strike served as the opening event of Guardian Arena and offered participants a demanding test of physical fitness, teamwork and resilience.<br/> <img src='https://media.defense.gov/2026/Dec/06/2004040991/300/300/0/261206-F-CO632-1501.JPG' alt='Service member watches…",
-      "date": "2026-12-07",
-      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4669686/us-space-force-unveils-hero-workout-in-guardian-arena-guardian-strike-event/"
+      "sourceId": "dod",
+      "title": "Economic Report States Congress Must Fund DOW or Pay Later for Weakness",
+      "summary": "An economic analysis report about President Donald J. Trump's 2027 military budget request states that Congress will either fully fund the national defense or pay later for military and economic weakness.",
+      "date": "2026-12-09",
+      "link": "https://www.war.gov/News/News-Stories/Article/Article/4672432/economic-report-states-congress-must-fund-dow-or-pay-later-for-weakness/"
     },
     {
-      "sourceId": "ussf",
-      "title": "Guardian Arena IV | Day 1",
-      "summary": "The world’s largest Space Force competition will bring together Guardians, Airmen and civilian partners to test their capabilities, build camaraderie and cultivate a combat-ready mindset through academic and physical events designed to strengthen critical thinking, teamwork and…",
-      "date": "2026-12-07",
-      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4669766/guardian-arena-iv-day-1/"
+      "sourceId": "dod",
+      "title": "Autonomous Kitchen Enhances Food Options in Germany",
+      "summary": "U.S. Army Garrison Wiesbaden at Clay Kaserne, Germany, introduced an autonomous kitchen next to its dining facility to modernize food service and give warfighters consistent, nutritious meal options.",
+      "date": "2026-12-09",
+      "link": "https://www.war.gov/News/News-Stories/Article/Article/4672327/autonomous-kitchen-enhances-food-options-in-germany/"
+    },
+    {
+      "sourceId": "dod",
+      "title": "Air Force Reserve Airmen Practice Joint Force Coordination During Annual Exercise",
+      "summary": "Air Force Reserve airmen and Marines loaded M142 High Mobility Artillery Rocket Systems into C-130 Hercules and C-130J Super Hercules aircraft during Exercise Steel Knight 26 at March Air Reserve Base and Marine Corps Air Ground Combat Center, Calif.",
+      "date": "2026-12-09",
+      "link": "https://www.war.gov/News/News-Stories/Article/Article/4672210/air-force-reserve-airmen-practice-joint-force-coordination-during-annual-exerci/"
+    },
+    {
+      "sourceId": "dod",
+      "title": "Service Academy Spirit Teams Battle Before Army-Navy Game",
+      "summary": "Ahead of the 127th Army-Navy football game, spirit teams from the U.S. Military Academy and the U.S. Naval Academy went head-to-head during a \"battle of the bands\" in the Pentagon courtyard.",
+      "date": "2026-12-08",
+      "link": "https://www.war.gov/News/News-Stories/Article/Article/4671824/service-academy-spirit-teams-battle-before-army-navy-game/"
     },
     {
       "sourceId": "dod",
@@ -219,102 +247,74 @@
       "link": "https://www.war.gov/News/News-Stories/Article/Article/4671455/army-showcases-self-navigating-black-hawk-helicopter/"
     },
     {
-      "sourceId": "dod",
-      "title": "Navy Successfully Tests Adaptable Deck Launcher",
-      "summary": "A series of live-fire tests of the Adaptable Deck Launcher marked an important milestone in developing a next-generation shipboard capability, successfully launching a RIM-162 Evolved Sea Sparrow Missile and completing a separate restrained firing event.",
-      "date": "2026-12-08",
-      "link": "https://www.war.gov/News/News-Stories/Article/Article/4671238/navy-successfully-tests-adaptable-deck-launcher/"
-    },
-    {
-      "sourceId": "dod",
-      "title": "Pearl Harbor 85th Commemorations Include Plans to Identify 86 Unknowns",
-      "summary": "Thousands gathered for multiple events in Honolulu to commemorate the 85th anniversary of the Pearl Harbor attack, one of which marked the beginning of a process to identify 86 unknown USS Arizona crew members.",
-      "date": "2026-12-07",
-      "link": "https://www.war.gov/News/News-Stories/Article/Article/4670460/pearl-harbor-85th-commemorations-include-plans-to-identify-86-unknowns/"
-    },
-    {
-      "sourceId": "dod",
-      "title": "Thomas Begay, One of Last Surviving Navajo Code Talkers, Dead at 101",
-      "summary": "Thomas Begay, one of the last two surviving Navajo Code Talkers who created an unbreakable code critical to the success of Pacific campaigns in World War II, died recently at an estimated age of 101.",
-      "date": "2026-12-07",
-      "link": "https://www.war.gov/News/News-Stories/Article/Article/4670033/thomas-begay-one-of-last-surviving-navajo-code-talkers-dead-at-101/"
-    },
-    {
-      "sourceId": "dod",
-      "title": "At Defense Forum, Hegseth Outlines War Department Initiatives",
-      "summary": "The U.S. military is the strongest it's ever been, and over the past two years, it has demonstrated how a focus on peace through strength is prioritizing American security, Secretary of War Pete Hegseth told attendees at the 2026 Reagan National Defense Forum in Simi Valley,…",
-      "date": "2026-12-06",
-      "link": "https://www.war.gov/News/News-Stories/Article/Article/4669580/at-defense-forum-hegseth-outlines-war-department-initiatives/"
+      "sourceId": "viasat",
+      "title": "SES Wins New Condor Airlines Business",
+      "summary": "SES has won a new European in-flight connectivity (IFC) deal in Germany. Condor Airlines, a German-based airline, will deploy SES’s multi-orbit IFC solution across its fleet of Airbus A320, A321,",
+      "date": "2026-12-09",
+      "link": "https://www.satellitetoday.com/mobility/2026/12/09/ses-wins-new-condor-airlines-business/"
     },
     {
       "sourceId": "viasat",
-      "title": "Honeywell Aerospace Adds OneWeb LEO to Defense Connectivity Portfolio",
-      "summary": "Honeywell Aerospace has signed a new LEO connectivity deal to boost its offerings to defense and government customers. It will now be adding LEO satellite communications capabilities through an agreement",
-      "date": "2026-12-08",
-      "link": "https://www.satellitetoday.com/government-military/2026/12/08/honeywell-aerospace-adds-oneweb-leo-to-defense-connectivity-portfolio/"
+      "title": "Viasat and Space42 Formally Establish Equatys; Name Viasat Prime Contractor",
+      "summary": "Viasat and Space42 formally incorporated direct-to-device (D2D) venture Equatys in Ireland, with a $200 million investment from each partner. In addition, Equatys awarded Viasat a prime contract worth $2.6 billion",
+      "date": "2026-12-09",
+      "link": "https://www.satellitetoday.com/connectivity/2026/12/09/viasat-and-space42-formally-establish-equatys-name-viasat-prime-contractor/"
     },
     {
       "sourceId": "viasat",
-      "title": "Elveo Mobile and SES Demonstrate Multi-Orbit Relay Capabilities for D2D Partnership",
-      "summary": "Elveo Mobile and SES report the companies have demonstrated multi-orbit relay capabilities between Elveo’s direct-to-device (D2D) satellites and SES’s network in orbit. The partners reported a trial that linked Elveo’s",
-      "date": "2026-12-08",
-      "link": "https://www.satellitetoday.com/connectivity/2026/12/08/elveo-mobile-and-ses-demonstrate-multi-orbit-relay-capabilities-for-d2d-partnership/"
+      "title": "NASA Selects Rocket Lab and Impulse Space for ‘Sword and Shield’ Space Weather Mission",
+      "summary": "NASA selected Rocket Lab and Impulse Space to build one spacecraft each for the Geospace Dynamics Constellation (GDC) mission to study space weather. Rocket Lab will build a satellite based",
+      "date": "2026-12-09",
+      "link": "https://www.satellitetoday.com/government-military/2026/12/09/nasa-selects-rocket-lab-and-impulse-space-for-sword-and-shield-space-weather-mission/"
     },
     {
       "sourceId": "viasat",
-      "title": "NATO DIANA Picks 6 Technologies for In-Orbit Demonstration Mission",
-      "summary": "NATO’s DIANA program has picked six commercial space startups for an in-orbit demonstration mission planned for 2027 and 2028 as an opportunity to demonstrate their technologies. The mission is called Silver",
-      "date": "2026-12-08",
-      "link": "https://www.satellitetoday.com/government-military/2026/12/08/nato-diana-picks-6-technologies-for-in-orbit-demonstration-mission/"
+      "title": "L3Harris to Supply Additional Panther II VSAT Terminals to US Marine Corps",
+      "summary": "L3Harris Technologies will deliver Panther II VSAT terminals for the U.S. Marine Corps Wideband Satellite Expeditionary (MCWS-X) program under a new contract announced Dec. 9. The $96 million indefinite delivery,",
+      "date": "2026-12-09",
+      "link": "https://www.satellitetoday.com/government-military/2026/12/09/l3harris-to-supply-additional-panther-ii-vsat-terminals-to-us-marine-corps/"
     },
     {
       "sourceId": "viasat",
-      "title": "Viasat Wins Contract to Support Australian Military Ground Station",
-      "summary": "Australia’s Department of Defence awarded Viasat a contract to serve the long-term sustainment provider for a military ground station site in New South Wales. Under an initial five-year, $80 million",
-      "date": "2026-12-08",
-      "link": "https://www.satellitetoday.com/government-military/2026/12/08/viasat-wins-contract-to-support-australian-military-ground-station/"
-    },
-    {
-      "sourceId": "viasat",
-      "title": "Inside Kepler’s Orbital Infrastructure: Linking Lasers, Compute, and Customers With CEO Mina Mitry",
-      "summary": "When Mina Mitry founded Kepler in 2015, his vision was to bring internet access beyond Earth. That idea has been the company’s “North Star” as it has built the connectivity,",
-      "date": "2026-12-07",
-      "link": "https://www.satellitetoday.com/podcast/2026/12/07/inside-keplers-orbital-infrastructure-linking-lasers-compute-and-customers-with-ceo-mina-mitry/"
+      "title": "Beyond the Cellular Edge: Globalstar Details How Satellite Connectivity Supports Connected Operations",
+      "summary": "As businesses increasingly rely on connected devices to monitor assets, collect operational data, and make informed decisions, the need for reliable connectivity is extending far beyond the reach of traditional",
+      "date": "2026-12-09",
+      "link": "https://www.satellitetoday.com/partner-content/2026/12/09/beyond-the-cellular-edge-globalstar-details-how-satellite-connectivity-supports-connected-operations/"
     },
     {
       "sourceId": "spacecom",
-      "title": "On this day space! Dec. 8, 1990: NASA's Galileo probe to Jupiter flies by Earth (for the 1st time!) before heading on to the outer solar system",
-      "summary": "On Dec. 8, 1990, NASA's Galileo spacecraft flew by Earth on its way to Jupiter. Here's why the gravity boost flyby mattered for the spacecraft.",
-      "date": "2026-12-08",
-      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-8-2026"
+      "title": "'Somehow, Dark Helmet has returned!' as 'Spaceballs: The New One' drops 1st tantalizing trailer and poster (video)",
+      "summary": "\"It does feel like we could really win an award with this one\"",
+      "date": "2026-12-09",
+      "link": "https://www.space.com/entertainment/space-movies-shows/somehow-dark-helmet-has-returned-as-spaceballs-the-new-one-drops-1st-tantalizing-trailer-and-poster-video"
     },
     {
       "sourceId": "spacecom",
-      "title": "American satellites capture interior of China's mysterious Shenlong space plane (photos)",
-      "summary": "Two private American Earth-observing satellites have captured imagery of the interior of China's robotic Shenlong space plane, whose activities are shrouded in secrecy.",
-      "date": "2026-12-08",
-      "link": "https://www.space.com/space-exploration/launches-spacecraft/american-satellites-capture-interior-of-chinas-mysterious-shenlong-space-plane-photos"
+      "title": "On this day in space! Dec. 9, 2006: Christer Fuglesang, the 1st Swedish astronaut in space, launches to the International Space Station on a NASA shuttle",
+      "summary": "On Dec. 9, 2006, the first-ever Swedish astronaut launched to the International Space Station. Here's why it mattered.",
+      "date": "2026-12-09",
+      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-9-2026"
     },
     {
       "sourceId": "spacecom",
-      "title": "Ripples in spacetime from black hole collisions fail to reveal the secrets of event horizons",
-      "summary": "Ripples in space detected last year aren't a probe of the mysterious outer boundary of a black hole, the point of no return called the event horizon, as was previously hoped.",
-      "date": "2026-12-08",
-      "link": "https://www.space.com/astronomy/black-holes/ripples-in-spacetime-from-black-hole-collisions-fail-to-reveal-the-secrets-of-event-horizons"
+      "title": "SpaceGodzilla strikes Earth in bombastic 1st trailer for 'Godzilla x Kong: Supernova' (video)",
+      "summary": "\"If this is what I fear it is, nothing will survive\"",
+      "date": "2026-12-09",
+      "link": "https://www.space.com/entertainment/space-movies-shows/spacegodzilla-strikes-earth-in-bombastic-first-trailer-for-godzilla-x-kong-supernova-video"
     },
     {
       "sourceId": "spacecom",
-      "title": "'Zoom in!' Scientists urge you to explore amazing 1st images from the Roman Space Telescope",
-      "summary": "If there's one thing that scientists want you to do when exploring the first images from NASA's new Nancy Grace Roman Space Telescope, it's this: Zoom in!",
-      "date": "2026-12-08",
-      "link": "https://www.space.com/astronomy/zoom-in-scientists-urge-you-to-explore-amazing-1st-images-from-the-roman-space-telescope"
+      "title": "NASA taps Italian Space Agency to build Moon Base habitat module",
+      "summary": "Italy has signed on to contribute a habitat module to NASA's Moon Base in exchange for astronaut seats. Meanwhile, ESA is reviewing its past Gateway commitments.",
+      "date": "2026-12-09",
+      "link": "https://www.space.com/space-exploration/artemis/nasa-taps-italian-space-agency-to-build-moon-base-habitat-module"
     },
     {
       "sourceId": "spacecom",
-      "title": "Earth's 'temporary moon' QQ8 drifts away from our planet into deep space",
-      "summary": "A small space rock that had become a temporary companion of the Earth and moon has slipped free of our planet's gravitational grip after a seven-month-long visit.",
-      "date": "2026-12-08",
-      "link": "https://www.space.com/astronomy/earth/earths-temporary-moon-qq8-drifts-away-from-our-planet-into-deep-space"
+      "title": "SpaceX ships Super Heavy booster to Florida ahead of 1st Starship launch from Space Coast (photos)",
+      "summary": "SpaceX is sending a Super Heavy booster to Florida ahead of Starship's first launch from the Sunshine State, which is targeted for January 2027.",
+      "date": "2026-12-09",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-ships-super-heavy-booster-to-florida-ahead-of-1st-starship-launch-from-space-coast-photos"
     },
     {
       "sourceId": "rspace",
@@ -423,38 +423,38 @@
     },
     {
       "sourceId": "nasa",
-      "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
-      "summary": "Marking the first major partnership agreement since announcing the Moon Base earlier this year, NASA signed an agreement with the Italian Space Agency (ASI) on Tuesday for the design and development of a lunar habitation module.",
-      "date": "2026-12-08",
-      "link": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/"
+      "title": "NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life",
+      "summary": "In 2012, kindergartner Teslin Brannan, who grew up in a small rural community nestled against the boreal forest of interior Alaska, began her participation in a schoolwide 10-year environmental impact/water quality study of the Piledriver Slough.",
+      "date": "2026-12-09",
+      "link": "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life/"
     },
     {
       "sourceId": "nasa",
-      "title": "December 2026 Satellite Puzzler",
-      "summary": "Your challenge is to tell us the location of the satellite image and why it is interesting.",
-      "date": "2026-12-08",
-      "link": "https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler/"
+      "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
+      "summary": "NASA has selected a.i. solutions Inc. to provide engineering and mission operations support to the Moon Base Transportation Office at the agency’s Kennedy Space Center in Florida.",
+      "date": "2026-12-09",
+      "link": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/"
     },
     {
       "sourceId": "nasa",
-      "title": "NASA Selects First Vendors for Space Weather Constellation",
-      "summary": "The first vendors to work with NASA’s reformulated Geospace Dynamics Constellation mission are Rocket Lab and Impulse Space, the agency announced Tuesday.",
-      "date": "2026-12-08",
-      "link": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/"
+      "title": "NASA Upgrades Weather Models for Weeks, Months Ahead",
+      "summary": "NASA’s newly upgraded modeling system uses satellite observations and a cutting-edge atmosphere-ocean model to help bridge a gap in our weather knowledge.",
+      "date": "2026-12-09",
+      "link": "https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/"
     },
     {
       "sourceId": "nasa",
-      "title": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
-      "summary": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward the layered slopes of an area nicknamed “Singing Canyon.” Bands of light-toned rocky outcrops and boulders trace across the broad, rising hillside above a darker, wind-rippled lower slope, where a…",
-      "date": "2026-12-08",
-      "link": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/"
+      "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
+      "summary": "Media accreditation is open for activities surrounding NASA’s Artemis III short stack tanking test at the agency’s Kennedy Space Center in Florida.",
+      "date": "2026-12-09",
+      "link": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/"
     },
     {
       "sourceId": "nasa",
-      "title": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
-      "summary": "Summary Results from the first six months of NASA’s IMAP (Interstellar Mapping and Acceleration Probe) mission reveal new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from…",
-      "date": "2026-12-08",
-      "link": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/"
+      "title": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
+      "summary": "Astronomers found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe using NASA’s Chandra X-ray Observatory, according to new research published Wednesday.",
+      "date": "2026-12-09",
+      "link": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/"
     }
   ]
 }
