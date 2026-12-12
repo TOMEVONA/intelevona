@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-11T06:54:10.339Z",
+  "updated": "2026-12-12T06:25:25.967Z",
   "articles": [
+    {
+      "sourceId": "spacenews",
+      "title": "What comes next for the Space Development Agency",
+      "summary": "In this episode of Space Minds at Spacepower in Orlando, SpaceNews’ Mike Gruss sits down with GP Sandhoo, the director of the Space Development Agency and the U.S. Space Force",
+      "date": "2026-12-12",
+      "link": "https://spacenews.com/what-comes-next-for-the-space-development-agency/"
+    },
     {
       "sourceId": "spacenews",
       "title": "Space Force targets budget and procurement rules in next phase of reforms",
@@ -28,13 +35,6 @@
       "summary": "The AnySignal AstroModem S1 radio enables both commercial communications and secure military waveforms in a compact, reconfigurable radio for missions across all domains. AnySignal, a U.S.-based aerospace company expands its",
       "date": "2026-12-09",
       "link": "https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale/"
-    },
-    {
-      "sourceId": "spacenews",
-      "title": "Craft Prospect builds the foundations of Smart, Secure, Space",
-      "summary": "The future of space is intelligent, connected and secure As satellite networks become more capable and mission requirements become increasingly complex, operators need technologies that enable greater autonomy, higher performance",
-      "date": "2026-12-08",
-      "link": "https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/"
     },
     {
       "sourceId": "tectonic",
@@ -178,38 +178,52 @@
     },
     {
       "sourceId": "ussf",
-      "title": "Air Force, Space Force teaming critical to fight at machine speed",
-      "summary": "Integrating space sensors and decision-makers into a unified, machine-speed network is essential to commanding future conflicts across contested orbits, urged acquisition and industry leaders during a “Battle Management and Machine Speed: Commanding the Fight” panel at the…",
-      "date": "2026-12-10",
-      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4673357/air-force-space-force-teaming-critical-to-fight-at-machine-speed/"
+      "title": "Remarks by CSO Gen. Douglas Schiess at the Space Force Association’s Spacepower Conference 2026",
+      "summary": "In his keynote address Chief of Space Operations Gen. Douglas Schiess emphasized developing and equipping Guardians to deliver space superiority for the Joint and Combined Force.<br/>",
+      "date": "2026-12-12",
+      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4674431/remarks-by-cso-gen-douglas-schiess-at-the-space-force-associations-spacepower-c/"
     },
     {
       "sourceId": "ussf",
-      "title": "Combat Forces Command highlights Guardian readiness at Spacepower Conference",
-      "summary": "Through panel discussions and presentations, the command emphasized that technical proficiency, realistic training and industry partnerships are essential to building combat-ready Guardians who deliver decisive space capabilities for the Joint Force.<br/> <img…",
-      "date": "2026-12-10",
-      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4673360/combat-forces-command-highlights-guardian-readiness-at-spacepower-conference/"
+      "title": "Space Force leaders, spouses discuss what ‘Guardian First’ means for families",
+      "summary": "The Senior Leaders’ and Spouses’ Perspectives panel, held at the Space Force Association’s Spacepower Conference, focused on key issues including spouse employment and access to supportive services.<br/> <img…",
+      "date": "2026-12-12",
+      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4674436/space-force-leaders-spouses-discuss-what-guardian-first-means-for-families/"
     },
     {
       "sourceId": "ussf",
-      "title": "Guardian Development Day advances Guardian ethos, warfighter development",
-      "summary": "Through senior leader discussions, panels and a career fair, the event focused on CSO Schiess’ lines of effort, emphasizing institutional development, warfighter readiness and forging the Guardian ethos.<br/> <img…",
-      "date": "2026-12-10",
-      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4672919/guardian-development-day-advances-guardian-ethos-warfighter-development/"
+      "title": "Space Force teams put super intelligence to work",
+      "summary": "Winners of the 2026 Super Intelligence Challenge were announced today. The challenge brought together 50 teams from across the U.S. Space Force, competing over five weeks to deliver functional prototypes.<br/> <img…",
+      "date": "2026-12-11",
+      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4674312/space-force-teams-put-super-intelligence-to-work/"
     },
     {
       "sourceId": "ussf",
-      "title": "‘Connected by Purpose’ brings Guardian spouses together for inaugural conference",
-      "summary": "USSF spouses gathered Dec. 8 during the inaugural Guardian Week for SFA's Spacepower Conference to share their views on the service’s future and ways to strengthen Guardian family readiness during the “Connected by Purpose” forum.",
-      "date": "2026-12-10",
-      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4672880/connected-by-purpose-brings-guardian-spouses-together-for-inaugural-conference/"
+      "title": "CSO calls for Space Force to arm, grow Guardian force",
+      "summary": "CSO Schiess emphasized that Guardians are the primary weapon system of the Space Force and highlighted initiatives in capability maturation, sustained space maneuver, and moving target indication systems to ensure combat power at scale.<br/> <img…",
+      "date": "2026-12-11",
+      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4674278/cso-calls-for-space-force-to-arm-grow-guardian-force/"
     },
     {
       "sourceId": "ussf",
-      "title": "Department of the Air Force declares Initial Capability for Space PAEs",
-      "summary": "The U.S. Space Force is advancing its acquisition transformation with all nine Portfolio Acquisition Executive mission areas, achieving initial operational capability. <br/>",
-      "date": "2026-12-09",
-      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4672367/department-of-the-air-force-declares-initial-capability-for-space-paes/"
+      "title": "Meink says funding coupled with excellence, vigilance needed to ensure US space superiority",
+      "summary": "In a keynote address at the Space Force Association’s Spacepower Conference, SECAF Meink highlighted rapid advancements in adversary space capabilities while detailing U.S.",
+      "date": "2026-12-11",
+      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4673833/meink-says-funding-coupled-with-excellence-vigilance-needed-to-ensure-us-space/"
+    },
+    {
+      "sourceId": "dod",
+      "title": "2nd Infantry Division Expands Aerial Reconnaissance With New Drones",
+      "summary": "Across the 2nd Infantry Division/Republic of Korea – United States Combined Division, next-generation drones are giving soldiers greater battlefield awareness before they put themselves in harm's way.",
+      "date": "2026-12-11",
+      "link": "https://www.war.gov/News/News-Stories/Article/Article/4673947/2nd-infantry-division-expands-aerial-reconnaissance-with-new-drones/"
+    },
+    {
+      "sourceId": "dod",
+      "title": "Combat Weather Squadron Airmen Demonstrate Capabilities During Training Center Rotation",
+      "summary": "Airmen assigned to the 18th Combat Weather Squadron continued delivering forecasts during simulated network disruptions at Fort Irwin, California, and issued flood warnings that prompted Army units to relocate.",
+      "date": "2026-12-11",
+      "link": "https://www.war.gov/News/News-Stories/Article/Article/4673919/combat-weather-squadron-airmen-demonstrate-capabilities-during-training-center/"
     },
     {
       "sourceId": "dod",
@@ -217,13 +231,6 @@
       "summary": "Airmen at Little Rock Air Force Base, Ark., saved an estimated $60,000 a year by building replica training drones that give service members hands-on practice responding to a growing battlefield threat.",
       "date": "2026-12-10",
       "link": "https://www.war.gov/News/News-Stories/Article/Article/4673455/civil-engineer-squadron-builds-drone-replicas-for-eod-training/"
-    },
-    {
-      "sourceId": "dod",
-      "title": "States Reveal Proposal Details for Next Great American Base",
-      "summary": "Eighteen states submitted self-nominations to host the Next Great American Base in one of 37 locations for up to 25,000 service members, supporting the missions of today with the capacity and flexibility to meet future needs.",
-      "date": "2026-12-10",
-      "link": "https://www.war.gov/News/News-Stories/Article/Article/4673299/states-reveal-proposal-details-for-next-great-american-base/"
     },
     {
       "sourceId": "dod",
@@ -240,11 +247,25 @@
       "link": "https://www.war.gov/News/News-Stories/Article/Article/4672432/economic-report-states-congress-must-fund-dow-or-pay-later-for-weakness/"
     },
     {
-      "sourceId": "dod",
-      "title": "Autonomous Kitchen Enhances Food Options in Germany",
-      "summary": "U.S. Army Garrison Wiesbaden at Clay Kaserne, Germany, introduced an autonomous kitchen next to its dining facility to modernize food service and give warfighters consistent, nutritious meal options.",
-      "date": "2026-12-09",
-      "link": "https://www.war.gov/News/News-Stories/Article/Article/4672327/autonomous-kitchen-enhances-food-options-in-germany/"
+      "sourceId": "viasat",
+      "title": "Planet Wins Huge European Defense Deal",
+      "summary": "Planet Labs (Planet) has won a huge multi-year European defense deal worth 450 million euros ($487.6 million). It is a contract expansion deal with a European defense and intelligence customer",
+      "date": "2026-12-11",
+      "link": "https://www.satellitetoday.com/government-military/2026/12/11/planet-wins-huge-european-defense-deal/"
+    },
+    {
+      "sourceId": "viasat",
+      "title": "Meridian Space and SES Partner to Target Sovereign Space Market",
+      "summary": "Meridian Space and SES are going to work together as both companies look to exploit opportunities in the growing sovereign space market. The two companies will look to advance interoperability",
+      "date": "2026-12-11",
+      "link": "https://www.satellitetoday.com/technology/2026/12/11/meridian-space-and-ses-partner-to-target-sovereign-space-market/"
+    },
+    {
+      "sourceId": "viasat",
+      "title": "Viasat Boosts Asian Airline’s IFC Capabilities",
+      "summary": "Viasat has announced some key milestones with a major airline in Asia. STARLUX, a Taipei-headquartered luxury carrier, will benefit from a series of technology upgrades. Every STARLUX aircraft now in",
+      "date": "2026-12-11",
+      "link": "https://www.satellitetoday.com/connectivity/2026/12/11/viasat-boosts-asian-airlines-ifc-capabilities/"
     },
     {
       "sourceId": "viasat",
@@ -261,60 +282,39 @@
       "link": "https://www.satellitetoday.com/connectivity/2026/12/10/elveo-ceo-potarazu-contiguous-spectrum-and-lower-costs-set-us-apart-in-d2d/"
     },
     {
-      "sourceId": "viasat",
-      "title": "Via Satellite Wrapped 2026",
-      "summary": "The post Via Satellite Wrapped 2026 appeared first on Via Satellite .",
-      "date": "2026-12-10",
-      "link": "https://www.satellitetoday.com/video/2026/12/10/via-satellite-wrapped-2026/"
-    },
-    {
-      "sourceId": "viasat",
-      "title": "Kepler and SES Demonstrate Optical Comms Between Orbits and Vendors",
-      "summary": "Kepler Communications and SES completed a multi-orbit and multi-vendor laser communications demonstration in orbit, working with both the Space Development Agency and Defense Innovation Unit (DIU). The companies established a",
-      "date": "2026-12-10",
-      "link": "https://www.satellitetoday.com/technology/2026/12/10/kepler-and-ses-demonstrate-optical-comms-between-orbits-and-vendors/"
-    },
-    {
-      "sourceId": "viasat",
-      "title": "Satellogic Sells In-Orbit Satellite to Government Customer",
-      "summary": "Satellogic is selling an operational satellite currently in orbit to a government customer in a $13 million agreement — the company’s fifth deal of this kind over the past year.",
-      "date": "2026-12-10",
-      "link": "https://www.satellitetoday.com/earth-observation/2026/12/10/satellogic-sells-in-orbit-satellite-to-government-customer/"
+      "sourceId": "spacecom",
+      "title": "On this day in space! Dec. 11, 1972: NASA's Apollo 17 astronauts land on the moon, the last crewed lunar landing of the 20st century",
+      "summary": "On Dec. 11, 1972, Apollo 17 became the last mission to land humans on the moon in the 20th century. Here's why it mattered.",
+      "date": "2026-12-11",
+      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-11-2026"
     },
     {
       "sourceId": "spacecom",
-      "title": "'Spaceballs: The New One': 20 movie references and callbacks we spotted in the hilarious new trailer",
-      "summary": "The sequel to the 1987 sci-fi spoof has \"Dune\", \"Avatar\", the \"Star Wars\" sequels, and more in its sights.",
-      "date": "2026-12-10",
-      "link": "https://www.space.com/entertainment/space-movies-shows/spaceballs-the-new-one-20-movie-references-and-callbacks-we-spotted-in-the-hilarious-new-trailer"
+      "title": "Too cold for meteors? How to make your camera watch the Geminid meteor shower for you",
+      "summary": "The Geminid meteor shower peaks overnight on Dec. 13–14. Here's how to capture shooting stars without spending hours out in the cold.",
+      "date": "2026-12-11",
+      "link": "https://www.space.com/stargazing/too-cold-for-meteors-how-to-make-your-camera-watch-the-geminid-meteor-shower-for-you"
     },
     {
       "sourceId": "spacecom",
-      "title": "The mystery of a distant 'dead' galaxy deepens as its cause of death is called into question",
-      "summary": "Astronomers have discovered that a distant galaxy \"died\" long before its time, ceasing star birth while abundant building blocks for growth remained.",
-      "date": "2026-12-10",
-      "link": "https://www.space.com/astronomy/galaxies/the-mystery-of-a-distant-dead-galaxy-deepens-as-its-cause-of-death-is-called-into-question"
+      "title": "Hannukah in space! NASA astronaut spins a dreidel aboard the International Space Station (video)",
+      "summary": "Happy Hanukkah!",
+      "date": "2026-12-11",
+      "link": "https://www.space.com/space-exploration/human-spaceflight/hannukah-in-space-nasa-astronaut-spins-a-dreidel-aboard-the-international-space-station-video"
     },
     {
       "sourceId": "spacecom",
-      "title": "10,000 Starship launches per year? Audacious cadence won't affect air travel, SpaceX says",
-      "summary": "SpaceX wants to start launching its Starship megarocket more than 10,000 times per year by 2030, a bold cadence that the company says won't interfere with air travel.",
-      "date": "2026-12-10",
-      "link": "https://www.space.com/space-exploration/launches-spacecraft/10-000-starship-launches-per-year-audacious-cadence-wont-affect-air-travel-spacex-says"
+      "title": "Watch the Geminid meteor shower peak online with these free livestreams",
+      "summary": "Tens of shooting stars could be visible each hour as the Geminid meteor shower hits peak activity overnight on Dec. 13-14. Here's how to watch all the action online.",
+      "date": "2026-12-11",
+      "link": "https://www.space.com/stargazing/meteor-showers/watch-the-geminid-meteor-shower-peak-online-with-these-free-livestreams"
     },
     {
       "sourceId": "spacecom",
-      "title": "On this day in space! Dec. 10, 1977: The Soviet Union launches the 1st long-duration crewed spaceflight to the Salyut 6 space station",
-      "summary": "On Dec. 10, 1977, the Soviet union launched the first crew to complete a long-duration mission to the Salyut 6 space station. Here's why it mattered.",
-      "date": "2026-12-10",
-      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-10-2026"
-    },
-    {
-      "sourceId": "spacecom",
-      "title": "'Galileo' the Musical: Neil deGrasse Tyson says 'I wept' during emotional telescope scene",
-      "summary": "Raúl Esparza stars as Galileo in a Broadway musical about the astronomer's discoveries, the cost of truth and a universe revealed through a telescope.",
-      "date": "2026-12-10",
-      "link": "https://www.space.com/entertainment/galileo-the-musical-neil-degrasse-tyson-says-i-wept-during-emotional-telescope-scene"
+      "title": "Not guilty! Black holes may not kill their galaxies after all",
+      "summary": "Everyone loves a twist in a murder mystery, and this one is a doozy! Black holes may not cut off star formation, thus \"killing\" their host galaxies at all, 13 years of astronomical data have shown.",
+      "date": "2026-12-11",
+      "link": "https://www.space.com/astronomy/black-holes/not-guilty-black-holes-may-not-kill-their-galaxies-after-all"
     },
     {
       "sourceId": "rspace",
@@ -423,38 +423,38 @@
     },
     {
       "sourceId": "nasa",
-      "title": "APOD: 2026 December 11 – Galaxies in the Furnace",
-      "summary": "APOD Science APOD APOD: 2026 December 11 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+      "title": "APOD: 2026 December 12 – Phaethon’s Brood",
+      "summary": "APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+      "date": "2026-12-12",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/"
+    },
+    {
+      "sourceId": "nasa",
+      "title": "Historical Wind Tunnel Gallery",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently used by NASA.",
       "date": "2026-12-11",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-11-galaxies-in-the-furnace/"
+      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/"
     },
     {
       "sourceId": "nasa",
-      "title": "Twin Cyclones, Opposite Spin",
-      "summary": "Separated by the equator, tropical cyclones Kaani and Bertrand spun over the Indian Ocean as near-mirror images.",
+      "title": "Basic Object Motion",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object translates, or changes location, from one point to another.",
       "date": "2026-12-11",
-      "link": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/"
+      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/"
     },
     {
       "sourceId": "nasa",
-      "title": "More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers",
-      "summary": "After a recent count, NASA is proud to report that more than 1000 people who have volunteered for NASA science projects have co-authored peer-reviewed research papers with scientists on those project teams. Thirty of these papers have volunteers as first authors!",
-      "date": "2026-12-10",
-      "link": "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/"
+      "title": "Motion of Free Falling Object",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object.",
+      "date": "2026-12-11",
+      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/"
     },
     {
       "sourceId": "nasa",
-      "title": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
-      "summary": "Getting humans to the Moon and Mars is one challenge. Staying there is another, requiring new ways to build habitats, manufacture materials, and repair equipment far from Earth.",
-      "date": "2026-12-10",
-      "link": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/"
-    },
-    {
-      "sourceId": "nasa",
-      "title": "Replica Spacesuit at Embassy of Italy",
-      "summary": "A spacesuit replica is seen at Italian Space Day at the Embassy of Italy in Washington, Tuesday, Dec. 8, 2026. NASA Administrator Jared Isaacman and Ambassador and Special Commissioner Mario Cospito of the Italian Space Agency signed an agreement for the Multi-Purpose Habitation…",
-      "date": "2026-12-10",
-      "link": "https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/"
+      "title": "Free Fall without Air Resistance",
+      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object.",
+      "date": "2026-12-11",
+      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/"
     }
   ]
 }
