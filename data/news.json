@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T06:52:37.528Z",
+  "updated": "2026-12-13T05:07:18.132Z",
   "articles": [
     {
       "sourceId": "spacenews",
@@ -178,6 +178,13 @@
     },
     {
       "sourceId": "ussf",
+      "title": "CMSSF highlights Guardian integration across joint, allied, industry partners at Spacepower 2026",
+      "summary": "During his keynote address at Spacepower Conference 2026, CMSSF Bentivegna emphasized the operational impact of embedding Guardians across the joint force, international coalitions and commercial industry.<br/> <img…",
+      "date": "2026-12-13",
+      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4674448/cmssf-highlights-guardian-integration-across-joint-allied-industry-partners-at/"
+    },
+    {
+      "sourceId": "ussf",
       "title": "Remarks by CSO Gen. Douglas Schiess at the Space Force Association’s Spacepower Conference 2026",
       "summary": "In his keynote address Chief of Space Operations Gen. Douglas Schiess emphasized developing and equipping Guardians to deliver space superiority for the Joint and Combined Force.<br/>",
       "date": "2026-12-12",
@@ -203,13 +210,6 @@
       "summary": "CSO Schiess emphasized that Guardians are the primary weapon system of the Space Force and highlighted initiatives in capability maturation, sustained space maneuver, and moving target indication systems to ensure combat power at scale.<br/> <img…",
       "date": "2026-12-11",
       "link": "https://www.spaceforce.mil/News/Article-Display/Article/4674278/cso-calls-for-space-force-to-arm-grow-guardian-force/"
-    },
-    {
-      "sourceId": "ussf",
-      "title": "Meink says funding coupled with excellence, vigilance needed to ensure US space superiority",
-      "summary": "In a keynote address at the Space Force Association’s Spacepower Conference, SECAF Meink highlighted rapid advancements in adversary space capabilities while detailing U.S.",
-      "date": "2026-12-11",
-      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4673833/meink-says-funding-coupled-with-excellence-vigilance-needed-to-ensure-us-space/"
     },
     {
       "sourceId": "dod",
@@ -283,38 +283,38 @@
     },
     {
       "sourceId": "spacecom",
+      "title": "Geminid meteor shower weather forecast: Will skies be clear across the US on Dec. 13-14?",
+      "summary": "Cloud cover and bitterly cold temperatures could hamper Geminid meteor shower viewing this weekend. Here's where the best conditions are expected across the U.S.",
+      "date": "2026-12-12",
+      "link": "https://www.space.com/stargazing/meteor-showers/geminid-meteor-shower-weather-forecast-will-skies-be-clear-across-the-us-on-dec-13-14"
+    },
+    {
+      "sourceId": "spacecom",
+      "title": "On this day in space! Dec. 12, 1967: NASA preps Pioneer 8 spacecraft to launch on a mission to study the sun",
+      "summary": "On Dec. 12, 1967, NASA was counting down to launch the Pioneer 8 spacecraft on a mission to study the sun. Liftoff occurred on Dec. 13. Here's why it mattered.",
+      "date": "2026-12-12",
+      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-12-2026"
+    },
+    {
+      "sourceId": "spacecom",
+      "title": "Watch an exclusive clip from NOVA's new Vera C. Rubin Telescope special, 'Universe in Motion' (video)",
+      "summary": "'You really feel your place in the universe. How small of a speck we are in the universe.'",
+      "date": "2026-12-12",
+      "link": "https://www.space.com/astronomy/watch-an-exclusive-clip-from-novas-new-vera-c-rubin-telescope-special-universe-in-motion-video"
+    },
+    {
+      "sourceId": "spacecom",
+      "title": "The Geminid meteor shower peaks Dec. 13-14 with up to 150 meteors per hour: Here's how to see it",
+      "summary": "One of the best meteor showers of the year is here.",
+      "date": "2026-12-12",
+      "link": "https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-peaks-dec-13-14-with-up-to-150-meteors-per-hour-heres-how-to-see-it"
+    },
+    {
+      "sourceId": "spacecom",
       "title": "On this day in space! Dec. 11, 1972: NASA's Apollo 17 astronauts land on the moon, the last crewed lunar landing of the 20st century",
       "summary": "On Dec. 11, 1972, Apollo 17 became the last mission to land humans on the moon in the 20th century. Here's why it mattered.",
       "date": "2026-12-11",
       "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-11-2026"
-    },
-    {
-      "sourceId": "spacecom",
-      "title": "Too cold for meteors? How to make your camera watch the Geminid meteor shower for you",
-      "summary": "The Geminid meteor shower peaks overnight on Dec. 13–14. Here's how to capture shooting stars without spending hours out in the cold.",
-      "date": "2026-12-11",
-      "link": "https://www.space.com/stargazing/too-cold-for-meteors-how-to-make-your-camera-watch-the-geminid-meteor-shower-for-you"
-    },
-    {
-      "sourceId": "spacecom",
-      "title": "Hannukah in space! NASA astronaut spins a dreidel aboard the International Space Station (video)",
-      "summary": "Happy Hanukkah!",
-      "date": "2026-12-11",
-      "link": "https://www.space.com/space-exploration/human-spaceflight/hannukah-in-space-nasa-astronaut-spins-a-dreidel-aboard-the-international-space-station-video"
-    },
-    {
-      "sourceId": "spacecom",
-      "title": "Watch the Geminid meteor shower peak online with these free livestreams",
-      "summary": "Tens of shooting stars could be visible each hour as the Geminid meteor shower hits peak activity overnight on Dec. 13-14. Here's how to watch all the action online.",
-      "date": "2026-12-11",
-      "link": "https://www.space.com/stargazing/meteor-showers/watch-the-geminid-meteor-shower-peak-online-with-these-free-livestreams"
-    },
-    {
-      "sourceId": "spacecom",
-      "title": "Not guilty! Black holes may not kill their galaxies after all",
-      "summary": "Everyone loves a twist in a murder mystery, and this one is a doozy! Black holes may not cut off star formation, thus \"killing\" their host galaxies at all, 13 years of astronomical data have shown.",
-      "date": "2026-12-11",
-      "link": "https://www.space.com/astronomy/black-holes/not-guilty-black-holes-may-not-kill-their-galaxies-after-all"
     },
     {
       "sourceId": "rspace",
