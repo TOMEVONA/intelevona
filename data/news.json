@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T05:27:18.199Z",
+  "updated": "2026-12-14T04:16:31.203Z",
   "articles": [
     {
       "sourceId": "spacenews",
@@ -178,6 +178,13 @@
     },
     {
       "sourceId": "ussf",
+      "title": "Inaugural Guardian Week strengthens ties across a growing Space Force",
+      "summary": "The first ever Guardian Week came to a close Saturday Dec. 12. The eight day gathering merged multiple preexisting Space Force events and brought together Guardians, families and mission partners.<br/> <img…",
+      "date": "2026-12-13",
+      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4674471/inaugural-guardian-week-strengthens-ties-across-a-growing-space-force/"
+    },
+    {
+      "sourceId": "ussf",
       "title": "CMSSF highlights Guardian integration across joint, allied, industry partners at Spacepower 2026",
       "summary": "During his keynote address at Spacepower Conference 2026, CMSSF Bentivegna emphasized the operational impact of embedding Guardians across the joint force, international coalitions and commercial industry.<br/> <img…",
       "date": "2026-12-13",
@@ -203,13 +210,6 @@
       "summary": "Winners of the 2026 Super Intelligence Challenge were announced today. The challenge brought together 50 teams from across the U.S. Space Force, competing over five weeks to deliver functional prototypes.<br/> <img…",
       "date": "2026-12-11",
       "link": "https://www.spaceforce.mil/News/Article-Display/Article/4674312/space-force-teams-put-super-intelligence-to-work/"
-    },
-    {
-      "sourceId": "ussf",
-      "title": "CSO calls for Space Force to arm, grow Guardian force",
-      "summary": "CSO Schiess emphasized that Guardians are the primary weapon system of the Space Force and highlighted initiatives in capability maturation, sustained space maneuver, and moving target indication systems to ensure combat power at scale.<br/> <img…",
-      "date": "2026-12-11",
-      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4674278/cso-calls-for-space-force-to-arm-grow-guardian-force/"
     },
     {
       "sourceId": "dod",
@@ -283,38 +283,38 @@
     },
     {
       "sourceId": "spacecom",
+      "title": "On this day in space! Dec. 13, 2012: China's Chang'e-2 spacecraft flies by asteroid Toutatis",
+      "summary": "On Dec. 13, 2012, a Chinese spacecraft flew by the asteroid Toutatis. Here's why it mattered.",
+      "date": "2026-12-13",
+      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-13-2026"
+    },
+    {
+      "sourceId": "spacecom",
+      "title": "As AI advances, can we still rely on encryption to secure satellite communications? (op-ed)",
+      "summary": "In designing the infrastructure over which our satellites will communicate, we have to consider what means of decryption might be available to foreign intelligence services in 20 or 30 years.",
+      "date": "2026-12-13",
+      "link": "https://www.space.com/space-exploration/satellites/as-ai-advances-can-we-still-rely-on-encryption-to-secure-satellite-communications-op-ed"
+    },
+    {
+      "sourceId": "spacecom",
+      "title": "'Mars Attacks!' at 30: Why Tim Burton's box-office bomb is actually a blast",
+      "summary": "An A-list cast, cutting-edge effects, and the end of the world as we know it? What could possibly go wrong?",
+      "date": "2026-12-13",
+      "link": "https://www.space.com/entertainment/space-movies-shows/mars-attacks-at-30-why-tim-burtons-box-office-bomb-is-actually-a-blast"
+    },
+    {
+      "sourceId": "spacecom",
+      "title": "A distant star's dusty disk may hold a portrait of our solar system as a baby",
+      "summary": "Simulations suggest that PDS 70, a young star 370 light-years away, may offer a glimpse of what our solar system looked like as its planets formed.",
+      "date": "2026-12-13",
+      "link": "https://www.space.com/astronomy/exoplanets/a-distant-stars-dusty-disk-may-hold-a-portrait-of-our-solar-system-as-a-baby"
+    },
+    {
+      "sourceId": "spacecom",
       "title": "Geminid meteor shower weather forecast: Will skies be clear across the US on Dec. 13-14?",
       "summary": "Cloud cover and bitterly cold temperatures could hamper Geminid meteor shower viewing this weekend. Here's where the best conditions are expected across the U.S.",
       "date": "2026-12-12",
       "link": "https://www.space.com/stargazing/meteor-showers/geminid-meteor-shower-weather-forecast-will-skies-be-clear-across-the-us-on-dec-13-14"
-    },
-    {
-      "sourceId": "spacecom",
-      "title": "On this day in space! Dec. 12, 1967: NASA preps Pioneer 8 spacecraft to launch on a mission to study the sun",
-      "summary": "On Dec. 12, 1967, NASA was counting down to launch the Pioneer 8 spacecraft on a mission to study the sun. Liftoff occurred on Dec. 13. Here's why it mattered.",
-      "date": "2026-12-12",
-      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-12-2026"
-    },
-    {
-      "sourceId": "spacecom",
-      "title": "Watch an exclusive clip from NOVA's new Vera C. Rubin Telescope special, 'Universe in Motion' (video)",
-      "summary": "'You really feel your place in the universe. How small of a speck we are in the universe.'",
-      "date": "2026-12-12",
-      "link": "https://www.space.com/astronomy/watch-an-exclusive-clip-from-novas-new-vera-c-rubin-telescope-special-universe-in-motion-video"
-    },
-    {
-      "sourceId": "spacecom",
-      "title": "The Geminid meteor shower peaks Dec. 13-14 with up to 150 meteors per hour: Here's how to see it",
-      "summary": "One of the best meteor showers of the year is here.",
-      "date": "2026-12-12",
-      "link": "https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-peaks-dec-13-14-with-up-to-150-meteors-per-hour-heres-how-to-see-it"
-    },
-    {
-      "sourceId": "spacecom",
-      "title": "On this day in space! Dec. 11, 1972: NASA's Apollo 17 astronauts land on the moon, the last crewed lunar landing of the 20st century",
-      "summary": "On Dec. 11, 1972, Apollo 17 became the last mission to land humans on the moon in the 20th century. Here's why it mattered.",
-      "date": "2026-12-11",
-      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-11-2026"
     },
     {
       "sourceId": "rspace",
@@ -423,6 +423,20 @@
     },
     {
       "sourceId": "nasa",
+      "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+      "summary": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration.",
+      "date": "2026-12-13",
+      "link": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/"
+    },
+    {
+      "sourceId": "nasa",
+      "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
+      "summary": "APOD Science APOD APOD: 2026 December 13 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+      "date": "2026-12-13",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/"
+    },
+    {
+      "sourceId": "nasa",
       "title": "APOD: 2026 December 12 – Phaethon’s Brood",
       "summary": "APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
       "date": "2026-12-12",
@@ -441,20 +455,6 @@
       "summary": "BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object translates, or changes location, from one point to another.",
       "date": "2026-12-11",
       "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/"
-    },
-    {
-      "sourceId": "nasa",
-      "title": "Motion of Free Falling Object",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object.",
-      "date": "2026-12-11",
-      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/"
-    },
-    {
-      "sourceId": "nasa",
-      "title": "Free Fall without Air Resistance",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object.",
-      "date": "2026-12-11",
-      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/"
     }
   ]
 }
