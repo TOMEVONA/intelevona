@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T10:40:05.886Z",
+  "updated": "2026-12-15T11:05:43.191Z",
   "articles": [
     {
       "sourceId": "spacenews",
@@ -283,6 +283,13 @@
     },
     {
       "sourceId": "spacecom",
+      "title": "Astronomers discover 2 supermassive black holes are locked in a record-breaking cosmic embrace",
+      "summary": "Using NASA's Chandra space telescope, astronomers have confirmed the existence of the tightest pair of binary supermassive black holes ever discovered at this stage of the universe's evolution.",
+      "date": "2026-12-15",
+      "link": "https://www.space.com/astronomy/black-holes/astronomers-discover-2-supermassive-black-holes-are-locked-in-a-record-breaking-cosmic-embrace"
+    },
+    {
+      "sourceId": "spacecom",
       "title": "On this day in space! Dec. 14, 1962: NASA's Mariner 2 spacecraft flies by Venus to make the 1st successful interplanetary flyby",
       "summary": "On Dec. 14, 1962, NASA's Mariner 2 spacecraft flew by Venus, but didn't snap any photos. Here's why it mattered anyway.",
       "date": "2026-12-14",
@@ -308,13 +315,6 @@
       "summary": "Rocket Lab launched an Earth-imaging satellite to orbit for a confidential customer this morning (Dec. 14), in a surprise liftoff that we learned about after the fact.",
       "date": "2026-12-14",
       "link": "https://www.space.com/space-exploration/launches-spacecraft/rocket-lab-electron-surprise-launch-confidential-customer-insight-in-shining-armor"
-    },
-    {
-      "sourceId": "spacecom",
-      "title": "Venus may have once been habitable — but for 10 times shorter than we thought",
-      "summary": "If life ever existed on Venus, it may only have lasted 300 million years, early in the planet's history.",
-      "date": "2026-12-14",
-      "link": "https://www.space.com/astronomy/venus/venus-may-have-once-been-habitable-but-for-10-times-shorter-than-we-thought"
     },
     {
       "sourceId": "rspace",
