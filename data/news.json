@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T04:45:53.746Z",
+  "updated": "2026-12-15T10:40:05.886Z",
   "articles": [
     {
       "sourceId": "spacenews",
@@ -178,6 +178,13 @@
     },
     {
       "sourceId": "ussf",
+      "title": "STARCOM accelerates Guardian development to support doubling of Space Force",
+      "summary": "The command will focus on a variety of strategies to meet surging operational demands, including expanded schoolhouse pipelines, purpose-built curricula and rigorous joint warfighter development.<br/> <img…",
+      "date": "2026-12-14",
+      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4677701/starcom-accelerates-guardian-development-to-support-doubling-of-space-force/"
+    },
+    {
+      "sourceId": "ussf",
       "title": "Inaugural Guardian Week strengthens ties across a growing Space Force",
       "summary": "The first ever Guardian Week came to a close Saturday Dec. 12. The eight day gathering merged multiple preexisting Space Force events and brought together Guardians, families and mission partners.<br/> <img…",
       "date": "2026-12-13",
@@ -205,11 +212,11 @@
       "link": "https://www.spaceforce.mil/News/Article-Display/Article/4674436/space-force-leaders-spouses-discuss-what-guardian-first-means-for-families/"
     },
     {
-      "sourceId": "ussf",
-      "title": "Space Force teams put super intelligence to work",
-      "summary": "Winners of the 2026 Super Intelligence Challenge were announced today. The challenge brought together 50 teams from across the U.S. Space Force, competing over five weeks to deliver functional prototypes.<br/> <img…",
-      "date": "2026-12-11",
-      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4674312/space-force-teams-put-super-intelligence-to-work/"
+      "sourceId": "dod",
+      "title": "Navy Establishes New Fleet, Strengthens Strategic Forces",
+      "summary": "The establishment of U.S. 9th Fleet aligns the Navy's strategic forces under a numbered fleet command and strengthens the service's command-and-control structure for the strategic deterrence mission.",
+      "date": "2026-12-14",
+      "link": "https://www.war.gov/News/News-Stories/Article/Article/4677245/navy-establishes-new-fleet-strengthens-strategic-forces/"
     },
     {
       "sourceId": "dod",
@@ -240,11 +247,32 @@
       "link": "https://www.war.gov/News/News-Stories/Article/Article/4672312/space-force-debuts-guardian-strike-workout-at-guardian-arena-iv/"
     },
     {
-      "sourceId": "dod",
-      "title": "Economic Report States Congress Must Fund DOW or Pay Later for Weakness",
-      "summary": "An economic analysis report about President Donald J. Trump's 2027 military budget request states that Congress will either fully fund the national defense or pay later for military and economic weakness.",
-      "date": "2026-12-09",
-      "link": "https://www.war.gov/News/News-Stories/Article/Article/4672432/economic-report-states-congress-must-fund-dow-or-pay-later-for-weakness/"
+      "sourceId": "viasat",
+      "title": "Sovereignty Through Control: A Practical Path for Allied Space Communications",
+      "summary": "For many allied nations, the sovereign-space debate begins with questions around what a country should own in orbit. The more practical question is what it must be able to control",
+      "date": "2026-12-14",
+      "link": "https://www.satellitetoday.com/opinion/2026/12/14/sovereignty-through-control-a-practical-path-for-allied-space-communications/"
+    },
+    {
+      "sourceId": "viasat",
+      "title": "European Maritime Safety Agency Awards $30 Million Satellite Intelligence Contract to Airbus, EUSI",
+      "summary": "The European Maritime Safety Agency (EMSA) has awarded a satellite intelligence contract worth 28 million Euros ($30.2 million) to European Space Imaging (EUSI) and Airbus. They will provide to the",
+      "date": "2026-12-14",
+      "link": "https://www.satellitetoday.com/government-military/2026/12/14/european-maritime-safety-agency-awards-30-million-satellite-intelligence-contract-to-airbus-eusi/"
+    },
+    {
+      "sourceId": "viasat",
+      "title": "Iceye Tactical Access Upgrade Brings Faster Satellite Imagery to Customers",
+      "summary": "Iceye is upgrading its Tactical Access product which will gives its customers faster access to satellite imagery. Iceye’s customers can now task, collect, and downlink Iceye’s Synthetic Aperture Radar (SAR)",
+      "date": "2026-12-14",
+      "link": "https://www.satellitetoday.com/imagery-and-sensing/2026/12/14/iceye-tactical-access-upgrade-brings-faster-satellite-imagery-to-customers/"
+    },
+    {
+      "sourceId": "viasat",
+      "title": "AST SpaceMobile and AT&T Reach New Data Handoff Milestone",
+      "summary": "AST SpaceMobile and AT&T have announced a key technical milestone around seamless voice and data handoff integration. The two companies have done handoffs of live voice calls and data on",
+      "date": "2026-12-14",
+      "link": "https://www.satellitetoday.com/mobility/2026/12/14/ast-spacemobile-and-att-reach-new-data-handoff-milestone/"
     },
     {
       "sourceId": "viasat",
@@ -254,67 +282,39 @@
       "link": "https://www.satellitetoday.com/government-military/2026/12/11/planet-wins-huge-european-defense-deal/"
     },
     {
-      "sourceId": "viasat",
-      "title": "Meridian Space and SES Partner to Target Sovereign Space Market",
-      "summary": "Meridian Space and SES are going to work together as both companies look to exploit opportunities in the growing sovereign space market. The two companies will look to advance interoperability",
-      "date": "2026-12-11",
-      "link": "https://www.satellitetoday.com/technology/2026/12/11/meridian-space-and-ses-partner-to-target-sovereign-space-market/"
-    },
-    {
-      "sourceId": "viasat",
-      "title": "Viasat Boosts Asian Airline’s IFC Capabilities",
-      "summary": "Viasat has announced some key milestones with a major airline in Asia. STARLUX, a Taipei-headquartered luxury carrier, will benefit from a series of technology upgrades. Every STARLUX aircraft now in",
-      "date": "2026-12-11",
-      "link": "https://www.satellitetoday.com/connectivity/2026/12/11/viasat-boosts-asian-airlines-ifc-capabilities/"
-    },
-    {
-      "sourceId": "viasat",
-      "title": "AIA Space Systems VP Steve Tomaszewski on US Space Policy Post-Midterms",
-      "summary": "In this SATShow preview video, Jeffrey Hill, executive chairman of the SATShow interviews Steve Jordan Tomaszewski, vice president of Space Systems at the Aerospace Industries Association (AIA). AIA represents around",
-      "date": "2026-12-10",
-      "link": "https://www.satellitetoday.com/video/2026/12/10/aia-space-systems-vp-steve-tomaszewski-on-us-space-policy-post-midterms/"
-    },
-    {
-      "sourceId": "viasat",
-      "title": "Elveo CEO Potarazu: Contiguous Spectrum and Lower Costs Set Us Apart in D2D",
-      "summary": "Earlier this year, Lynk and Omnispace completed their merger. The new company Elveo Mobile (Elveo) looks to carve out a strong position in the direct-to-device (D2D) space. Ramu Potarazu, CEO,",
-      "date": "2026-12-10",
-      "link": "https://www.satellitetoday.com/connectivity/2026/12/10/elveo-ceo-potarazu-contiguous-spectrum-and-lower-costs-set-us-apart-in-d2d/"
-    },
-    {
       "sourceId": "spacecom",
-      "title": "SpaceX launches classified Space Force mission from California (photos)",
-      "summary": "SpaceX launched the classified USSF-321 mission for the U.S. Space Force on Sunday (Dec. 13), perhaps lofting a set of satellites that will track missiles and other airborne threats.",
+      "title": "On this day in space! Dec. 14, 1962: NASA's Mariner 2 spacecraft flies by Venus to make the 1st successful interplanetary flyby",
+      "summary": "On Dec. 14, 1962, NASA's Mariner 2 spacecraft flew by Venus, but didn't snap any photos. Here's why it mattered anyway.",
       "date": "2026-12-14",
-      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-classified-space-force-launch-ussf-321"
+      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-14-2026"
     },
     {
       "sourceId": "spacecom",
-      "title": "On this day in space! Dec. 13, 2012: China's Chang'e-2 spacecraft flies by asteroid Toutatis",
-      "summary": "On Dec. 13, 2012, a Chinese spacecraft flew by the asteroid Toutatis. Here's why it mattered.",
-      "date": "2026-12-13",
-      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-13-2026"
+      "title": "SpaceX fires up Super Heavy, welcomes different Starship booster to Florida for 1st Space Coast launch (video, photos)",
+      "summary": "SpaceX test-fired its Super Heavy booster ahead of the next Starship test flight, which could occur as soon as Dec. 20. The company is also gearing up for the first Starship launch from Florida.",
+      "date": "2026-12-14",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-fires-up-super-heavy-welcomes-different-starship-booster-to-florida-for-1st-space-coast-launch-video-photos"
     },
     {
       "sourceId": "spacecom",
-      "title": "As AI advances, can we still rely on encryption to secure satellite communications? (op-ed)",
-      "summary": "In designing the infrastructure over which our satellites will communicate, we have to consider what means of decryption might be available to foreign intelligence services in 20 or 30 years.",
-      "date": "2026-12-13",
-      "link": "https://www.space.com/space-exploration/satellites/as-ai-advances-can-we-still-rely-on-encryption-to-secure-satellite-communications-op-ed"
+      "title": "Avengers: Doomsday homework guide: 7 essential post-Endgame movies and shows to watch before Doom arrives",
+      "summary": "Haven’t kept up with the MCU since Endgame? Don't worry, we've got your back with our Avengers: Doomsday homework guide.",
+      "date": "2026-12-14",
+      "link": "https://www.space.com/entertainment/space-movies-shows/avengers-doomsday-homework-guide-7-essential-post-endgame-movies-and-shows-to-watch-before-doom-arrives"
     },
     {
       "sourceId": "spacecom",
-      "title": "'Mars Attacks!' at 30: Why Tim Burton's box-office bomb is actually a blast",
-      "summary": "An A-list cast, cutting-edge effects, and the end of the world as we know it? What could possibly go wrong?",
-      "date": "2026-12-13",
-      "link": "https://www.space.com/entertainment/space-movies-shows/mars-attacks-at-30-why-tim-burtons-box-office-bomb-is-actually-a-blast"
+      "title": "Surprise! Rocket Lab launches mystery satellite for confidential customer (photo)",
+      "summary": "Rocket Lab launched an Earth-imaging satellite to orbit for a confidential customer this morning (Dec. 14), in a surprise liftoff that we learned about after the fact.",
+      "date": "2026-12-14",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/rocket-lab-electron-surprise-launch-confidential-customer-insight-in-shining-armor"
     },
     {
       "sourceId": "spacecom",
-      "title": "A distant star's dusty disk may hold a portrait of our solar system as a baby",
-      "summary": "Simulations suggest that PDS 70, a young star 370 light-years away, may offer a glimpse of what our solar system looked like as its planets formed.",
-      "date": "2026-12-13",
-      "link": "https://www.space.com/astronomy/exoplanets/a-distant-stars-dusty-disk-may-hold-a-portrait-of-our-solar-system-as-a-baby"
+      "title": "Venus may have once been habitable — but for 10 times shorter than we thought",
+      "summary": "If life ever existed on Venus, it may only have lasted 300 million years, early in the planet's history.",
+      "date": "2026-12-14",
+      "link": "https://www.space.com/astronomy/venus/venus-may-have-once-been-habitable-but-for-10-times-shorter-than-we-thought"
     },
     {
       "sourceId": "rspace",
@@ -423,38 +423,38 @@
     },
     {
       "sourceId": "nasa",
-      "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
-      "summary": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration.",
-      "date": "2026-12-13",
-      "link": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/"
+      "title": "APOD: 2026 December 15 – Filaments on the Rotating Sun",
+      "summary": "APOD Science APOD APOD: 2026 December 15 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+      "date": "2026-12-15",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/"
     },
     {
       "sourceId": "nasa",
-      "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
-      "summary": "APOD Science APOD APOD: 2026 December 13 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
-      "date": "2026-12-13",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/"
+      "title": "Many Shades of Lake Magadi",
+      "summary": "The hypersaline lake in southern Kenya displays various pinks, greens, and reds.",
+      "date": "2026-12-15",
+      "link": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/"
     },
     {
       "sourceId": "nasa",
-      "title": "APOD: 2026 December 12 – Phaethon’s Brood",
-      "summary": "APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
-      "date": "2026-12-12",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/"
+      "title": "NASA Invites Media to Boeing’s Starliner Launch",
+      "summary": "Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station. NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner spacecraft as early as January 2027 on an engineering mission called Starliner-1.",
+      "date": "2026-12-14",
+      "link": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/"
     },
     {
       "sourceId": "nasa",
-      "title": "Historical Wind Tunnel Gallery",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently used by NASA.",
-      "date": "2026-12-11",
-      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/"
+      "title": "Cyclones Spinning in Opposite Directions",
+      "summary": "The VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite captured this image on December 10, 2026. In it, two tropical cyclones churned side by side as near-mirror images over the Indian Ocean.",
+      "date": "2026-12-14",
+      "link": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/"
     },
     {
       "sourceId": "nasa",
-      "title": "Basic Object Motion",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object translates, or changes location, from one point to another.",
-      "date": "2026-12-11",
-      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/"
+      "title": "NASA Data to Discovery Challenge",
+      "summary": "The NASA Data to Discovery Challenge invites researchers to mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help protect crew health and sustain food systems for Artemis and future lunar and Mars missions.",
+      "date": "2026-12-14",
+      "link": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/"
     }
   ]
 }
