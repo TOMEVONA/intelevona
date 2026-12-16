@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-16T06:52:12.136Z",
+  "updated": "2026-12-16T21:35:19.109Z",
   "articles": [
+    {
+      "sourceId": "spacenews",
+      "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
+      "summary": "Designed to support the full spectrum of satellite platforms from lower-cost, highly adaptable SmallGEO satellites to large-scale BigGEO telecommunications platforms, multi-orbit constellations, and complex scientific observatories the MVPCU establishes a",
+      "date": "2026-12-16",
+      "link": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/"
+    },
+    {
+      "sourceId": "spacenews",
+      "title": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities",
+      "summary": "PETERSBURG, FL – December 16, 2026 – Seagate Space Corporation and LEAP have signed a Memorandum of Understanding (MoU) to advance offshore launch capabilities, expanding the geographic reach and operational",
+      "date": "2026-12-16",
+      "link": "https://spacenews.com/seagate-space-and-leap-partner-to-expand-offshore-launch-capabilities/"
+    },
+    {
+      "sourceId": "spacenews",
+      "title": "The Space Industry’s Next Giant Leap Starts at Purdue",
+      "summary": "For generations, Purdue University has helped educate and train the professionals at the heart of America’s space program. The post The Space Industry’s Next Giant Leap Starts at Purdue appeared first on SpaceNews .",
+      "date": "2026-12-16",
+      "link": "https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/"
+    },
     {
       "sourceId": "spacenews",
       "title": "What comes next for the Space Development Agency",
@@ -14,27 +35,6 @@
       "summary": "Schiess outlines plans to delegate authority over technical requirements and seek greater flexibility from Congress. The post Space Force targets budget and procurement rules in next phase of reforms appeared first on SpaceNews .",
       "date": "2026-12-10",
       "link": "https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/"
-    },
-    {
-      "sourceId": "spacenews",
-      "title": "A new test for Space Force acquisition",
-      "summary": "In this episode, SpaceNews’ Mike Gruss talks with Space Force acquisition chief Erich Hernandez-Baquero at the Spacepower conference. He describes the bottlenecks to moving faster, what needs to be done",
-      "date": "2026-12-10",
-      "link": "https://spacenews.com/a-new-test-for-space-force-acquisition/"
-    },
-    {
-      "sourceId": "spacenews",
-      "title": "Finding the gaps in space situational awareness",
-      "summary": "In this episode, SpaceNews’ Mike Gruss sits down with Michel Friedling, the CEO of Look Up Space. Friedling explains the demand for space surveillance data, the difference between threats and",
-      "date": "2026-12-09",
-      "link": "https://spacenews.com/finding-the-gaps-in-space-situational-awareness/"
-    },
-    {
-      "sourceId": "spacenews",
-      "title": "AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale",
-      "summary": "The AnySignal AstroModem S1 radio enables both commercial communications and secure military waveforms in a compact, reconfigurable radio for missions across all domains. AnySignal, a U.S.-based aerospace company expands its",
-      "date": "2026-12-09",
-      "link": "https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale/"
     },
     {
       "sourceId": "tectonic",
@@ -178,6 +178,13 @@
     },
     {
       "sourceId": "ussf",
+      "title": "Space Force growth plan prioritizes selective talent and resilient infrastructure",
+      "summary": "Senior leaders at SFA’s Spacepower Conference emphasized during the two-part “Growing the Force” panel series how the USSF plans to add and develop roughly 5,000 Guardians while modernizing the installations, support systems and operating locations that underpin the…",
+      "date": "2026-12-16",
+      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4679705/space-force-growth-plan-prioritizes-selective-talent-and-resilient-infrastructu/"
+    },
+    {
+      "sourceId": "ussf",
       "title": "STARCOM accelerates Guardian development to support doubling of Space Force",
       "summary": "The command will focus on a variety of strategies to meet surging operational demands, including expanded schoolhouse pipelines, purpose-built curricula and rigorous joint warfighter development.<br/> <img…",
       "date": "2026-12-14",
@@ -205,11 +212,25 @@
       "link": "https://www.spaceforce.mil/News/Article-Display/Article/4674431/remarks-by-cso-gen-douglas-schiess-at-the-space-force-associations-spacepower-c/"
     },
     {
-      "sourceId": "ussf",
-      "title": "Space Force leaders, spouses discuss what ‘Guardian First’ means for families",
-      "summary": "The Senior Leaders’ and Spouses’ Perspectives panel, held at the Space Force Association’s Spacepower Conference, focused on key issues including spouse employment and access to supportive services.<br/> <img…",
-      "date": "2026-12-12",
-      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4674436/space-force-leaders-spouses-discuss-what-guardian-first-means-for-families/"
+      "sourceId": "dod",
+      "title": "MyPay Mobile App Rolls Out, Seen as 'Boon' for Workforce",
+      "summary": "To ensure accurate pay for service members and War Department civilians, there's now an app for that. The myPay app is available from the DFAS website and mobile app stores.",
+      "date": "2026-12-16",
+      "link": "https://www.war.gov/News/News-Stories/Article/Article/4678324/mypay-mobile-app-rolls-out-seen-as-boon-for-workforce/"
+    },
+    {
+      "sourceId": "dod",
+      "title": "Hegseth Says U.S. Must Stay Ahead in Emerging Military Technology",
+      "summary": "Nations that lag in autonomy, robotics and super intelligence will continue to lag, and those that are ahead can make strides much faster, Secretary of War Pete Hegseth said at the Project Agincourt Industry Day.",
+      "date": "2026-12-15",
+      "link": "https://www.war.gov/News/News-Stories/Article/Article/4678067/hegseth-says-us-must-stay-ahead-in-emerging-military-technology/"
+    },
+    {
+      "sourceId": "dod",
+      "title": "U.S., Morocco Partner for Casualty Evacuation Test",
+      "summary": "U.S. Africa Command and the Royal Moroccan Armed Forces partnered with a super intelligence-enabled, autonomous flight software company for a flight demonstration as part of a simulated autonomous casualty evacuation.",
+      "date": "2026-12-15",
+      "link": "https://www.war.gov/News/News-Stories/Article/Article/4678176/us-morocco-partner-for-casualty-evacuation-test/"
     },
     {
       "sourceId": "dod",
@@ -226,25 +247,32 @@
       "link": "https://www.war.gov/News/News-Stories/Article/Article/4673947/2nd-infantry-division-expands-aerial-reconnaissance-with-new-drones/"
     },
     {
-      "sourceId": "dod",
-      "title": "Combat Weather Squadron Airmen Demonstrate Capabilities During Training Center Rotation",
-      "summary": "Airmen assigned to the 18th Combat Weather Squadron continued delivering forecasts during simulated network disruptions at Fort Irwin, California, and issued flood warnings that prompted Army units to relocate.",
-      "date": "2026-12-11",
-      "link": "https://www.war.gov/News/News-Stories/Article/Article/4673919/combat-weather-squadron-airmen-demonstrate-capabilities-during-training-center/"
+      "sourceId": "viasat",
+      "title": "Viasat and ESA Launch New ELEOSYS Initiative for European D2D",
+      "summary": "Viasat and the European Space Agency (ESA) announced a new initiative in Europe for direct-to-device (D2D) called ELEOSYS, a multi-year project to advance Low-Earth Orbit (LEO) technology for D2D and",
+      "date": "2026-12-16",
+      "link": "https://www.satellitetoday.com/connectivity/2026/12/16/viasat-and-esa-launch-new-eleosys-initiative-for-european-d2d/"
     },
     {
-      "sourceId": "dod",
-      "title": "Civil Engineer Squadron Builds Drone Replicas for EOD Training",
-      "summary": "Airmen at Little Rock Air Force Base, Ark., saved an estimated $60,000 a year by building replica training drones that give service members hands-on practice responding to a growing battlefield threat.",
-      "date": "2026-12-10",
-      "link": "https://www.war.gov/News/News-Stories/Article/Article/4673455/civil-engineer-squadron-builds-drone-replicas-for-eod-training/"
+      "sourceId": "viasat",
+      "title": "Rocket Lab Set to Close Iridium Acquisition With FCC Approval",
+      "summary": "Rocket Lab is set to close on its acquisition of Iridium after receiving FCC approval on Tuesday. Rocket Lab said it has received all regulatory approvals and the transaction is",
+      "date": "2026-12-16",
+      "link": "https://www.satellitetoday.com/finance/2026/12/16/rocket-lab-set-to-close-iridium-acquisition-with-fcc-approval/"
     },
     {
-      "sourceId": "dod",
-      "title": "Space Force Debuts Guardian Strike Workout at Guardian Arena IV",
-      "summary": "The Space Force introduced Guardian Strike, a hero workout, that marked the opening of the fourth annual Guardian Arena and the start of Guardian Week at Patrick Space Force Base, Fla.",
-      "date": "2026-12-10",
-      "link": "https://www.war.gov/News/News-Stories/Article/Article/4672312/space-force-debuts-guardian-strike-workout-at-guardian-arena-iv/"
+      "sourceId": "viasat",
+      "title": "Arianespace CEO Cavaillolès Makes Move to Maiaspace",
+      "summary": "In a surprise move, Arianespace CEO David Cavaillolès moves to take the helm of Maiaspace, another ArianeGroup company. ArianeGroup created Maiaspace in 2022 to develop the first European reusable minilauncher.",
+      "date": "2026-12-16",
+      "link": "https://www.satellitetoday.com/people/2026/12/16/arianespace-ceo-cavailloles-makes-move-to-maiaspace/"
+    },
+    {
+      "sourceId": "viasat",
+      "title": "PQC for Space Companies: Expert Advice After the NSA Warning",
+      "summary": "The security of critical infrastructure has been a huge topic in recent weeks. These discussions were ramped up when the National Security Agency (NSA) put out a recent advisory advising",
+      "date": "2026-12-16",
+      "link": "https://www.satellitetoday.com/cybersecurity/2026/12/16/pqc-for-space-companies-expert-advice-after-the-nsa-warning/"
     },
     {
       "sourceId": "viasat",
@@ -254,67 +282,39 @@
       "link": "https://www.satellitetoday.com/manufacturing/2026/12/15/terma-completes-space-inventor-acquisition/"
     },
     {
-      "sourceId": "viasat",
-      "title": "Rocket Lab Signs $591 Million Manufacturing Contract with Viasat",
-      "summary": "Rocket Lab has won a huge new satellite contract from Viasat, as the operator looks to make its mark in the Direct-to-Device (D2D) space. It is a $591 million contract",
-      "date": "2026-12-15",
-      "link": "https://www.satellitetoday.com/manufacturing/2026/12/15/rocket-lab-signs-591-million-manufacturing-contract-with-viasat/"
-    },
-    {
-      "sourceId": "viasat",
-      "title": "Vantor Wins New NGA Contract for Global 3D Terrain Coverage",
-      "summary": "Vantor has won a new U.S. Government contract from the National Geospatial-Intelligence Agency (NGA) that will aim to give the NGA high-resolution 3D terrain coverage of priority locations across multiple",
-      "date": "2026-12-15",
-      "link": "https://www.satellitetoday.com/earth-observation/2026/12/15/vantor-wins-new-nga-contract-for-global-3d-terrain-coverage/"
-    },
-    {
-      "sourceId": "viasat",
-      "title": "Sovereignty Through Control: A Practical Path for Allied Space Communications",
-      "summary": "For many allied nations, the sovereign-space debate begins with questions around what a country should own in orbit. The more practical question is what it must be able to control",
-      "date": "2026-12-14",
-      "link": "https://www.satellitetoday.com/opinion/2026/12/14/sovereignty-through-control-a-practical-path-for-allied-space-communications/"
-    },
-    {
-      "sourceId": "viasat",
-      "title": "European Maritime Safety Agency Awards $30 Million Satellite Intelligence Contract to Airbus, EUSI",
-      "summary": "The European Maritime Safety Agency (EMSA) has awarded a satellite intelligence contract worth 28 million Euros ($30.2 million) to European Space Imaging (EUSI) and Airbus. They will provide to the",
-      "date": "2026-12-14",
-      "link": "https://www.satellitetoday.com/government-military/2026/12/14/european-maritime-safety-agency-awards-30-million-satellite-intelligence-contract-to-airbus-eusi/"
+      "sourceId": "spacecom",
+      "title": "'Rogue One' at 10: Why didn't Lucasfilm learn more lessons from the 'Star Wars' film that broke the mold?",
+      "summary": "The 'how we stole the Death Star plans' movie may just be the boldest movie in the franchise's history.",
+      "date": "2026-12-16",
+      "link": "https://www.space.com/entertainment/space-movies-shows/rogue-one-at-10-why-didnt-lucasfilm-learn-more-lessons-from-the-star-wars-film-that-broke-the-mold"
     },
     {
       "sourceId": "spacecom",
-      "title": "A dead NASA Mars orbiter could help find a 'holy grail' in the search for Red Planet life",
-      "summary": "Life on Mars is not guaranteed, but we can keep searching. Odyssey's 25 years of data could include evidence of hotspots with potentially habitable conditions.",
-      "date": "2026-12-15",
-      "link": "https://www.space.com/astronomy/mars/a-dead-nasa-mars-orbiter-could-help-find-a-holy-grail-in-the-search-for-red-planet-life"
+      "title": "On this day in space! Dec. 16, 1962: NASA launches Explorer 16 spacecraft to hunt micrometeoroids near Earth",
+      "summary": "On Dec. 16, 1962, NASA launched the Explorer 16 spacecraft to study micrometeoroids near Earth. Here's why it mattered.",
+      "date": "2026-12-16",
+      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-16-2026"
     },
     {
       "sourceId": "spacecom",
-      "title": "'Fallout' season 3 teaser trailer shows off the series' iconic giant robot, Liberty Prime (video)",
-      "summary": "“You still don't get it... You’re not the scariest thing out here anymore.\"",
-      "date": "2026-12-15",
-      "link": "https://www.space.com/entertainment/space-movies-shows/fallout-season-3-teaser-trailer-shows-off-the-series-iconic-giant-robot-liberty-prime-video"
+      "title": "Good night, moon: Lunar gravity affects human sleep patterns, study suggests",
+      "summary": "Could the moon's gravity be influencing your sleep here on Earth? It's possible, scientists say.",
+      "date": "2026-12-16",
+      "link": "https://www.space.com/astronomy/moon/good-night-moon-lunar-gravity-affects-human-sleep-patterns-study-suggests"
     },
     {
       "sourceId": "spacecom",
-      "title": "On this day in space! Dec. 15, 1612: An astronomer observes the Andromeda Galaxy with a telescope for the 1st time",
-      "summary": "On Dec. 15, 1612, the Andromeda galaxy was seen through a telescope for the first time by a German astronomer named Simon Marius. Here's why it mattered.",
-      "date": "2026-12-15",
-      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-15-2026"
+      "title": "A distant alien worlds could be 'faking' signs of habitability, fooling scientists in the hunt for life",
+      "summary": "Starlight from TRAPPIST-1 can mimic gold-standard signs of alien life on its planets and trick astronomers into detecting biology where none exists, a new study finds.",
+      "date": "2026-12-16",
+      "link": "https://www.space.com/astronomy/exoplanets/a-distant-alien-worlds-could-be-faking-signs-of-habitability-fooling-scientists-in-the-hunt-for-life"
     },
     {
       "sourceId": "spacecom",
-      "title": "'Avengers: Doomsday': What is Battleworld?",
-      "summary": "Battleworld is set to be the new battleground in the Avengers saga, but what is this place, and do you need a passport for it?",
-      "date": "2026-12-15",
-      "link": "https://www.space.com/entertainment/space-movies-shows/avengers-doomsday-what-is-battleworld"
-    },
-    {
-      "sourceId": "spacecom",
-      "title": "NASA's next-generation Roman Space Telescope arrives at its orbital parking spot to start unveiling the cosmos",
-      "summary": "Fresh off the rush of its incredible first images, NASA's latest space telescope has reached its deep-space destination.",
-      "date": "2026-12-15",
-      "link": "https://www.space.com/astronomy/nasas-next-generation-roman-space-telescope-arrives-at-its-orbital-parking-spot-to-start-unveiling-the-cosmos"
+      "title": "A new era of Mars science? Company to launch 1st fully commercial Red Planet orbiter in 2028",
+      "summary": "The startup Lore Space plans to establish a pipeline of scientific space exploration, beginning in 2028 with the launch of the Mars-1 orbiter.",
+      "date": "2026-12-16",
+      "link": "https://www.space.com/astronomy/mars/a-new-era-of-mars-science-company-to-launch-1st-fully-commercial-red-planet-orbiter-in-2028"
     },
     {
       "sourceId": "rspace",
@@ -423,38 +423,38 @@
     },
     {
       "sourceId": "nasa",
-      "title": "APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula",
-      "summary": "APOD Science APOD APOD: 2026 December 16 – LBN… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+      "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
+      "summary": "Adapted from Fishwater Films’ The Spectrum of Life for NASA’s Earth Information Center, this short documentary features NASA’s BioSCape campaign.",
       "date": "2026-12-16",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/"
+      "link": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/"
     },
     {
       "sourceId": "nasa",
-      "title": "Aqua Satellite Eyes Punjab Fires",
-      "summary": "The aging satellite’s changing orbit provided an unusual glimpse of late-afternoon crop fires in northern India.",
+      "title": "OSIRIS-APEX Sees Earth from a Distance",
+      "summary": "NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025, as it passed about 2,100 miles above the planet’s surface. In comparison, satellites in low Earth orbit are typically at altitudes up to about 1,200 miles (2,000 kilometers).",
       "date": "2026-12-16",
-      "link": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/"
+      "link": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/"
     },
     {
       "sourceId": "nasa",
-      "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
-      "summary": "Through NASA’s Office of STEM Engagement, interns contribute to agency projects while learning from NASA mentors and gaining the technical skills and hands-on experience needed to pursue careers in space exploration.",
+      "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
+      "summary": "Scientists looking for signs of habitability on distant planets may be able to find extraterrestrial oceans by spotting light reflected off their liquid surfaces.",
       "date": "2026-12-16",
-      "link": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/"
+      "link": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/"
     },
     {
       "sourceId": "nasa",
-      "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
-      "summary": "Editor’s note: This advisory was updated on Dec. 15, 2026, to correct the number of Dragon port relocations at the International Space Station.",
-      "date": "2026-12-15",
-      "link": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/"
+      "title": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
+      "summary": "What does a highly specialized plumber for rockets look like? Meet Micah Jones. He will humbly tell you he, “puts tubing and components together to make things work” at NASA’s Stennis Space Center near Bay St. Louis, Mississippi.",
+      "date": "2026-12-16",
+      "link": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/"
     },
     {
       "sourceId": "nasa",
-      "title": "Great Egret at NASA Kennedy",
-      "summary": "A great egret takes flight on Nov. 24, 2026, over the wetlands of the Merritt Island Wildlife Refuge. The refuge shares a border with NASA’s Kennedy Space Center in Florida.",
-      "date": "2026-12-15",
-      "link": "https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy/"
+      "title": "NASA’s Hubble Catches an Exploding Star",
+      "summary": "This Hubble image builds on one of the mission’s defining scientific legacies: measuring the expansion rate of the universe, or the Hubble Constant.",
+      "date": "2026-12-16",
+      "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/"
     }
   ]
 }
