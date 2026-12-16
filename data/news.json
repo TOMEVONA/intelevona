@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T11:05:43.191Z",
+  "updated": "2026-12-16T06:24:21.401Z",
   "articles": [
     {
       "sourceId": "spacenews",
@@ -178,27 +178,6 @@
     },
     {
       "sourceId": "ussf",
-      "title": "STARCOM accelerates Guardian development to support doubling of Space Force",
-      "summary": "The command will focus on a variety of strategies to meet surging operational demands, including expanded schoolhouse pipelines, purpose-built curricula and rigorous joint warfighter development.<br/> <img…",
-      "date": "2026-12-14",
-      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4677701/starcom-accelerates-guardian-development-to-support-doubling-of-space-force/"
-    },
-    {
-      "sourceId": "ussf",
-      "title": "Inaugural Guardian Week strengthens ties across a growing Space Force",
-      "summary": "The first ever Guardian Week came to a close Saturday Dec. 12. The eight day gathering merged multiple preexisting Space Force events and brought together Guardians, families and mission partners.<br/> <img…",
-      "date": "2026-12-13",
-      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4674471/inaugural-guardian-week-strengthens-ties-across-a-growing-space-force/"
-    },
-    {
-      "sourceId": "ussf",
-      "title": "CMSSF highlights Guardian integration across joint, allied, industry partners at Spacepower 2026",
-      "summary": "During his keynote address at Spacepower Conference 2026, CMSSF Bentivegna emphasized the operational impact of embedding Guardians across the joint force, international coalitions and commercial industry.<br/> <img…",
-      "date": "2026-12-13",
-      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4674448/cmssf-highlights-guardian-integration-across-joint-allied-industry-partners-at/"
-    },
-    {
-      "sourceId": "ussf",
       "title": "Remarks by CSO Gen. Douglas Schiess at the Space Force Association’s Spacepower Conference 2026",
       "summary": "In his keynote address Chief of Space Operations Gen. Douglas Schiess emphasized developing and equipping Guardians to deliver space superiority for the Joint and Combined Force.<br/>",
       "date": "2026-12-12",
@@ -210,6 +189,27 @@
       "summary": "The Senior Leaders’ and Spouses’ Perspectives panel, held at the Space Force Association’s Spacepower Conference, focused on key issues including spouse employment and access to supportive services.<br/> <img…",
       "date": "2026-12-12",
       "link": "https://www.spaceforce.mil/News/Article-Display/Article/4674436/space-force-leaders-spouses-discuss-what-guardian-first-means-for-families/"
+    },
+    {
+      "sourceId": "ussf",
+      "title": "Space Force teams put super intelligence to work",
+      "summary": "Winners of the 2026 Super Intelligence Challenge were announced today. The challenge brought together 50 teams from across the U.S. Space Force, competing over five weeks to deliver functional prototypes.<br/> <img…",
+      "date": "2026-12-11",
+      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4674312/space-force-teams-put-super-intelligence-to-work/"
+    },
+    {
+      "sourceId": "ussf",
+      "title": "CSO calls for Space Force to arm, grow Guardian force",
+      "summary": "CSO Schiess emphasized that Guardians are the primary weapon system of the Space Force and highlighted initiatives in capability maturation, sustained space maneuver, and moving target indication systems to ensure combat power at scale.<br/> <img…",
+      "date": "2026-12-11",
+      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4674278/cso-calls-for-space-force-to-arm-grow-guardian-force/"
+    },
+    {
+      "sourceId": "ussf",
+      "title": "Meink says funding coupled with excellence, vigilance needed to ensure US space superiority",
+      "summary": "In a keynote address at the Space Force Association’s Spacepower Conference, SECAF Meink highlighted rapid advancements in adversary space capabilities while detailing U.S.",
+      "date": "2026-12-11",
+      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4673833/meink-says-funding-coupled-with-excellence-vigilance-needed-to-ensure-us-space/"
     },
     {
       "sourceId": "dod",
@@ -248,6 +248,27 @@
     },
     {
       "sourceId": "viasat",
+      "title": "Terma Completes Space Inventor Acquisition",
+      "summary": "Terma has completed its acquisition of Space Inventor as it looks to boost its position in the Northern European space market. Space Inventor brings satellite platforms, onboard equipment and experience",
+      "date": "2026-12-15",
+      "link": "https://www.satellitetoday.com/manufacturing/2026/12/15/terma-completes-space-inventor-acquisition/"
+    },
+    {
+      "sourceId": "viasat",
+      "title": "Rocket Lab Signs $591 Million Manufacturing Contract with Viasat",
+      "summary": "Rocket Lab has won a huge new satellite contract from Viasat, as the operator looks to make its mark in the Direct-to-Device (D2D) space. It is a $591 million contract",
+      "date": "2026-12-15",
+      "link": "https://www.satellitetoday.com/manufacturing/2026/12/15/rocket-lab-signs-591-million-manufacturing-contract-with-viasat/"
+    },
+    {
+      "sourceId": "viasat",
+      "title": "Vantor Wins New NGA Contract for Global 3D Terrain Coverage",
+      "summary": "Vantor has won a new U.S. Government contract from the National Geospatial-Intelligence Agency (NGA) that will aim to give the NGA high-resolution 3D terrain coverage of priority locations across multiple",
+      "date": "2026-12-15",
+      "link": "https://www.satellitetoday.com/earth-observation/2026/12/15/vantor-wins-new-nga-contract-for-global-3d-terrain-coverage/"
+    },
+    {
+      "sourceId": "viasat",
       "title": "Sovereignty Through Control: A Practical Path for Allied Space Communications",
       "summary": "For many allied nations, the sovereign-space debate begins with questions around what a country should own in orbit. The more practical question is what it must be able to control",
       "date": "2026-12-14",
@@ -261,60 +282,39 @@
       "link": "https://www.satellitetoday.com/government-military/2026/12/14/european-maritime-safety-agency-awards-30-million-satellite-intelligence-contract-to-airbus-eusi/"
     },
     {
-      "sourceId": "viasat",
-      "title": "Iceye Tactical Access Upgrade Brings Faster Satellite Imagery to Customers",
-      "summary": "Iceye is upgrading its Tactical Access product which will gives its customers faster access to satellite imagery. Iceye’s customers can now task, collect, and downlink Iceye’s Synthetic Aperture Radar (SAR)",
-      "date": "2026-12-14",
-      "link": "https://www.satellitetoday.com/imagery-and-sensing/2026/12/14/iceye-tactical-access-upgrade-brings-faster-satellite-imagery-to-customers/"
-    },
-    {
-      "sourceId": "viasat",
-      "title": "AST SpaceMobile and AT&T Reach New Data Handoff Milestone",
-      "summary": "AST SpaceMobile and AT&T have announced a key technical milestone around seamless voice and data handoff integration. The two companies have done handoffs of live voice calls and data on",
-      "date": "2026-12-14",
-      "link": "https://www.satellitetoday.com/mobility/2026/12/14/ast-spacemobile-and-att-reach-new-data-handoff-milestone/"
-    },
-    {
-      "sourceId": "viasat",
-      "title": "Planet Wins Huge European Defense Deal",
-      "summary": "Planet Labs (Planet) has won a huge multi-year European defense deal worth 450 million euros ($487.6 million). It is a contract expansion deal with a European defense and intelligence customer",
-      "date": "2026-12-11",
-      "link": "https://www.satellitetoday.com/government-military/2026/12/11/planet-wins-huge-european-defense-deal/"
-    },
-    {
       "sourceId": "spacecom",
-      "title": "Astronomers discover 2 supermassive black holes are locked in a record-breaking cosmic embrace",
-      "summary": "Using NASA's Chandra space telescope, astronomers have confirmed the existence of the tightest pair of binary supermassive black holes ever discovered at this stage of the universe's evolution.",
+      "title": "A dead NASA Mars orbiter could help find a 'holy grail' in the search for Red Planet life",
+      "summary": "Life on Mars is not guaranteed, but we can keep searching. Odyssey's 25 years of data could include evidence of hotspots with potentially habitable conditions.",
       "date": "2026-12-15",
-      "link": "https://www.space.com/astronomy/black-holes/astronomers-discover-2-supermassive-black-holes-are-locked-in-a-record-breaking-cosmic-embrace"
+      "link": "https://www.space.com/astronomy/mars/a-dead-nasa-mars-orbiter-could-help-find-a-holy-grail-in-the-search-for-red-planet-life"
     },
     {
       "sourceId": "spacecom",
-      "title": "On this day in space! Dec. 14, 1962: NASA's Mariner 2 spacecraft flies by Venus to make the 1st successful interplanetary flyby",
-      "summary": "On Dec. 14, 1962, NASA's Mariner 2 spacecraft flew by Venus, but didn't snap any photos. Here's why it mattered anyway.",
-      "date": "2026-12-14",
-      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-14-2026"
+      "title": "'Fallout' season 3 teaser trailer shows off the series' iconic giant robot, Liberty Prime (video)",
+      "summary": "“You still don't get it... You’re not the scariest thing out here anymore.\"",
+      "date": "2026-12-15",
+      "link": "https://www.space.com/entertainment/space-movies-shows/fallout-season-3-teaser-trailer-shows-off-the-series-iconic-giant-robot-liberty-prime-video"
     },
     {
       "sourceId": "spacecom",
-      "title": "SpaceX fires up Super Heavy, welcomes different Starship booster to Florida for 1st Space Coast launch (video, photos)",
-      "summary": "SpaceX test-fired its Super Heavy booster ahead of the next Starship test flight, which could occur as soon as Dec. 20. The company is also gearing up for the first Starship launch from Florida.",
-      "date": "2026-12-14",
-      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-fires-up-super-heavy-welcomes-different-starship-booster-to-florida-for-1st-space-coast-launch-video-photos"
+      "title": "On this day in space! Dec. 15, 1612: An astronomer observes the Andromeda Galaxy with a telescope for the 1st time",
+      "summary": "On Dec. 15, 1612, the Andromeda galaxy was seen through a telescope for the first time by a German astronomer named Simon Marius. Here's why it mattered.",
+      "date": "2026-12-15",
+      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-15-2026"
     },
     {
       "sourceId": "spacecom",
-      "title": "Avengers: Doomsday homework guide: 7 essential post-Endgame movies and shows to watch before Doom arrives",
-      "summary": "Haven’t kept up with the MCU since Endgame? Don't worry, we've got your back with our Avengers: Doomsday homework guide.",
-      "date": "2026-12-14",
-      "link": "https://www.space.com/entertainment/space-movies-shows/avengers-doomsday-homework-guide-7-essential-post-endgame-movies-and-shows-to-watch-before-doom-arrives"
+      "title": "'Avengers: Doomsday': What is Battleworld?",
+      "summary": "Battleworld is set to be the new battleground in the Avengers saga, but what is this place, and do you need a passport for it?",
+      "date": "2026-12-15",
+      "link": "https://www.space.com/entertainment/space-movies-shows/avengers-doomsday-what-is-battleworld"
     },
     {
       "sourceId": "spacecom",
-      "title": "Surprise! Rocket Lab launches mystery satellite for confidential customer (photo)",
-      "summary": "Rocket Lab launched an Earth-imaging satellite to orbit for a confidential customer this morning (Dec. 14), in a surprise liftoff that we learned about after the fact.",
-      "date": "2026-12-14",
-      "link": "https://www.space.com/space-exploration/launches-spacecraft/rocket-lab-electron-surprise-launch-confidential-customer-insight-in-shining-armor"
+      "title": "NASA's next-generation Roman Space Telescope arrives at its orbital parking spot to start unveiling the cosmos",
+      "summary": "Fresh off the rush of its incredible first images, NASA's latest space telescope has reached its deep-space destination.",
+      "date": "2026-12-15",
+      "link": "https://www.space.com/astronomy/nasas-next-generation-roman-space-telescope-arrives-at-its-orbital-parking-spot-to-start-unveiling-the-cosmos"
     },
     {
       "sourceId": "rspace",
@@ -423,38 +423,38 @@
     },
     {
       "sourceId": "nasa",
-      "title": "APOD: 2026 December 15 – Filaments on the Rotating Sun",
-      "summary": "APOD Science APOD APOD: 2026 December 15 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+      "title": "APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula",
+      "summary": "APOD Science APOD APOD: 2026 December 16 – LBN… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+      "date": "2026-12-16",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/"
+    },
+    {
+      "sourceId": "nasa",
+      "title": "Aqua Satellite Eyes Punjab Fires",
+      "summary": "The aging satellite’s changing orbit provided an unusual glimpse of late-afternoon crop fires in northern India.",
+      "date": "2026-12-16",
+      "link": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/"
+    },
+    {
+      "sourceId": "nasa",
+      "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
+      "summary": "Through NASA’s Office of STEM Engagement, interns contribute to agency projects while learning from NASA mentors and gaining the technical skills and hands-on experience needed to pursue careers in space exploration.",
+      "date": "2026-12-16",
+      "link": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/"
+    },
+    {
+      "sourceId": "nasa",
+      "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
+      "summary": "Editor’s note: This advisory was updated on Dec. 15, 2026, to correct the number of Dragon port relocations at the International Space Station.",
       "date": "2026-12-15",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/"
+      "link": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/"
     },
     {
       "sourceId": "nasa",
-      "title": "Many Shades of Lake Magadi",
-      "summary": "The hypersaline lake in southern Kenya displays various pinks, greens, and reds.",
+      "title": "Great Egret at NASA Kennedy",
+      "summary": "A great egret takes flight on Nov. 24, 2026, over the wetlands of the Merritt Island Wildlife Refuge. The refuge shares a border with NASA’s Kennedy Space Center in Florida.",
       "date": "2026-12-15",
-      "link": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/"
-    },
-    {
-      "sourceId": "nasa",
-      "title": "NASA Invites Media to Boeing’s Starliner Launch",
-      "summary": "Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station. NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner spacecraft as early as January 2027 on an engineering mission called Starliner-1.",
-      "date": "2026-12-14",
-      "link": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/"
-    },
-    {
-      "sourceId": "nasa",
-      "title": "Cyclones Spinning in Opposite Directions",
-      "summary": "The VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite captured this image on December 10, 2026. In it, two tropical cyclones churned side by side as near-mirror images over the Indian Ocean.",
-      "date": "2026-12-14",
-      "link": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/"
-    },
-    {
-      "sourceId": "nasa",
-      "title": "NASA Data to Discovery Challenge",
-      "summary": "The NASA Data to Discovery Challenge invites researchers to mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help protect crew health and sustain food systems for Artemis and future lunar and Mars missions.",
-      "date": "2026-12-14",
-      "link": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/"
+      "link": "https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy/"
     }
   ]
 }
