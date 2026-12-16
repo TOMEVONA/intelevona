@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T21:35:19.109Z",
+  "updated": "2026-12-16T21:59:13.578Z",
   "articles": [
     {
       "sourceId": "spacenews",
@@ -220,6 +220,13 @@
     },
     {
       "sourceId": "dod",
+      "title": "Hegseth Hosts South Korean Counterpart at Pentagon",
+      "summary": "Secretary of War Pete Hegseth hosted Kang Shin-Chul, South Korea's minister of national defense, during a bilateral engagement at the Pentagon.",
+      "date": "2026-12-15",
+      "link": "https://www.war.gov/News/News-Stories/Article/Article/4679661/hegseth-hosts-south-korean-counterpart-at-pentagon/"
+    },
+    {
+      "sourceId": "dod",
       "title": "Hegseth Says U.S. Must Stay Ahead in Emerging Military Technology",
       "summary": "Nations that lag in autonomy, robotics and super intelligence will continue to lag, and those that are ahead can make strides much faster, Secretary of War Pete Hegseth said at the Project Agincourt Industry Day.",
       "date": "2026-12-15",
@@ -238,13 +245,6 @@
       "summary": "The establishment of U.S. 9th Fleet aligns the Navy's strategic forces under a numbered fleet command and strengthens the service's command-and-control structure for the strategic deterrence mission.",
       "date": "2026-12-14",
       "link": "https://www.war.gov/News/News-Stories/Article/Article/4677245/navy-establishes-new-fleet-strengthens-strategic-forces/"
-    },
-    {
-      "sourceId": "dod",
-      "title": "2nd Infantry Division Expands Aerial Reconnaissance With New Drones",
-      "summary": "Across the 2nd Infantry Division/Republic of Korea – United States Combined Division, next-generation drones are giving soldiers greater battlefield awareness before they put themselves in harm's way.",
-      "date": "2026-12-11",
-      "link": "https://www.war.gov/News/News-Stories/Article/Article/4673947/2nd-infantry-division-expands-aerial-reconnaissance-with-new-drones/"
     },
     {
       "sourceId": "viasat",
@@ -423,6 +423,13 @@
     },
     {
       "sourceId": "nasa",
+      "title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
+      "summary": "Quick Summary: Click here for Roman’s FIRST IMAGES!! Extraordinary new views: With its expansive field of view, Roman’s new views are revealing the cosmos in breathtaking, never-before-seen panoramic detail.",
+      "date": "2026-12-16",
+      "link": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/"
+    },
+    {
+      "sourceId": "nasa",
       "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
       "summary": "Adapted from Fishwater Films’ The Spectrum of Life for NASA’s Earth Information Center, this short documentary features NASA’s BioSCape campaign.",
       "date": "2026-12-16",
@@ -448,13 +455,6 @@
       "summary": "What does a highly specialized plumber for rockets look like? Meet Micah Jones. He will humbly tell you he, “puts tubing and components together to make things work” at NASA’s Stennis Space Center near Bay St. Louis, Mississippi.",
       "date": "2026-12-16",
       "link": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/"
-    },
-    {
-      "sourceId": "nasa",
-      "title": "NASA’s Hubble Catches an Exploding Star",
-      "summary": "This Hubble image builds on one of the mission’s defining scientific legacies: measuring the expansion rate of the universe, or the Hubble Constant.",
-      "date": "2026-12-16",
-      "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/"
     }
   ]
 }
