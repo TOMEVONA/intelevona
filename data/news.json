@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-16T21:59:13.578Z",
+  "updated": "2026-12-17T18:15:51.432Z",
   "articles": [
+    {
+      "sourceId": "spacenews",
+      "title": "Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem",
+      "summary": "PHOENIX, AZ, 17 December 2026 — Spirit Electronics, a vertically integrated electronics design and manufacturing solutions provider, today announced a strategic collaboration with ForwardEdge ASIC to further expand its domestic",
+      "date": "2026-12-17",
+      "link": "https://spacenews.com/spirit-electronics-aligns-with-forwardedge-asic-to-strengthen-its-domestic-semiconductor-ecosystem/"
+    },
+    {
+      "sourceId": "spacenews",
+      "title": "Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall Mars Mission",
+      "summary": "East Aurora, NY — Moog Inc. (NYSE: MOG.A and MOG.B) has been selected by NASA’s Jet Propulsion Laboratory (JPL) to deliver the Reaction Control System (RCS) thrusters for the agency’s",
+      "date": "2026-12-17",
+      "link": "https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission/"
+    },
     {
       "sourceId": "spacenews",
       "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
@@ -21,20 +35,6 @@
       "summary": "For generations, Purdue University has helped educate and train the professionals at the heart of America’s space program. The post The Space Industry’s Next Giant Leap Starts at Purdue appeared first on SpaceNews .",
       "date": "2026-12-16",
       "link": "https://spacenews.com/the-space-industrys-next-giant-leap-starts-at-purdue/"
-    },
-    {
-      "sourceId": "spacenews",
-      "title": "What comes next for the Space Development Agency",
-      "summary": "In this episode of Space Minds at Spacepower in Orlando, SpaceNews’ Mike Gruss sits down with GP Sandhoo, the director of the Space Development Agency and the U.S. Space Force",
-      "date": "2026-12-12",
-      "link": "https://spacenews.com/what-comes-next-for-the-space-development-agency/"
-    },
-    {
-      "sourceId": "spacenews",
-      "title": "Space Force targets budget and procurement rules in next phase of reforms",
-      "summary": "Schiess outlines plans to delegate authority over technical requirements and seek greater flexibility from Congress. The post Space Force targets budget and procurement rules in next phase of reforms appeared first on SpaceNews .",
-      "date": "2026-12-10",
-      "link": "https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/"
     },
     {
       "sourceId": "tectonic",
@@ -213,6 +213,20 @@
     },
     {
       "sourceId": "dod",
+      "title": "White Sands Missile Launch Inspires the Next Generation of STEM Leaders",
+      "summary": "More than 300 students from local schools gathered at White Sands Missile Range, N.M., to watch a NASA sounding rocket launch, part of a mission that helps calibrate the extreme ultraviolet instruments aboard several spacecraft.",
+      "date": "2026-12-16",
+      "link": "https://www.war.gov/News/News-Stories/Article/Article/4679848/white-sands-missile-launch-inspires-the-next-generation-of-stem-leaders/"
+    },
+    {
+      "sourceId": "dod",
+      "title": "Army Launches First Theater Resupply Autonomous Surface Vessel",
+      "summary": "The Army launched the first operational use of an autonomous surface vessel, pairing autonomous navigation with maritime cargo transport for theater resupply, during a 90-day maritime sustainment mission.",
+      "date": "2026-12-16",
+      "link": "https://www.war.gov/News/News-Stories/Article/Article/4679676/army-launches-first-theater-resupply-autonomous-surface-vessel/"
+    },
+    {
+      "sourceId": "dod",
       "title": "MyPay Mobile App Rolls Out, Seen as 'Boon' for Workforce",
       "summary": "To ensure accurate pay for service members and War Department civilians, there's now an app for that. The myPay app is available from the DFAS website and mobile app stores.",
       "date": "2026-12-16",
@@ -233,20 +247,6 @@
       "link": "https://www.war.gov/News/News-Stories/Article/Article/4678067/hegseth-says-us-must-stay-ahead-in-emerging-military-technology/"
     },
     {
-      "sourceId": "dod",
-      "title": "U.S., Morocco Partner for Casualty Evacuation Test",
-      "summary": "U.S. Africa Command and the Royal Moroccan Armed Forces partnered with a super intelligence-enabled, autonomous flight software company for a flight demonstration as part of a simulated autonomous casualty evacuation.",
-      "date": "2026-12-15",
-      "link": "https://www.war.gov/News/News-Stories/Article/Article/4678176/us-morocco-partner-for-casualty-evacuation-test/"
-    },
-    {
-      "sourceId": "dod",
-      "title": "Navy Establishes New Fleet, Strengthens Strategic Forces",
-      "summary": "The establishment of U.S. 9th Fleet aligns the Navy's strategic forces under a numbered fleet command and strengthens the service's command-and-control structure for the strategic deterrence mission.",
-      "date": "2026-12-14",
-      "link": "https://www.war.gov/News/News-Stories/Article/Article/4677245/navy-establishes-new-fleet-strengthens-strategic-forces/"
-    },
-    {
       "sourceId": "viasat",
       "title": "Viasat and ESA Launch New ELEOSYS Initiative for European D2D",
       "summary": "Viasat and the European Space Agency (ESA) announced a new initiative in Europe for direct-to-device (D2D) called ELEOSYS, a multi-year project to advance Low-Earth Orbit (LEO) technology for D2D and",
@@ -255,8 +255,8 @@
     },
     {
       "sourceId": "viasat",
-      "title": "Rocket Lab Set to Close Iridium Acquisition With FCC Approval",
-      "summary": "Rocket Lab is set to close on its acquisition of Iridium after receiving FCC approval on Tuesday. Rocket Lab said it has received all regulatory approvals and the transaction is",
+      "title": "Rocket Lab Closes Iridium Acquisition With FCC Approval",
+      "summary": "Rocket Lab closed on its acquisition of Iridium on Thursday after receiving FCC approval on Tuesday. The $8 billion deal announced in late June brings the Iridium constellation of 66",
       "date": "2026-12-16",
       "link": "https://www.satellitetoday.com/finance/2026/12/16/rocket-lab-set-to-close-iridium-acquisition-with-fcc-approval/"
     },
@@ -283,38 +283,38 @@
     },
     {
       "sourceId": "spacecom",
-      "title": "'Rogue One' at 10: Why didn't Lucasfilm learn more lessons from the 'Star Wars' film that broke the mold?",
-      "summary": "The 'how we stole the Death Star plans' movie may just be the boldest movie in the franchise's history.",
-      "date": "2026-12-16",
-      "link": "https://www.space.com/entertainment/space-movies-shows/rogue-one-at-10-why-didnt-lucasfilm-learn-more-lessons-from-the-star-wars-film-that-broke-the-mold"
+      "title": "Powerful Ariane 6 rocket launching European weather satellite to orbit today: Watch it live",
+      "summary": "Europe's Ariane 6 heavy-lifter is scheduled to launch the Metop-SGB1 weather satellite to orbit this evening (Dec. 17), and you can watch the action live.",
+      "date": "2026-12-17",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/arianespace-ariane-6-va272-launch-european-weather-satellite"
     },
     {
       "sourceId": "spacecom",
-      "title": "On this day in space! Dec. 16, 1962: NASA launches Explorer 16 spacecraft to hunt micrometeoroids near Earth",
-      "summary": "On Dec. 16, 1962, NASA launched the Explorer 16 spacecraft to study micrometeoroids near Earth. Here's why it mattered.",
-      "date": "2026-12-16",
-      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-16-2026"
+      "title": "Satellites spot hidden wildfires in the Amazon | Space photo of the day for Dec. 17, 2026",
+      "summary": "Satellites hunting for secret wildfires in the Amazon have found unexpected burning across the rainforest.",
+      "date": "2026-12-17",
+      "link": "https://www.space.com/astronomy/earth/satellites-spot-hidden-wildfires-in-the-amazon-space-photo-of-the-day-for-dec-17-2026"
     },
     {
       "sourceId": "spacecom",
-      "title": "Good night, moon: Lunar gravity affects human sleep patterns, study suggests",
-      "summary": "Could the moon's gravity be influencing your sleep here on Earth? It's possible, scientists say.",
-      "date": "2026-12-16",
-      "link": "https://www.space.com/astronomy/moon/good-night-moon-lunar-gravity-affects-human-sleep-patterns-study-suggests"
+      "title": "ULA starts preparing Atlas V rocket for new Starliner mission to the ISS",
+      "summary": "The wheels are in motion for the next mission of Boeing's Starliner astronaut taxi, which could launch as soon as January.",
+      "date": "2026-12-17",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/ula-starts-preparing-atlas-v-rocket-for-new-starliner-mission-to-the-iss"
     },
     {
       "sourceId": "spacecom",
-      "title": "A distant alien worlds could be 'faking' signs of habitability, fooling scientists in the hunt for life",
-      "summary": "Starlight from TRAPPIST-1 can mimic gold-standard signs of alien life on its planets and trick astronomers into detecting biology where none exists, a new study finds.",
-      "date": "2026-12-16",
-      "link": "https://www.space.com/astronomy/exoplanets/a-distant-alien-worlds-could-be-faking-signs-of-habitability-fooling-scientists-in-the-hunt-for-life"
+      "title": "This immersive star projector gets you closer to space — now 20% off in this Walmart deal just in time for the Holidays",
+      "summary": "Ideal as a gift this festive season or even if you want to wow your party guests on New Years Eve, the Rosetta 3D Galaxy Star Projector is great for immersive space light shows and transporting you to another world.",
+      "date": "2026-12-17",
+      "link": "https://www.space.com/stargazing/skywatching-kit/this-immersive-star-projector-gets-you-closer-to-space-now-20-percent-off-in-this-walmart-deal"
     },
     {
       "sourceId": "spacecom",
-      "title": "A new era of Mars science? Company to launch 1st fully commercial Red Planet orbiter in 2028",
-      "summary": "The startup Lore Space plans to establish a pipeline of scientific space exploration, beginning in 2028 with the launch of the Mars-1 orbiter.",
-      "date": "2026-12-16",
-      "link": "https://www.space.com/astronomy/mars/a-new-era-of-mars-science-company-to-launch-1st-fully-commercial-red-planet-orbiter-in-2028"
+      "title": "Astronomers discover a first-of-its-kind stellar partnership between a 'dead star' and a 'failed star'",
+      "summary": "Astronomers have discovered the first-ever pairing of a dead star, a white dwarf, and a failed star, a brown dwarf that never ignited at all.",
+      "date": "2026-12-17",
+      "link": "https://www.space.com/astronomy/stars/astronomers-discover-a-first-of-its-kind-stellar-partnership-between-a-dead-star-and-a-failed-star"
     },
     {
       "sourceId": "rspace",
@@ -423,38 +423,38 @@
     },
     {
       "sourceId": "nasa",
-      "title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
-      "summary": "Quick Summary: Click here for Roman’s FIRST IMAGES!! Extraordinary new views: With its expansive field of view, Roman’s new views are revealing the cosmos in breathtaking, never-before-seen panoramic detail.",
-      "date": "2026-12-16",
-      "link": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/"
+      "title": "Northern Coalsack Nebula",
+      "summary": "This new image from the NASA/ESA Hubble Space Telescope, released Dec. 15, 2026, features a rarely seen site of star formation. First identified in images from Hubble, this dark and dusty scene is in the constellation Cygnus (The Swan) and is inhabited by two remarkable…",
+      "date": "2026-12-17",
+      "link": "https://www.nasa.gov/image-article/northern-coalsack-nebula/"
     },
     {
       "sourceId": "nasa",
-      "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
-      "summary": "Adapted from Fishwater Films’ The Spectrum of Life for NASA’s Earth Information Center, this short documentary features NASA’s BioSCape campaign.",
-      "date": "2026-12-16",
-      "link": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/"
+      "title": "NASA Updates Exploration Architecture to Align with Space Policy",
+      "summary": "NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities. The documents signal a need to industry, international partners, and academia for research, technology, and capability investments as NASA establishes an…",
+      "date": "2026-12-17",
+      "link": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/"
     },
     {
       "sourceId": "nasa",
-      "title": "OSIRIS-APEX Sees Earth from a Distance",
-      "summary": "NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025, as it passed about 2,100 miles above the planet’s surface. In comparison, satellites in low Earth orbit are typically at altitudes up to about 1,200 miles (2,000 kilometers).",
-      "date": "2026-12-16",
-      "link": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/"
+      "title": "APOD: 2026 December 17 – Geminids Between Winter Walnut Trees",
+      "summary": "APOD Science APOD APOD: 2026 December 17 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+      "date": "2026-12-17",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/"
     },
     {
       "sourceId": "nasa",
-      "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
-      "summary": "Scientists looking for signs of habitability on distant planets may be able to find extraterrestrial oceans by spotting light reflected off their liquid surfaces.",
-      "date": "2026-12-16",
-      "link": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/"
+      "title": "Terra’s Parting Shot",
+      "summary": "The NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth’s land, oceans, and atmosphere.",
+      "date": "2026-12-17",
+      "link": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/"
     },
     {
       "sourceId": "nasa",
-      "title": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
-      "summary": "What does a highly specialized plumber for rockets look like? Meet Micah Jones. He will humbly tell you he, “puts tubing and components together to make things work” at NASA’s Stennis Space Center near Bay St. Louis, Mississippi.",
+      "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
+      "summary": "Written by Margaret Deahn, Ph.D. candidate at Purdue University Dec. 7, 2026 In August of 2024, NASA’s Mars 2020 Perseverance rover began traversing the Jezero crater rim.",
       "date": "2026-12-16",
-      "link": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/"
+      "link": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/"
     }
   ]
 }
