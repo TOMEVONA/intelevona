@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T18:47:10.732Z",
+  "updated": "2026-12-18T18:00:15.308Z",
   "articles": [
     {
       "sourceId": "spacenews",
@@ -213,108 +213,108 @@
     },
     {
       "sourceId": "dod",
+      "title": "Unconventional Challenges Test Chemical Soldiers",
+      "summary": "More than 100 soldiers from across the United States gathered at Fort Hood, Texas, for a 48th Chemical Brigade exercise designed to test leadership, critical thinking and teamwork among soldiers who rarely train together.",
+      "date": "2026-12-17",
+      "link": "https://www.war.gov/News/News-Stories/Article/Article/4680941/unconventional-challenges-test-chemical-soldiers/"
+    },
+    {
+      "sourceId": "dod",
+      "title": "U.S., Japanese Maintainers Team Up From Roll Call to Recovery",
+      "summary": "U.S. and Japanese troops participated in flightline operations at Misawa Air Base, Japan, to share maintenance practices and strengthen bilateral interoperability.",
+      "date": "2026-12-17",
+      "link": "https://www.war.gov/News/News-Stories/Article/Article/4680951/us-japanese-maintainers-team-up-from-roll-call-to-recovery/"
+    },
+    {
+      "sourceId": "dod",
+      "title": "New Director Seeks to Build Upon War Media Agency's Information Advantage",
+      "summary": "Retired Army Col. Richard McNorton recently became the new director of the War Media Agency, bringing over 40 years of military experience to lead global defense communications.",
+      "date": "2026-12-17",
+      "link": "https://www.war.gov/News/News-Stories/Article/Article/4680787/new-director-seeks-to-build-upon-war-media-agencys-information-advantage/"
+    },
+    {
+      "sourceId": "dod",
+      "title": "DOW Seeks Acquisition Reform to Provide Industrial Base Stability",
+      "summary": "Multiyear funding and consistent demand signals are required for Defense contractors to serve the nations military needs efficiently, War Department officials said.",
+      "date": "2026-12-17",
+      "link": "https://www.war.gov/News/News-Stories/Article/Article/4680789/dow-seeks-acquisition-reform-to-provide-industrial-base-stability/"
+    },
+    {
+      "sourceId": "dod",
       "title": "White Sands Missile Launch Inspires the Next Generation of STEM Leaders",
       "summary": "More than 300 students from local schools gathered at White Sands Missile Range, N.M., to watch a NASA sounding rocket launch, part of a mission that helps calibrate the extreme ultraviolet instruments aboard several spacecraft.",
       "date": "2026-12-16",
       "link": "https://www.war.gov/News/News-Stories/Article/Article/4679848/white-sands-missile-launch-inspires-the-next-generation-of-stem-leaders/"
     },
     {
-      "sourceId": "dod",
-      "title": "Army Launches First Theater Resupply Autonomous Surface Vessel",
-      "summary": "The Army launched the first operational use of an autonomous surface vessel, pairing autonomous navigation with maritime cargo transport for theater resupply, during a 90-day maritime sustainment mission.",
-      "date": "2026-12-16",
-      "link": "https://www.war.gov/News/News-Stories/Article/Article/4679676/army-launches-first-theater-resupply-autonomous-surface-vessel/"
-    },
-    {
-      "sourceId": "dod",
-      "title": "MyPay Mobile App Rolls Out, Seen as 'Boon' for Workforce",
-      "summary": "To ensure accurate pay for service members and War Department civilians, there's now an app for that. The myPay app is available from the DFAS website and mobile app stores.",
-      "date": "2026-12-16",
-      "link": "https://www.war.gov/News/News-Stories/Article/Article/4678324/mypay-mobile-app-rolls-out-seen-as-boon-for-workforce/"
-    },
-    {
-      "sourceId": "dod",
-      "title": "Hegseth Hosts South Korean Counterpart at Pentagon",
-      "summary": "Secretary of War Pete Hegseth hosted Kang Shin-Chul, South Korea's minister of national defense, during a bilateral engagement at the Pentagon.",
-      "date": "2026-12-15",
-      "link": "https://www.war.gov/News/News-Stories/Article/Article/4679661/hegseth-hosts-south-korean-counterpart-at-pentagon/"
-    },
-    {
-      "sourceId": "dod",
-      "title": "Hegseth Says U.S. Must Stay Ahead in Emerging Military Technology",
-      "summary": "Nations that lag in autonomy, robotics and super intelligence will continue to lag, and those that are ahead can make strides much faster, Secretary of War Pete Hegseth said at the Project Agincourt Industry Day.",
-      "date": "2026-12-15",
-      "link": "https://www.war.gov/News/News-Stories/Article/Article/4678067/hegseth-says-us-must-stay-ahead-in-emerging-military-technology/"
+      "sourceId": "viasat",
+      "title": "Spire Global Expects Significant Revenue Growth in 2027",
+      "summary": "Spire Global expects to have 30% revenue growth in 2027 and a transition to positive adjusted EBITDA for the full year 2027, as organizations looks to tap into the demand",
+      "date": "2026-12-17",
+      "link": "https://www.satellitetoday.com/finance/2026/12/17/spire-global-expects-significant-revenue-growth-in-2027/"
     },
     {
       "sourceId": "viasat",
-      "title": "Viasat and ESA Launch New ELEOSYS Initiative for European D2D",
-      "summary": "Viasat and the European Space Agency (ESA) announced a new initiative in Europe for direct-to-device (D2D) called ELEOSYS, a multi-year project to advance Low-Earth Orbit (LEO) technology for D2D and",
-      "date": "2026-12-16",
-      "link": "https://www.satellitetoday.com/connectivity/2026/12/16/viasat-and-esa-launch-new-eleosys-initiative-for-european-d2d/"
+      "title": "York CEO Explains How Satellite-Tasked Autonomy Demo Previews Unmanned Systems Strategy",
+      "summary": "York Space Systems has demonstrated an architecture for using satellite communications to task unmanned vehicles, then allowing them to carry out a preloaded mission without maintaining an active communications link.",
+      "date": "2026-12-17",
+      "link": "https://www.satellitetoday.com/technology/2026/12/17/york-ceo-explains-how-satellite-tasked-autonomy-demo-previews-unmanned-systems-strategy/"
     },
     {
       "sourceId": "viasat",
-      "title": "Rocket Lab Closes Iridium Acquisition With FCC Approval",
-      "summary": "Rocket Lab closed on its acquisition of Iridium on Thursday after receiving FCC approval on Tuesday. The $8 billion deal announced in late June brings the Iridium constellation of 66",
-      "date": "2026-12-16",
-      "link": "https://www.satellitetoday.com/finance/2026/12/16/rocket-lab-set-to-close-iridium-acquisition-with-fcc-approval/"
+      "title": "FCC Approves New Framework for Spectrum Sharing, Reviews Foreign Market Reciprocity",
+      "summary": "The FCC on Thursday approved a “light licensing” framework for spectrum sharing, including for satellite operators, and began a proceeding to examine global reciprocity in market access for satellite operations.",
+      "date": "2026-12-17",
+      "link": "https://www.satellitetoday.com/government-military/2026/12/17/fcc-approves-new-framework-for-spectrum-sharing-reviews-foreign-market-reciprocity/"
     },
     {
       "sourceId": "viasat",
-      "title": "Arianespace CEO Cavaillolès Makes Move to Maiaspace",
-      "summary": "In a surprise move, Arianespace CEO David Cavaillolès moves to take the helm of Maiaspace, another ArianeGroup company. ArianeGroup created Maiaspace in 2022 to develop the first European reusable minilauncher.",
-      "date": "2026-12-16",
-      "link": "https://www.satellitetoday.com/people/2026/12/16/arianespace-ceo-cavailloles-makes-move-to-maiaspace/"
+      "title": "Airbus to Build 2 GEO Missile Warning Satellites for Germany",
+      "summary": "Airbus will build two missile warning satellites in Geostationary Orbit (GEO) for the German Armed Forces (Bundeswehr) under a contract announced Thursday. OHB will serve as subcontractor for Airbus. The",
+      "date": "2026-12-17",
+      "link": "https://www.satellitetoday.com/government-military/2026/12/17/airbus-to-build-2-geo-missile-warning-satellites-for-germany/"
     },
     {
       "sourceId": "viasat",
-      "title": "PQC for Space Companies: Expert Advice After the NSA Warning",
-      "summary": "The security of critical infrastructure has been a huge topic in recent weeks. These discussions were ramped up when the National Security Agency (NSA) put out a recent advisory advising",
-      "date": "2026-12-16",
-      "link": "https://www.satellitetoday.com/cybersecurity/2026/12/16/pqc-for-space-companies-expert-advice-after-the-nsa-warning/"
-    },
-    {
-      "sourceId": "viasat",
-      "title": "Terma Completes Space Inventor Acquisition",
-      "summary": "Terma has completed its acquisition of Space Inventor as it looks to boost its position in the Northern European space market. Space Inventor brings satellite platforms, onboard equipment and experience",
-      "date": "2026-12-15",
-      "link": "https://www.satellitetoday.com/manufacturing/2026/12/15/terma-completes-space-inventor-acquisition/"
+      "title": "Cerberus Rebrands Former Airbus U.S. Satellite Manufacturing Business as Republic Space",
+      "summary": "Cerberus Capital completed its acquisition of the satellite manufacturing business owned by Airbus U.S. Space & Defense less than a month after the deal was announced. The business is being",
+      "date": "2026-12-17",
+      "link": "https://www.satellitetoday.com/finance/2026/12/17/cerberus-rebrands-former-airbus-u-s-satellite-manufacturing-business-as-republic-space/"
     },
     {
       "sourceId": "spacecom",
-      "title": "Powerful Ariane 6 rocket launching European weather satellite to orbit today: Watch it live",
-      "summary": "Europe's Ariane 6 heavy-lifter is scheduled to launch the Metop-SGB1 weather satellite to orbit this evening (Dec. 17), and you can watch the action live.",
-      "date": "2026-12-17",
-      "link": "https://www.space.com/space-exploration/launches-spacecraft/arianespace-ariane-6-va272-launch-european-weather-satellite"
+      "title": "Want to see more of the night sky? Try this counterintuitive stargazing trick",
+      "summary": "Sometimes the best way to see something in the night sky is to look away. Discover how averted vision can reveal celestial wonders hiding in plain sight.",
+      "date": "2026-12-18",
+      "link": "https://www.space.com/stargazing/want-to-see-more-of-the-night-sky-try-this-counterintuitive-stargazing-trick"
     },
     {
       "sourceId": "spacecom",
-      "title": "Satellites spot hidden wildfires in the Amazon | Space photo of the day for Dec. 17, 2026",
-      "summary": "Satellites hunting for secret wildfires in the Amazon have found unexpected burning across the rainforest.",
-      "date": "2026-12-17",
-      "link": "https://www.space.com/astronomy/earth/satellites-spot-hidden-wildfires-in-the-amazon-space-photo-of-the-day-for-dec-17-2026"
+      "title": "Our favorite last-minute Christmas gifts for space fans 2026",
+      "summary": "With so many new telescopes, star projectors, Lego sets, streaming deals and other space merch released this year, here's our favorite picks from 2026 that you can still get as gifts in time for Christmas",
+      "date": "2026-12-18",
+      "link": "https://www.space.com/entertainment/space-movies-shows/our-favorite-last-minute-christmas-gifts-for-space-fans-2026"
     },
     {
       "sourceId": "spacecom",
-      "title": "ULA starts preparing Atlas V rocket for new Starliner mission to the ISS",
-      "summary": "The wheels are in motion for the next mission of Boeing's Starliner astronaut taxi, which could launch as soon as January.",
-      "date": "2026-12-17",
-      "link": "https://www.space.com/space-exploration/launches-spacecraft/ula-starts-preparing-atlas-v-rocket-for-new-starliner-mission-to-the-iss"
+      "title": "Super Heavy rolls through KSC ahead of 1st Starship Florida launch | Space photo of the day for Dec. 18, 2026",
+      "summary": "SpaceX is gearing up for its first-ever Starship liftoff from Florida, and the megarocket's Super Heavy booster has made its way to the launch site.",
+      "date": "2026-12-18",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/super-heavy-rolls-through-ksc-ahead-of-1st-starship-florida-launch-space-photo-of-the-day-for-dec-18-2026"
     },
     {
       "sourceId": "spacecom",
-      "title": "This immersive star projector gets you closer to space — now 20% off in this Walmart deal just in time for the Holidays",
-      "summary": "Ideal as a gift this festive season or even if you want to wow your party guests on New Years Eve, the Rosetta 3D Galaxy Star Projector is great for immersive space light shows and transporting you to another world.",
-      "date": "2026-12-17",
-      "link": "https://www.space.com/stargazing/skywatching-kit/this-immersive-star-projector-gets-you-closer-to-space-now-20-percent-off-in-this-walmart-deal"
+      "title": "Incoming coronal mass ejection could spark northern lights across parts of the US this weekend — here's when to look",
+      "summary": "A slow-moving coronal mass ejection (CME) could trigger minor geomagnetic storm conditions on Dec. 20-21, potentially bringing northern lights as far south as northern Michigan and Maine.",
+      "date": "2026-12-18",
+      "link": "https://www.space.com/stargazing/auroras/incoming-coronal-mass-ejection-could-spark-northern-lights-across-parts-of-the-us-this-weekend-heres-when-to-look"
     },
     {
       "sourceId": "spacecom",
-      "title": "Astronomers discover a first-of-its-kind stellar partnership between a 'dead star' and a 'failed star'",
-      "summary": "Astronomers have discovered the first-ever pairing of a dead star, a white dwarf, and a failed star, a brown dwarf that never ignited at all.",
-      "date": "2026-12-17",
-      "link": "https://www.space.com/astronomy/stars/astronomers-discover-a-first-of-its-kind-stellar-partnership-between-a-dead-star-and-a-failed-star"
+      "title": "Mystery radio signal from nearby star could be coming from a hidden planet",
+      "summary": "Astronomers have detected a mystery radio signal from a close-by star system which could indicate the presence of a hidden exoplanet.",
+      "date": "2026-12-18",
+      "link": "https://www.space.com/astronomy/exoplanets/mystery-radio-signal-from-nearby-star-could-be-coming-from-a-hidden-planet"
     },
     {
       "sourceId": "rspace",
@@ -423,38 +423,38 @@
     },
     {
       "sourceId": "nasa",
-      "title": "Northern Coalsack Nebula",
-      "summary": "This new image from the NASA/ESA Hubble Space Telescope, released Dec. 15, 2026, features a rarely seen site of star formation. First identified in images from Hubble, this dark and dusty scene is in the constellation Cygnus (The Swan) and is inhabited by two remarkable…",
-      "date": "2026-12-17",
-      "link": "https://www.nasa.gov/image-article/northern-coalsack-nebula/"
+      "title": "Space Station Festivities",
+      "summary": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity module on Dec. 14, 2026. Image credit: NASA",
+      "date": "2026-12-18",
+      "link": "https://www.nasa.gov/image-article/space-station-festivities/"
     },
     {
       "sourceId": "nasa",
-      "title": "NASA Updates Exploration Architecture to Align with Space Policy",
-      "summary": "NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities. The documents signal a need to industry, international partners, and academia for research, technology, and capability investments as NASA establishes an…",
-      "date": "2026-12-17",
-      "link": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/"
+      "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
+      "summary": "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan.",
+      "date": "2026-12-18",
+      "link": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/"
     },
     {
       "sourceId": "nasa",
-      "title": "APOD: 2026 December 17 – Geminids Between Winter Walnut Trees",
-      "summary": "APOD Science APOD APOD: 2026 December 17 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
-      "date": "2026-12-17",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/"
+      "title": "EIC: Earth Science Technology Office",
+      "summary": "The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of Earth’s natural systems.",
+      "date": "2026-12-18",
+      "link": "https://science.nasa.gov/svs/eic-earth-science-technology-office/"
     },
     {
       "sourceId": "nasa",
-      "title": "Terra’s Parting Shot",
-      "summary": "The NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth’s land, oceans, and atmosphere.",
-      "date": "2026-12-17",
-      "link": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/"
+      "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
+      "summary": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping robots that could explore…",
+      "date": "2026-12-18",
+      "link": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/"
     },
     {
       "sourceId": "nasa",
-      "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
-      "summary": "Written by Margaret Deahn, Ph.D. candidate at Purdue University Dec. 7, 2026 In August of 2024, NASA’s Mars 2020 Perseverance rover began traversing the Jezero crater rim.",
-      "date": "2026-12-16",
-      "link": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/"
+      "title": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
+      "summary": "Christopher CarrGeorgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets.",
+      "date": "2026-12-18",
+      "link": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/"
     }
   ]
 }
