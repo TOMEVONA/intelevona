@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T18:00:15.308Z",
+  "updated": "2026-12-18T18:33:38.079Z",
   "articles": [
     {
       "sourceId": "spacenews",
@@ -283,6 +283,13 @@
     },
     {
       "sourceId": "spacecom",
+      "title": "A precursor to the building blocks of life has turned up in the atmosphere of Saturn's moon Titan",
+      "summary": "Saturn's largest moon Titan is the only moon in the solar system known to have an atmosphere, and ALMA has found some chemistry essential to life going on there.",
+      "date": "2026-12-18",
+      "link": "https://www.space.com/astronomy/saturn/a-precursor-to-the-building-blocks-of-life-has-turned-up-in-the-atmosphere-of-saturns-moon-titan"
+    },
+    {
+      "sourceId": "spacecom",
       "title": "Want to see more of the night sky? Try this counterintuitive stargazing trick",
       "summary": "Sometimes the best way to see something in the night sky is to look away. Discover how averted vision can reveal celestial wonders hiding in plain sight.",
       "date": "2026-12-18",
@@ -308,13 +315,6 @@
       "summary": "A slow-moving coronal mass ejection (CME) could trigger minor geomagnetic storm conditions on Dec. 20-21, potentially bringing northern lights as far south as northern Michigan and Maine.",
       "date": "2026-12-18",
       "link": "https://www.space.com/stargazing/auroras/incoming-coronal-mass-ejection-could-spark-northern-lights-across-parts-of-the-us-this-weekend-heres-when-to-look"
-    },
-    {
-      "sourceId": "spacecom",
-      "title": "Mystery radio signal from nearby star could be coming from a hidden planet",
-      "summary": "Astronomers have detected a mystery radio signal from a close-by star system which could indicate the presence of a hidden exoplanet.",
-      "date": "2026-12-18",
-      "link": "https://www.space.com/astronomy/exoplanets/mystery-radio-signal-from-nearby-star-could-be-coming-from-a-hidden-planet"
     },
     {
       "sourceId": "rspace",
