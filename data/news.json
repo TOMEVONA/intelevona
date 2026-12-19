@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T18:33:38.079Z",
+  "updated": "2026-12-19T17:29:33.102Z",
   "articles": [
     {
       "sourceId": "spacenews",
@@ -213,6 +213,20 @@
     },
     {
       "sourceId": "dod",
+      "title": "Civil Engineers Rebuild Dormant Puerto Rican Base",
+      "summary": "Engineers assigned to the 346th Expeditionary Air Base Squadron are turning the long-dormant Naval Station Roosevelt Roads, Puerto Rico, into the kind of rapid air base that the Air Force's agile combat employment concept depends on.",
+      "date": "2026-12-18",
+      "link": "https://www.war.gov/News/News-Stories/Article/Article/4682154/civil-engineers-rebuild-dormant-puerto-rican-base/"
+    },
+    {
+      "sourceId": "dod",
+      "title": "Army Advances High-Cut Helmet Modernization to Better Protect, Connect Soldiers",
+      "summary": "The Army has chosen a high-cut helmet to deliver modern head protection and improved integration with soldier systems at scale.",
+      "date": "2026-12-18",
+      "link": "https://www.war.gov/News/News-Stories/Article/Article/4682097/army-advances-high-cut-helmet-modernization-to-better-protect-connect-soldiers/"
+    },
+    {
+      "sourceId": "dod",
       "title": "Unconventional Challenges Test Chemical Soldiers",
       "summary": "More than 100 soldiers from across the United States gathered at Fort Hood, Texas, for a 48th Chemical Brigade exercise designed to test leadership, critical thinking and teamwork among soldiers who rarely train together.",
       "date": "2026-12-17",
@@ -233,88 +247,74 @@
       "link": "https://www.war.gov/News/News-Stories/Article/Article/4680787/new-director-seeks-to-build-upon-war-media-agencys-information-advantage/"
     },
     {
-      "sourceId": "dod",
-      "title": "DOW Seeks Acquisition Reform to Provide Industrial Base Stability",
-      "summary": "Multiyear funding and consistent demand signals are required for Defense contractors to serve the nations military needs efficiently, War Department officials said.",
-      "date": "2026-12-17",
-      "link": "https://www.war.gov/News/News-Stories/Article/Article/4680789/dow-seeks-acquisition-reform-to-provide-industrial-base-stability/"
-    },
-    {
-      "sourceId": "dod",
-      "title": "White Sands Missile Launch Inspires the Next Generation of STEM Leaders",
-      "summary": "More than 300 students from local schools gathered at White Sands Missile Range, N.M., to watch a NASA sounding rocket launch, part of a mission that helps calibrate the extreme ultraviolet instruments aboard several spacecraft.",
-      "date": "2026-12-16",
-      "link": "https://www.war.gov/News/News-Stories/Article/Article/4679848/white-sands-missile-launch-inspires-the-next-generation-of-stem-leaders/"
+      "sourceId": "viasat",
+      "title": "Ovzon Secures Defense Renewal from NATO Customer",
+      "summary": "Ovzon continues to make progress in the European defense market by winning a new order worth 296 million Swedish krona ($27.9 million). It is a contract renewal with an existing",
+      "date": "2026-12-18",
+      "link": "https://www.satellitetoday.com/government-military/2026/12/18/ovzon-secures-defense-renewal-from-nato-customer/"
     },
     {
       "sourceId": "viasat",
-      "title": "Spire Global Expects Significant Revenue Growth in 2027",
-      "summary": "Spire Global expects to have 30% revenue growth in 2027 and a transition to positive adjusted EBITDA for the full year 2027, as organizations looks to tap into the demand",
-      "date": "2026-12-17",
-      "link": "https://www.satellitetoday.com/finance/2026/12/17/spire-global-expects-significant-revenue-growth-in-2027/"
+      "title": "Fragmentation Is Not the Answer: The Case for Attribution and International Cooperation in Space",
+      "summary": "We expect governments to address the challenges that neither industry nor any individual country can resolve alone. In space, I believe the next great challenge is no longer simply about",
+      "date": "2026-12-18",
+      "link": "https://www.satellitetoday.com/opinion/2026/12/18/fragmentation-is-not-the-answer-the-case-for-attribution-and-international-cooperation-in-space/"
     },
     {
       "sourceId": "viasat",
-      "title": "York CEO Explains How Satellite-Tasked Autonomy Demo Previews Unmanned Systems Strategy",
-      "summary": "York Space Systems has demonstrated an architecture for using satellite communications to task unmanned vehicles, then allowing them to carry out a preloaded mission without maintaining an active communications link.",
-      "date": "2026-12-17",
-      "link": "https://www.satellitetoday.com/technology/2026/12/17/york-ceo-explains-how-satellite-tasked-autonomy-demo-previews-unmanned-systems-strategy/"
+      "title": "Senate Democrats Question Commerce Secretary on SpaceX’s Role in BEAD Program",
+      "summary": "A group of Democratic senators are questioning Secretary of Commerce Howard Lutnick about delays in the BEAD federal broadband program and SpaceX’s role in the program, alleging that the program",
+      "date": "2026-12-18",
+      "link": "https://www.satellitetoday.com/government-military/2026/12/18/senate-democrats-question-commerce-secretary-on-spacexs-role-in-bead-program/"
     },
     {
       "sourceId": "viasat",
-      "title": "FCC Approves New Framework for Spectrum Sharing, Reviews Foreign Market Reciprocity",
-      "summary": "The FCC on Thursday approved a “light licensing” framework for spectrum sharing, including for satellite operators, and began a proceeding to examine global reciprocity in market access for satellite operations.",
-      "date": "2026-12-17",
-      "link": "https://www.satellitetoday.com/government-military/2026/12/17/fcc-approves-new-framework-for-spectrum-sharing-reviews-foreign-market-reciprocity/"
+      "title": "MDA Space Signs Mulit-Year Chorus Contract With Customer in India",
+      "summary": "MDA Space has signed a multi-year contract with an undisclosed new customer in India to provide data from its recently launched Chorus constellation. SpaceX launched two synthetic aperture radar (SAR)",
+      "date": "2026-12-18",
+      "link": "https://www.satellitetoday.com/earth-observation/2026/12/18/mda-space-signs-mulit-year-chorus-contract-with-customer-in-india/"
     },
     {
       "sourceId": "viasat",
-      "title": "Airbus to Build 2 GEO Missile Warning Satellites for Germany",
-      "summary": "Airbus will build two missile warning satellites in Geostationary Orbit (GEO) for the German Armed Forces (Bundeswehr) under a contract announced Thursday. OHB will serve as subcontractor for Airbus. The",
-      "date": "2026-12-17",
-      "link": "https://www.satellitetoday.com/government-military/2026/12/17/airbus-to-build-2-geo-missile-warning-satellites-for-germany/"
-    },
-    {
-      "sourceId": "viasat",
-      "title": "Cerberus Rebrands Former Airbus U.S. Satellite Manufacturing Business as Republic Space",
-      "summary": "Cerberus Capital completed its acquisition of the satellite manufacturing business owned by Airbus U.S. Space & Defense less than a month after the deal was announced. The business is being",
-      "date": "2026-12-17",
-      "link": "https://www.satellitetoday.com/finance/2026/12/17/cerberus-rebrands-former-airbus-u-s-satellite-manufacturing-business-as-republic-space/"
+      "title": "Swissto12 Completes CDR for Astrum Space Satellite",
+      "summary": "Swissto12 completed the critical design review (CDR) for the NEASTAR-1 satellite it is designing and manufacturing for Astrum Space. The CDR was completed on schedule including validating spacecraft design. One",
+      "date": "2026-12-18",
+      "link": "https://www.satellitetoday.com/manufacturing/2026/12/18/swissto12-completes-cdr-for-astrum-space-satellite/"
     },
     {
       "sourceId": "spacecom",
-      "title": "A precursor to the building blocks of life has turned up in the atmosphere of Saturn's moon Titan",
-      "summary": "Saturn's largest moon Titan is the only moon in the solar system known to have an atmosphere, and ALMA has found some chemistry essential to life going on there.",
-      "date": "2026-12-18",
-      "link": "https://www.space.com/astronomy/saturn/a-precursor-to-the-building-blocks-of-life-has-turned-up-in-the-atmosphere-of-saturns-moon-titan"
+      "title": "SpaceX Starship Flight 16 live updates: Starship prepares for Sunday launch, double-landing try",
+      "summary": "Follow live updates as SpaceX attempts its Starship Flight 16 test flight with first double landings.",
+      "date": "2026-12-19",
+      "link": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-19-2026-starship-launch-double-landing-attempt"
     },
     {
       "sourceId": "spacecom",
-      "title": "Want to see more of the night sky? Try this counterintuitive stargazing trick",
-      "summary": "Sometimes the best way to see something in the night sky is to look away. Discover how averted vision can reveal celestial wonders hiding in plain sight.",
-      "date": "2026-12-18",
-      "link": "https://www.space.com/stargazing/want-to-see-more-of-the-night-sky-try-this-counterintuitive-stargazing-trick"
+      "title": "SpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos)",
+      "summary": "SpaceX gave one of its competitors a lift today (Dec. 19), launching 24 of Amazon's internet satellites to orbit on a Falcon 9 rocket.",
+      "date": "2026-12-19",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-amazon-leo-internet-satellites-lf-4-launch"
     },
     {
       "sourceId": "spacecom",
-      "title": "Our favorite last-minute Christmas gifts for space fans 2026",
-      "summary": "With so many new telescopes, star projectors, Lego sets, streaming deals and other space merch released this year, here's our favorite picks from 2026 that you can still get as gifts in time for Christmas",
-      "date": "2026-12-18",
-      "link": "https://www.space.com/entertainment/space-movies-shows/our-favorite-last-minute-christmas-gifts-for-space-fans-2026"
+      "title": "Will we ever be able to accurately predict the northern lights?",
+      "summary": "Scientists know how to improve aurora forecasts, but everything depends on investment in space missions that collect the data forecasting models — including AI — need.",
+      "date": "2026-12-19",
+      "link": "https://www.space.com/stargazing/auroras/will-we-ever-be-able-to-accurately-predict-the-northern-lights"
     },
     {
       "sourceId": "spacecom",
-      "title": "Super Heavy rolls through KSC ahead of 1st Starship Florida launch | Space photo of the day for Dec. 18, 2026",
-      "summary": "SpaceX is gearing up for its first-ever Starship liftoff from Florida, and the megarocket's Super Heavy booster has made its way to the launch site.",
-      "date": "2026-12-18",
-      "link": "https://www.space.com/space-exploration/launches-spacecraft/super-heavy-rolls-through-ksc-ahead-of-1st-starship-florida-launch-space-photo-of-the-day-for-dec-18-2026"
+      "title": "SpaceX launching Starship megarocket's Flight 16 on Dec. 20: Watch it live",
+      "summary": "SpaceX plans to launch the 16th test flight of its Starship megarocket on Sunday afternoon (Dec. 20), and you can watch the action live.",
+      "date": "2026-12-19",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live"
     },
     {
       "sourceId": "spacecom",
-      "title": "Incoming coronal mass ejection could spark northern lights across parts of the US this weekend — here's when to look",
-      "summary": "A slow-moving coronal mass ejection (CME) could trigger minor geomagnetic storm conditions on Dec. 20-21, potentially bringing northern lights as far south as northern Michigan and Maine.",
-      "date": "2026-12-18",
-      "link": "https://www.space.com/stargazing/auroras/incoming-coronal-mass-ejection-could-spark-northern-lights-across-parts-of-the-us-this-weekend-heres-when-to-look"
+      "title": "Doomsday is here! 5 sci-fi movies where the world actually does end",
+      "summary": "Avengers: Doomsday is bringing annihilation, but there are other sci-fi movies about the end of the world that you need to watch.",
+      "date": "2026-12-19",
+      "link": "https://www.space.com/entertainment/space-movies-shows/doomsday-is-here-5-sci-fi-movies-where-the-world-actually-does-end"
     },
     {
       "sourceId": "rspace",
@@ -423,38 +423,38 @@
     },
     {
       "sourceId": "nasa",
-      "title": "Space Station Festivities",
-      "summary": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity module on Dec. 14, 2026. Image credit: NASA",
-      "date": "2026-12-18",
-      "link": "https://www.nasa.gov/image-article/space-station-festivities/"
+      "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
+      "summary": "APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+      "date": "2026-12-19",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/"
     },
     {
       "sourceId": "nasa",
-      "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
-      "summary": "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan.",
-      "date": "2026-12-18",
-      "link": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/"
+      "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+      "summary": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives.",
+      "date": "2026-12-19",
+      "link": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/"
     },
     {
       "sourceId": "nasa",
-      "title": "EIC: Earth Science Technology Office",
-      "summary": "The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of Earth’s natural systems.",
+      "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
+      "summary": "The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella NASA Research…",
       "date": "2026-12-18",
-      "link": "https://science.nasa.gov/svs/eic-earth-science-technology-office/"
+      "link": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/"
     },
     {
       "sourceId": "nasa",
-      "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
-      "summary": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping robots that could explore…",
+      "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+      "summary": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration.",
       "date": "2026-12-18",
-      "link": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/"
+      "link": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/"
     },
     {
       "sourceId": "nasa",
-      "title": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
-      "summary": "Christopher CarrGeorgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets.",
+      "title": "NASA Takes Quantum Communications to Skies",
+      "summary": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications.",
       "date": "2026-12-18",
-      "link": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/"
+      "link": "https://www.nasa.gov/aeronautics/quantum-communications-first/"
     }
   ]
 }
