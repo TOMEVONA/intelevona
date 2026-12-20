@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T18:00:00.306Z",
+  "updated": "2026-12-20T17:38:51.495Z",
   "articles": [
     {
       "sourceId": "spacenews",
@@ -283,38 +283,38 @@
     },
     {
       "sourceId": "spacecom",
+      "title": "On this day in space! Dec. 20, 1904: Mount Wilson Observatory is founded in to observe the stars from Southern California",
+      "summary": "On Dec. 20, 1904, the Mount Wilson Observatory was founded in the mountains of Southern California. Here's why it mattered.",
+      "date": "2026-12-20",
+      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-20-2026"
+    },
+    {
+      "sourceId": "spacecom",
+      "title": "After 'Avengers: Doomsday', Dr Doom is right — It really is time for Marvel's multiverse to die",
+      "summary": "Overlapping dimensions had been creating problems for the MCU long before \"Avengers: Doomsday\" made worlds collide.",
+      "date": "2026-12-20",
+      "link": "https://www.space.com/entertainment/space-movies-shows/after-avengers-doomsday-dr-doom-is-right-it-really-is-time-for-marvels-multiverse-to-die"
+    },
+    {
+      "sourceId": "spacecom",
+      "title": "Don't miss the Ursid meteor shower peak overnight on Dec. 21-22! Here's what to expect",
+      "summary": "The Ursid meteor shower peaks overnight on Dec. 21-22 as Earth plunges through the debris stream from Comet 8P/Tuttle. Here's what you need to know.",
+      "date": "2026-12-20",
+      "link": "https://www.space.com/stargazing/meteor-showers/dont-miss-the-ursid-meteor-shower-peak-overnight-on-dec-21-22-heres-what-to-expect"
+    },
+    {
+      "sourceId": "spacecom",
+      "title": "SpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch (photos)",
+      "summary": "SpaceX fueled up a Super Heavy booster at NASA's Kennedy Space Center on Friday (Dec. 18), part of the prep work for the first-ever Starship launch from Florida.",
+      "date": "2026-12-20",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch"
+    },
+    {
+      "sourceId": "spacecom",
       "title": "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)",
       "summary": "SpaceX has stacked its Starship megarocket ahead of a test flight tomorrow (Dec. 20) that will attempt to recover both of the vehicle's stages.",
       "date": "2026-12-19",
       "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos"
-    },
-    {
-      "sourceId": "spacecom",
-      "title": "SpaceX Starship Flight 16 live updates: Starship prepares for Sunday launch, double-landing try",
-      "summary": "Follow live updates as SpaceX attempts its Starship Flight 16 test flight with first double landings.",
-      "date": "2026-12-19",
-      "link": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-19-2026-starship-launch-double-landing-attempt"
-    },
-    {
-      "sourceId": "spacecom",
-      "title": "SpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos)",
-      "summary": "SpaceX gave one of its competitors a lift today (Dec. 19), launching 24 of Amazon's internet satellites to orbit on a Falcon 9 rocket.",
-      "date": "2026-12-19",
-      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-amazon-leo-internet-satellites-lf-4-launch"
-    },
-    {
-      "sourceId": "spacecom",
-      "title": "Will we ever be able to accurately predict the northern lights?",
-      "summary": "Scientists know how to improve aurora forecasts, but everything depends on investment in space missions that collect the data forecasting models — including AI — need.",
-      "date": "2026-12-19",
-      "link": "https://www.space.com/stargazing/auroras/will-we-ever-be-able-to-accurately-predict-the-northern-lights"
-    },
-    {
-      "sourceId": "spacecom",
-      "title": "SpaceX launching Starship megarocket's Flight 16 on Dec. 20: Watch it live",
-      "summary": "SpaceX plans to launch the 16th test flight of its Starship megarocket on Sunday afternoon (Dec. 20), and you can watch the action live.",
-      "date": "2026-12-19",
-      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live"
     },
     {
       "sourceId": "rspace",
@@ -423,6 +423,13 @@
     },
     {
       "sourceId": "nasa",
+      "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
+      "summary": "APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+      "date": "2026-12-20",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/"
+    },
+    {
+      "sourceId": "nasa",
       "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
       "summary": "APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
       "date": "2026-12-19",
@@ -448,13 +455,6 @@
       "summary": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration.",
       "date": "2026-12-18",
       "link": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/"
-    },
-    {
-      "sourceId": "nasa",
-      "title": "NASA Takes Quantum Communications to Skies",
-      "summary": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications.",
-      "date": "2026-12-18",
-      "link": "https://www.nasa.gov/aeronautics/quantum-communications-first/"
     }
   ]
 }
