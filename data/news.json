@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T18:06:05.578Z",
+  "updated": "2026-12-21T21:33:25.098Z",
   "articles": [
     {
       "sourceId": "spacenews",
@@ -178,6 +178,13 @@
     },
     {
       "sourceId": "ussf",
+      "title": "Space Force expands flexible career pathways for Guardians",
+      "summary": "The effort advances a modern talent management model that encourages continued service through varying life and career trajectories.<br/> <img src='https://media.defense.gov/2026/Dec/21/2004048951/300/300/0/261208-F-YT028-1095.JPG' alt='U.S. Air Force Col.",
+      "date": "2026-12-21",
+      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4682717/space-force-expands-flexible-career-pathways-for-guardians/"
+    },
+    {
+      "sourceId": "ussf",
       "title": "Space Force growth plan prioritizes selective talent and resilient infrastructure",
       "summary": "Senior leaders at SFA’s Spacepower Conference emphasized during the two-part “Growing the Force” panel series how the USSF plans to add and develop roughly 5,000 Guardians while modernizing the installations, support systems and operating locations that underpin the…",
       "date": "2026-12-16",
@@ -205,11 +212,18 @@
       "link": "https://www.spaceforce.mil/News/Article-Display/Article/4674448/cmssf-highlights-guardian-integration-across-joint-allied-industry-partners-at/"
     },
     {
-      "sourceId": "ussf",
-      "title": "Remarks by CSO Gen. Douglas Schiess at the Space Force Association’s Spacepower Conference 2026",
-      "summary": "In his keynote address Chief of Space Operations Gen. Douglas Schiess emphasized developing and equipping Guardians to deliver space superiority for the Joint and Combined Force.<br/>",
-      "date": "2026-12-12",
-      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4674431/remarks-by-cso-gen-douglas-schiess-at-the-space-force-associations-spacepower-c/"
+      "sourceId": "dod",
+      "title": "U.S. Aviation Brigade Integrates Air Assault Into South Korean Exercise",
+      "summary": "U.S. soldiers assigned to the 2nd Infantry Division/Republic of Korea-U.S. Combined Division supported a South Korean army exercise, integrating U.S. air assault capabilities with South Korean ground forces.",
+      "date": "2026-12-21",
+      "link": "https://www.war.gov/News/News-Stories/Article/Article/4683035/us-aviation-brigade-integrates-air-assault-into-south-korean-exercise/"
+    },
+    {
+      "sourceId": "dod",
+      "title": "Home for the Holidays: USS Oregon Returns from Maiden Deployment",
+      "summary": "The USS Oregon returned to Naval Station Norfolk, Va., after completing its first deployment, bringing about 140 sailors home for the holidays.",
+      "date": "2026-12-21",
+      "link": "https://www.war.gov/News/News-Stories/Article/Article/4683078/home-for-the-holidays-uss-oregon-returns-from-maiden-deployment/"
     },
     {
       "sourceId": "dod",
@@ -233,18 +247,25 @@
       "link": "https://www.war.gov/News/News-Stories/Article/Article/4680941/unconventional-challenges-test-chemical-soldiers/"
     },
     {
-      "sourceId": "dod",
-      "title": "U.S., Japanese Maintainers Team Up From Roll Call to Recovery",
-      "summary": "U.S. and Japanese troops participated in flightline operations at Misawa Air Base, Japan, to share maintenance practices and strengthen bilateral interoperability.",
-      "date": "2026-12-17",
-      "link": "https://www.war.gov/News/News-Stories/Article/Article/4680951/us-japanese-maintainers-team-up-from-roll-call-to-recovery/"
+      "sourceId": "viasat",
+      "title": "Telco JV Signs First Satellite D2D Partnership With AST SpaceMoble",
+      "summary": "The telco joint venture between AT&T, T-Mobile, and Verizon signed its first direct-to-device partnership with AST SpaceMobile, calling it a first step and a proof point toward the JV’s vision",
+      "date": "2026-12-21",
+      "link": "https://www.satellitetoday.com/connectivity/2026/12/21/telco-jv-signs-first-satellite-d2d-partnership-with-ast-spacemoble/"
     },
     {
-      "sourceId": "dod",
-      "title": "New Director Seeks to Build Upon War Media Agency's Information Advantage",
-      "summary": "Retired Army Col. Richard McNorton recently became the new director of the War Media Agency, bringing over 40 years of military experience to lead global defense communications.",
-      "date": "2026-12-17",
-      "link": "https://www.war.gov/News/News-Stories/Article/Article/4680787/new-director-seeks-to-build-upon-war-media-agencys-information-advantage/"
+      "sourceId": "viasat",
+      "title": "qBeam Details SDA-Compliant Space-to-Ground Optical Modem",
+      "summary": "Optical communications tech company qBeam has released a space-to-ground optical modem designed for optical ground stations, compliant with the Space Development Agency’s (SDA) optical standard. The product, released in November,",
+      "date": "2026-12-21",
+      "link": "https://www.satellitetoday.com/technology/2026/12/21/qbeam-details-sda-compliant-space-to-ground-optical-modem/"
+    },
+    {
+      "sourceId": "viasat",
+      "title": "HEO Hires Former NASA Exec Charity Weeden to Lead US Business",
+      "summary": "The non-Earth imaging company HEO has hired former NASA and Astroscale exec Charity Weeden to lead its U.S. business as president of HEO USA. HEO is based in Australia and has",
+      "date": "2026-12-21",
+      "link": "https://www.satellitetoday.com/people/2026/12/21/heo-hires-former-nasa-exec-charity-weeden-to-lead-us-business/"
     },
     {
       "sourceId": "viasat",
@@ -261,60 +282,39 @@
       "link": "https://www.satellitetoday.com/opinion/2026/12/18/fragmentation-is-not-the-answer-the-case-for-attribution-and-international-cooperation-in-space/"
     },
     {
-      "sourceId": "viasat",
-      "title": "Senate Democrats Question Commerce Secretary on SpaceX’s Role in BEAD Program",
-      "summary": "A group of Democratic senators are questioning Secretary of Commerce Howard Lutnick about delays in the BEAD federal broadband program and SpaceX’s role in the program, alleging that the program",
-      "date": "2026-12-18",
-      "link": "https://www.satellitetoday.com/government-military/2026/12/18/senate-democrats-question-commerce-secretary-on-spacexs-role-in-bead-program/"
-    },
-    {
-      "sourceId": "viasat",
-      "title": "MDA Space Signs Mulit-Year Chorus Contract With Customer in India",
-      "summary": "MDA Space has signed a multi-year contract with an undisclosed new customer in India to provide data from its recently launched Chorus constellation. SpaceX launched two synthetic aperture radar (SAR)",
-      "date": "2026-12-18",
-      "link": "https://www.satellitetoday.com/earth-observation/2026/12/18/mda-space-signs-mulit-year-chorus-contract-with-customer-in-india/"
-    },
-    {
-      "sourceId": "viasat",
-      "title": "Swissto12 Completes CDR for Astrum Space Satellite",
-      "summary": "Swissto12 completed the critical design review (CDR) for the NEASTAR-1 satellite it is designing and manufacturing for Astrum Space. The CDR was completed on schedule including validating spacecraft design. One",
-      "date": "2026-12-18",
-      "link": "https://www.satellitetoday.com/manufacturing/2026/12/18/swissto12-completes-cdr-for-astrum-space-satellite/"
+      "sourceId": "spacecom",
+      "title": "'Aliens' and 'The Terminator' actor Lance Henriksen has died at 86",
+      "summary": "\"Family and friends will remember his generous spirit, his impish and often irreverent sense of humor, and his fearless heart.\"",
+      "date": "2026-12-21",
+      "link": "https://www.space.com/entertainment/space-movies-shows/aliens-and-the-terminator-actor-lance-henriksen-has-died-at-86"
     },
     {
       "sourceId": "spacecom",
-      "title": "On this day in space! Dec. 20, 1904: Mount Wilson Observatory is founded in to observe the stars from Southern California",
-      "summary": "On Dec. 20, 1904, the Mount Wilson Observatory was founded in the mountains of Southern California. Here's why it mattered.",
-      "date": "2026-12-20",
-      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-20-2026"
+      "title": "On this day in space! Dec. 21, 1968: NASA launches Apollo 8 astronauts to the moon in historic first crewed lunar flight",
+      "summary": "On Dec. 21, 1968, NASA's Apollo 8 mission launched three astronauts to the moon and back. Here's why it mattered.",
+      "date": "2026-12-21",
+      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-21-2026"
     },
     {
       "sourceId": "spacecom",
-      "title": "After 'Avengers: Doomsday', Dr Doom is right — It really is time for Marvel's multiverse to die",
-      "summary": "Overlapping dimensions had been creating problems for the MCU long before \"Avengers: Doomsday\" made worlds collide.",
-      "date": "2026-12-20",
-      "link": "https://www.space.com/entertainment/space-movies-shows/after-avengers-doomsday-dr-doom-is-right-it-really-is-time-for-marvels-multiverse-to-die"
+      "title": "Brace yourself for two trippy new 'Neuromancer' teaser trailers (video)",
+      "summary": "\"All the world’s knowledge, intelligently delivered to your mind.\"",
+      "date": "2026-12-21",
+      "link": "https://www.space.com/entertainment/space-movies-shows/brace-yourself-for-two-trippy-new-neuromancer-teaser-trailers-video"
     },
     {
       "sourceId": "spacecom",
-      "title": "Don't miss the Ursid meteor shower peak overnight on Dec. 21-22! Here's what to expect",
-      "summary": "The Ursid meteor shower peaks overnight on Dec. 21-22 as Earth plunges through the debris stream from Comet 8P/Tuttle. Here's what you need to know.",
-      "date": "2026-12-20",
-      "link": "https://www.space.com/stargazing/meteor-showers/dont-miss-the-ursid-meteor-shower-peak-overnight-on-dec-21-22-heres-what-to-expect"
+      "title": "What's the real story behind the infamous 'Face on Mars'?",
+      "summary": "In 1976, NASA's Viking 1 probe spotted what appeared to resemble a human face peering back at it from the surface of Mars. How did the popular legend gain so much traction?",
+      "date": "2026-12-21",
+      "link": "https://www.space.com/astronomy/mars/whats-the-real-story-behind-the-infamous-face-on-mars"
     },
     {
       "sourceId": "spacecom",
-      "title": "SpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch (photos)",
-      "summary": "SpaceX fueled up a Super Heavy booster at NASA's Kennedy Space Center on Friday (Dec. 18), part of the prep work for the first-ever Starship launch from Florida.",
-      "date": "2026-12-20",
-      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch"
-    },
-    {
-      "sourceId": "spacecom",
-      "title": "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)",
-      "summary": "SpaceX has stacked its Starship megarocket ahead of a test flight tomorrow (Dec. 20) that will attempt to recover both of the vehicle's stages.",
-      "date": "2026-12-19",
-      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos"
+      "title": "Hubble watches a star explode | Space photo of the day for Dec. 21, 2026",
+      "summary": "A Hubble Space Telescope image of the supernova 2023ONO inside of the galaxy ESO 480-G11.",
+      "date": "2026-12-21",
+      "link": "https://www.space.com/astronomy/hubble-space-telescope/hubble-watches-a-star-explode-space-photo-of-the-day-for-dec-21-2026"
     },
     {
       "sourceId": "rspace",
@@ -423,38 +423,38 @@
     },
     {
       "sourceId": "nasa",
-      "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
-      "summary": "APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
-      "date": "2026-12-20",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/"
+      "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
+      "summary": "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and accompanied by their personal reflections.",
+      "date": "2026-12-21",
+      "link": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/"
     },
     {
       "sourceId": "nasa",
-      "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
-      "summary": "APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
-      "date": "2026-12-19",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/"
+      "title": "NASA Looks Ahead to Moon Base Mission Control",
+      "summary": "NASA leaders and Apollo flight director Gene Kranz came together at Johnson Space Center to share the agency’s vision for Moon Base Mission Control.",
+      "date": "2026-12-21",
+      "link": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/"
     },
     {
       "sourceId": "nasa",
-      "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
-      "summary": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives.",
-      "date": "2026-12-19",
-      "link": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/"
+      "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
+      "summary": "LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use.",
+      "date": "2026-12-21",
+      "link": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/"
     },
     {
       "sourceId": "nasa",
-      "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
-      "summary": "The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella NASA Research…",
-      "date": "2026-12-18",
-      "link": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/"
+      "title": "2026: The Year of Extraordinary Science – Let’s Take a Look Back",
+      "summary": "2026 has been a banner year for NASA Science and I am excited to share a review of many of the highlights that have defined it. Join me as we take a look back at the milestones that defined the year, revisiting the groundbreaking discoveries and extraordinary missions that…",
+      "date": "2026-12-21",
+      "link": "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science/"
     },
     {
       "sourceId": "nasa",
-      "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
-      "summary": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration.",
-      "date": "2026-12-18",
-      "link": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/"
+      "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
+      "summary": "SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec. 17, 2026, at NASA’s Kennedy Space Center in Florida.",
+      "date": "2026-12-21",
+      "link": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/"
     }
   ]
 }
