@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T19:50:54.820Z",
+  "updated": "2026-12-22T20:07:12.766Z",
   "articles": [
     {
       "sourceId": "spacenews",
@@ -248,6 +248,13 @@
     },
     {
       "sourceId": "viasat",
+      "title": "Voyager to Deliver NASA Mission to Moon Base Under $160M Award",
+      "summary": "NASA awarded Voyager Technologies a $160 million contract on Dec. 21 to deliver a lunar demonstration to the Moon Base in a mission planned for 2029. In the mission, Voyager",
+      "date": "2026-12-22",
+      "link": "https://www.satellitetoday.com/government-military/2026/12/22/voyager-to-deliver-nasa-mission-to-moon-base-under-160m-award/"
+    },
+    {
+      "sourceId": "viasat",
       "title": "Via Satellite’s Essential Interviews of 2026",
       "summary": "Via Satellite’s executive interviews provided an in-depth look into the biggest stories of the year. Here is a roundup of 10 of our best and most popular interviews of 2026",
       "date": "2026-12-22",
@@ -273,13 +280,6 @@
       "summary": "Optical communications tech company qBeam has released a space-to-ground optical modem designed for optical ground stations, compliant with the Space Development Agency’s (SDA) optical standard. The product, released in November,",
       "date": "2026-12-21",
       "link": "https://www.satellitetoday.com/technology/2026/12/21/qbeam-details-sda-compliant-space-to-ground-optical-modem/"
-    },
-    {
-      "sourceId": "viasat",
-      "title": "HEO Hires Former NASA Exec Charity Weeden to Lead US Business",
-      "summary": "The non-Earth imaging company HEO has hired former NASA and Astroscale exec Charity Weeden to lead its U.S. business as president of HEO USA. HEO is based in Australia and has",
-      "date": "2026-12-21",
-      "link": "https://www.satellitetoday.com/people/2026/12/21/heo-hires-former-nasa-exec-charity-weeden-to-lead-us-business/"
     },
     {
       "sourceId": "spacecom",
