@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-21T21:54:52.066Z",
+  "updated": "2026-12-22T19:50:54.820Z",
   "articles": [
+    {
+      "sourceId": "spacenews",
+      "title": "Italian startup Space Industries maps growth plans for new factory",
+      "summary": "ATLANTA – Space Industries S.p.A., a Turin, Italy-based startup, is aiming to bolster manufacturing in Europe through a differentiated 20 million euro ($21.4 million) factory that opened in October. The",
+      "date": "2026-12-22",
+      "link": "https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory/"
+    },
+    {
+      "sourceId": "spacenews",
+      "title": "Sparkwing is ready for GEO: First geostationary flight wing completed for SWISSto12’s HummingSat",
+      "summary": "Sparkwing is going to geostationary orbit. The commercial-off-the-shelf (COTS) smallsat solar array line built by Airbus Netherlands has completed its first geostationary (GEO) flight wing and executed its initial deployment",
+      "date": "2026-12-22",
+      "link": "https://spacenews.com/sparkwing-is-ready-for-geo-first-geostationary-flight-wing-completed-for-swissto12s-hummingsat/"
+    },
     {
       "sourceId": "spacenews",
       "title": "Using space to fix the weather forecast with Rei Goffer",
@@ -21,20 +35,6 @@
       "summary": "East Aurora, NY — Moog Inc. (NYSE: MOG.A and MOG.B) has been selected by NASA’s Jet Propulsion Laboratory (JPL) to deliver the Reaction Control System (RCS) thrusters for the agency’s",
       "date": "2026-12-17",
       "link": "https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission/"
-    },
-    {
-      "sourceId": "spacenews",
-      "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
-      "summary": "Designed to support the full spectrum of satellite platforms from lower-cost, highly adaptable SmallGEO satellites to large-scale BigGEO telecommunications platforms, multi-orbit constellations, and complex scientific observatories the MVPCU establishes a",
-      "date": "2026-12-16",
-      "link": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/"
-    },
-    {
-      "sourceId": "spacenews",
-      "title": "Seagate Space and LEAP Partner to Expand Offshore Launch Capabilities",
-      "summary": "PETERSBURG, FL – December 16, 2026 – Seagate Space Corporation and LEAP have signed a Memorandum of Understanding (MoU) to advance offshore launch capabilities, expanding the geographic reach and operational",
-      "date": "2026-12-16",
-      "link": "https://spacenews.com/seagate-space-and-leap-partner-to-expand-offshore-launch-capabilities/"
     },
     {
       "sourceId": "tectonic",
@@ -213,6 +213,13 @@
     },
     {
       "sourceId": "dod",
+      "title": "Navy Researchers Discover Bacterial Resistance, Work to Improve Ship Coatings",
+      "summary": "Navy researchers found copper-resistant bacteria on coated and untreated surfaces, a finding that could help improve ship hull coatings and reduce maintenance.",
+      "date": "2026-12-22",
+      "link": "https://www.war.gov/News/News-Stories/Article/Article/4684407/navy-researchers-discover-bacterial-resistance-work-to-improve-ship-coatings/"
+    },
+    {
+      "sourceId": "dod",
       "title": "U.S. Aviation Brigade Integrates Air Assault Into South Korean Exercise",
       "summary": "U.S. soldiers assigned to the 2nd Infantry Division/Republic of Korea-U.S. Combined Division supported a South Korean army exercise, integrating U.S. air assault capabilities with South Korean ground forces.",
       "date": "2026-12-21",
@@ -240,11 +247,18 @@
       "link": "https://www.war.gov/News/News-Stories/Article/Article/4682097/army-advances-high-cut-helmet-modernization-to-better-protect-connect-soldiers/"
     },
     {
-      "sourceId": "dod",
-      "title": "Unconventional Challenges Test Chemical Soldiers",
-      "summary": "More than 100 soldiers from across the United States gathered at Fort Hood, Texas, for a 48th Chemical Brigade exercise designed to test leadership, critical thinking and teamwork among soldiers who rarely train together.",
-      "date": "2026-12-17",
-      "link": "https://www.war.gov/News/News-Stories/Article/Article/4680941/unconventional-challenges-test-chemical-soldiers/"
+      "sourceId": "viasat",
+      "title": "Via Satellite’s Essential Interviews of 2026",
+      "summary": "Via Satellite’s executive interviews provided an in-depth look into the biggest stories of the year. Here is a roundup of 10 of our best and most popular interviews of 2026",
+      "date": "2026-12-22",
+      "link": "https://www.satellitetoday.com/people/2026/12/22/via-satellites-essential-interviews-of-2026/"
+    },
+    {
+      "sourceId": "viasat",
+      "title": "SpaceX Catches Super Heavy Booster and Sends Starship to Orbit",
+      "summary": "SpaceX caught the Starship booster and sent the upper stage Starship to orbit in a Starship flight that took off on Monday afternoon and is set to attempt the double-catch",
+      "date": "2026-12-21",
+      "link": "https://www.satellitetoday.com/launch/2026/12/21/spacex-catches-super-heavy-booster-and-sends-starship-to-orbit/"
     },
     {
       "sourceId": "viasat",
@@ -268,53 +282,39 @@
       "link": "https://www.satellitetoday.com/people/2026/12/21/heo-hires-former-nasa-exec-charity-weeden-to-lead-us-business/"
     },
     {
-      "sourceId": "viasat",
-      "title": "Ovzon Secures Defense Renewal from NATO Customer",
-      "summary": "Ovzon continues to make progress in the European defense market by winning a new order worth 296 million Swedish krona ($27.9 million). It is a contract renewal with an existing",
-      "date": "2026-12-18",
-      "link": "https://www.satellitetoday.com/government-military/2026/12/18/ovzon-secures-defense-renewal-from-nato-customer/"
-    },
-    {
-      "sourceId": "viasat",
-      "title": "Fragmentation Is Not the Answer: The Case for Attribution and International Cooperation in Space",
-      "summary": "We expect governments to address the challenges that neither industry nor any individual country can resolve alone. In space, I believe the next great challenge is no longer simply about",
-      "date": "2026-12-18",
-      "link": "https://www.satellitetoday.com/opinion/2026/12/18/fragmentation-is-not-the-answer-the-case-for-attribution-and-international-cooperation-in-space/"
+      "sourceId": "spacecom",
+      "title": "NASA looks to legendary Apollo director Gene Kranz for advice on Moon Base command and control",
+      "summary": "NASA welcomed back legendary Apollo flight director Gene Kranz for a discussion about the past and soon-to-be-future of command and control, with a focus on the moon.",
+      "date": "2026-12-22",
+      "link": "https://www.space.com/space-exploration/artemis/nasa-looks-to-legendary-apollo-director-gene-kranz-for-advice-on-moon-base-command-and-control"
     },
     {
       "sourceId": "spacecom",
-      "title": "SpaceX launches Starship Flight 16 megarocket, catches giant booster in double landing attempt",
-      "summary": "For the first time in nearly two years, SpaceX has recovered the first stage of its Starship megarocket —and it has a chance to complete a historic double-catch tomorrow (Dec. 22).",
-      "date": "2026-12-21",
-      "link": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites"
+      "title": "On this day in space! Dec. 22, 1966: The experimental HL-10 Lifting Body aircaft takes flight for the 1st time to test reentry vehicle concepts",
+      "summary": "On Dec. 22, 1966, the strange HL-10 Lifting Body took its first flight over the California desert. Here's why it mattered.",
+      "date": "2026-12-22",
+      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-22-2026"
     },
     {
       "sourceId": "spacecom",
-      "title": "'Aliens' and 'The Terminator' actor Lance Henriksen has died at 86",
-      "summary": "\"Family and friends will remember his generous spirit, his impish and often irreverent sense of humor, and his fearless heart.\"",
-      "date": "2026-12-21",
-      "link": "https://www.space.com/entertainment/space-movies-shows/aliens-and-the-terminator-actor-lance-henriksen-has-died-at-86"
+      "title": "Let's take a 'marvel-ous' journey across multiverse science for 'Avengers: Doomsday'",
+      "summary": "As the heroes of the Marvel Cinematic Universe have discovered, the multiverse is a fascinating but dangerous concept. Space.com takes you on a trip through the multiverse, exploring scientific concepts of other universes.",
+      "date": "2026-12-22",
+      "link": "https://www.space.com/astronomy/dark-universe/lets-take-a-marvel-ous-journey-across-multiverse-science-for-avengers-doomsday"
     },
     {
       "sourceId": "spacecom",
-      "title": "On this day in space! Dec. 21, 1968: NASA launches Apollo 8 astronauts to the moon in historic first crewed lunar flight",
-      "summary": "On Dec. 21, 1968, NASA's Apollo 8 mission launched three astronauts to the moon and back. Here's why it mattered.",
-      "date": "2026-12-21",
-      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-21-2026"
+      "title": "'Spaceballs: The New One' mocks 'Avengers: Doomsday' and Infinity Vision with latest trailer (video)",
+      "summary": "\"We’re in the endgame now. Again.\"",
+      "date": "2026-12-22",
+      "link": "https://www.space.com/entertainment/space-movies-shows/spaceballs-the-new-one-mocks-avengers-doomsday-and-infinity-vision-with-latest-trailer-video"
     },
     {
       "sourceId": "spacecom",
-      "title": "Brace yourself for two trippy new 'Neuromancer' teaser trailers (video)",
-      "summary": "\"All the world’s knowledge, intelligently delivered to your mind.\"",
-      "date": "2026-12-21",
-      "link": "https://www.space.com/entertainment/space-movies-shows/brace-yourself-for-two-trippy-new-neuromancer-teaser-trailers-video"
-    },
-    {
-      "sourceId": "spacecom",
-      "title": "What's the real story behind the infamous 'Face on Mars'?",
-      "summary": "In 1976, NASA's Viking 1 probe spotted what appeared to resemble a human face peering back at it from the surface of Mars. How did the popular legend gain so much traction?",
-      "date": "2026-12-21",
-      "link": "https://www.space.com/astronomy/mars/whats-the-real-story-behind-the-infamous-face-on-mars"
+      "title": "Goodbye, Terra! NASA satellite takes final look at Earth before powering off forever | Space photo of the day for Dec. 22, 2026",
+      "summary": "NASA's Terra satellite captured its last image of Earth in this snapshot, which shows the Gulf Coast from the Texas Coastal Bend to the Mississippi River Delta.",
+      "date": "2026-12-22",
+      "link": "https://www.space.com/astronomy/earth/goodbye-terra-nasa-satellite-takes-final-look-at-earth-before-powering-off-forever-space-photo-of-the-day-for-dec-22-2026"
     },
     {
       "sourceId": "rspace",
@@ -423,38 +423,38 @@
     },
     {
       "sourceId": "nasa",
+      "title": "Space Out in the Large Magellanic Cloud",
+      "summary": "The Large Magellanic Cloud (LMC) sparkles with stars in this image captured by NASA’s Nancy Grace Roman Space Telescope and released December 2026.",
+      "date": "2026-12-22",
+      "link": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/"
+    },
+    {
+      "sourceId": "nasa",
+      "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
+      "summary": "APOD Science APOD APOD: 2026 December 22 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+      "date": "2026-12-22",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/"
+    },
+    {
+      "sourceId": "nasa",
+      "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
+      "summary": "Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec. 18, 2026 This week, we continued our climb up the “Valle Grande” feature in our continued quest for discovery in Gale crater.",
+      "date": "2026-12-21",
+      "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/"
+    },
+    {
+      "sourceId": "nasa",
+      "title": "NASA Awards Contracts to Expand Moon Base Development",
+      "summary": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development.",
+      "date": "2026-12-21",
+      "link": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/"
+    },
+    {
+      "sourceId": "nasa",
       "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
       "summary": "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and accompanied by their personal reflections.",
       "date": "2026-12-21",
       "link": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/"
-    },
-    {
-      "sourceId": "nasa",
-      "title": "NASA Looks Ahead to Moon Base Mission Control",
-      "summary": "NASA leaders and Apollo flight director Gene Kranz came together at Johnson Space Center to share the agency’s vision for Moon Base Mission Control.",
-      "date": "2026-12-21",
-      "link": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/"
-    },
-    {
-      "sourceId": "nasa",
-      "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
-      "summary": "LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use.",
-      "date": "2026-12-21",
-      "link": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/"
-    },
-    {
-      "sourceId": "nasa",
-      "title": "2026: The Year of Extraordinary Science – Let’s Take a Look Back",
-      "summary": "2026 has been a banner year for NASA Science and I am excited to share a review of many of the highlights that have defined it. Join me as we take a look back at the milestones that defined the year, revisiting the groundbreaking discoveries and extraordinary missions that…",
-      "date": "2026-12-21",
-      "link": "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science/"
-    },
-    {
-      "sourceId": "nasa",
-      "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
-      "summary": "SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec. 17, 2026, at NASA’s Kennedy Space Center in Florida.",
-      "date": "2026-12-21",
-      "link": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/"
     }
   ]
 }
