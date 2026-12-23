@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T19:30:13.806Z",
+  "updated": "2026-12-23T19:45:15.504Z",
   "articles": [
     {
       "sourceId": "spacenews",
@@ -213,20 +213,6 @@
     },
     {
       "sourceId": "dod",
-      "title": "Hawaii National Guard Concludes Operation Ho'opauahi 2026",
-      "summary": "The Hawaii National Guard recently completed Operation Ho'opauahi 2026, an annual wildfire response initiative that kept Army aviation crews and helicopters ready to support county firefighters and emergency response agencies statewide.",
-      "date": "2026-12-23",
-      "link": "https://www.war.gov/News/News-Stories/Article/Article/4685402/hawaii-national-guard-concludes-operation-hoopauahi-2026/"
-    },
-    {
-      "sourceId": "dod",
-      "title": "Georgia National Guard, Argentina Mark 10-Year Partnership With Black Hawk Delivery",
-      "summary": "Argentina took delivery of two UH-60L Black Hawk helicopters, launching its army’s Black Hawk program as the country enters its 10th year of partnership with the Georgia National Guard.",
-      "date": "2026-12-23",
-      "link": "https://www.war.gov/News/News-Stories/Article/Article/4685386/georgia-national-guard-argentina-mark-10-year-partnership-with-black-hawk-deliv/"
-    },
-    {
-      "sourceId": "dod",
       "title": "Guardsmen Deployed for 'Safe, Beautiful D.C.' Enjoy Holiday Meals",
       "summary": "More than 4,000 National Guardsmen from 15 states, along with a handful of federal law enforcement officers, enjoyed holiday meals.",
       "date": "2026-12-22",
@@ -245,6 +231,20 @@
       "summary": "Navy researchers found copper-resistant bacteria on coated and untreated surfaces, a finding that could help improve ship hull coatings and reduce maintenance.",
       "date": "2026-12-22",
       "link": "https://www.war.gov/News/News-Stories/Article/Article/4684407/navy-researchers-discover-bacterial-resistance-work-to-improve-ship-coatings/"
+    },
+    {
+      "sourceId": "dod",
+      "title": "U.S. Aviation Brigade Integrates Air Assault Into South Korean Exercise",
+      "summary": "U.S. soldiers assigned to the 2nd Infantry Division/Republic of Korea-U.S. Combined Division supported a South Korean army exercise, integrating U.S. air assault capabilities with South Korean ground forces.",
+      "date": "2026-12-21",
+      "link": "https://www.war.gov/News/News-Stories/Article/Article/4683035/us-aviation-brigade-integrates-air-assault-into-south-korean-exercise/"
+    },
+    {
+      "sourceId": "dod",
+      "title": "Home for the Holidays: USS Oregon Returns from Maiden Deployment",
+      "summary": "The USS Oregon returned to Naval Station Norfolk, Va., after completing its first deployment, bringing about 140 sailors home for the holidays.",
+      "date": "2026-12-21",
+      "link": "https://www.war.gov/News/News-Stories/Article/Article/4683078/home-for-the-holidays-uss-oregon-returns-from-maiden-deployment/"
     },
     {
       "sourceId": "viasat",
