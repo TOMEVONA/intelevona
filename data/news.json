@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T20:07:12.766Z",
+  "updated": "2026-12-23T19:30:13.806Z",
   "articles": [
     {
       "sourceId": "spacenews",
@@ -213,38 +213,45 @@
     },
     {
       "sourceId": "dod",
+      "title": "Hawaii National Guard Concludes Operation Ho'opauahi 2026",
+      "summary": "The Hawaii National Guard recently completed Operation Ho'opauahi 2026, an annual wildfire response initiative that kept Army aviation crews and helicopters ready to support county firefighters and emergency response agencies statewide.",
+      "date": "2026-12-23",
+      "link": "https://www.war.gov/News/News-Stories/Article/Article/4685402/hawaii-national-guard-concludes-operation-hoopauahi-2026/"
+    },
+    {
+      "sourceId": "dod",
+      "title": "Georgia National Guard, Argentina Mark 10-Year Partnership With Black Hawk Delivery",
+      "summary": "Argentina took delivery of two UH-60L Black Hawk helicopters, launching its army’s Black Hawk program as the country enters its 10th year of partnership with the Georgia National Guard.",
+      "date": "2026-12-23",
+      "link": "https://www.war.gov/News/News-Stories/Article/Article/4685386/georgia-national-guard-argentina-mark-10-year-partnership-with-black-hawk-deliv/"
+    },
+    {
+      "sourceId": "dod",
+      "title": "Guardsmen Deployed for 'Safe, Beautiful D.C.' Enjoy Holiday Meals",
+      "summary": "More than 4,000 National Guardsmen from 15 states, along with a handful of federal law enforcement officers, enjoyed holiday meals.",
+      "date": "2026-12-22",
+      "link": "https://www.war.gov/News/News-Stories/Article/Article/4684905/guardsmen-deployed-for-safe-beautiful-dc-enjoy-holiday-meals/"
+    },
+    {
+      "sourceId": "dod",
+      "title": "Navy's MQ-25A Stingray Aircraft Makes Historic Flight",
+      "summary": "The Navy's first carrier-based unmanned aerial refueler completed a ferry flight, traveling from the production facility in Mascoutah, Ill., to Naval Air Station Patuxent River, Md., marking another milestone for the MQ-25A Stingray aircraft.",
+      "date": "2026-12-22",
+      "link": "https://www.war.gov/News/News-Stories/Article/Article/4684489/navys-mq-25a-stingray-aircraft-makes-historic-flight/"
+    },
+    {
+      "sourceId": "dod",
       "title": "Navy Researchers Discover Bacterial Resistance, Work to Improve Ship Coatings",
       "summary": "Navy researchers found copper-resistant bacteria on coated and untreated surfaces, a finding that could help improve ship hull coatings and reduce maintenance.",
       "date": "2026-12-22",
       "link": "https://www.war.gov/News/News-Stories/Article/Article/4684407/navy-researchers-discover-bacterial-resistance-work-to-improve-ship-coatings/"
     },
     {
-      "sourceId": "dod",
-      "title": "U.S. Aviation Brigade Integrates Air Assault Into South Korean Exercise",
-      "summary": "U.S. soldiers assigned to the 2nd Infantry Division/Republic of Korea-U.S. Combined Division supported a South Korean army exercise, integrating U.S. air assault capabilities with South Korean ground forces.",
-      "date": "2026-12-21",
-      "link": "https://www.war.gov/News/News-Stories/Article/Article/4683035/us-aviation-brigade-integrates-air-assault-into-south-korean-exercise/"
-    },
-    {
-      "sourceId": "dod",
-      "title": "Home for the Holidays: USS Oregon Returns from Maiden Deployment",
-      "summary": "The USS Oregon returned to Naval Station Norfolk, Va., after completing its first deployment, bringing about 140 sailors home for the holidays.",
-      "date": "2026-12-21",
-      "link": "https://www.war.gov/News/News-Stories/Article/Article/4683078/home-for-the-holidays-uss-oregon-returns-from-maiden-deployment/"
-    },
-    {
-      "sourceId": "dod",
-      "title": "Civil Engineers Rebuild Dormant Puerto Rican Base",
-      "summary": "Engineers assigned to the 346th Expeditionary Air Base Squadron are turning the long-dormant Naval Station Roosevelt Roads, Puerto Rico, into the kind of rapid air base that the Air Force's agile combat employment concept depends on.",
-      "date": "2026-12-18",
-      "link": "https://www.war.gov/News/News-Stories/Article/Article/4682154/civil-engineers-rebuild-dormant-puerto-rican-base/"
-    },
-    {
-      "sourceId": "dod",
-      "title": "Army Advances High-Cut Helmet Modernization to Better Protect, Connect Soldiers",
-      "summary": "The Army has chosen a high-cut helmet to deliver modern head protection and improved integration with soldier systems at scale.",
-      "date": "2026-12-18",
-      "link": "https://www.war.gov/News/News-Stories/Article/Article/4682097/army-advances-high-cut-helmet-modernization-to-better-protect-connect-soldiers/"
+      "sourceId": "viasat",
+      "title": "Seraphim Adds Nvidia to Seraphim New Space Index",
+      "summary": "Seraphim Space added Nvidia to its New Space Index during its annual reconstitution of the index, calling it an indication of the “the convergence of artificial intelligence and orbital infrastructure.”",
+      "date": "2026-12-22",
+      "link": "https://www.satellitetoday.com/finance/2026/12/22/seraphim-adds-nvidia-to-seraphim-new-space-index/"
     },
     {
       "sourceId": "viasat",
@@ -262,8 +269,8 @@
     },
     {
       "sourceId": "viasat",
-      "title": "SpaceX Catches Super Heavy Booster and Sends Starship to Orbit",
-      "summary": "SpaceX caught the Starship booster and sent the upper stage Starship to orbit in a Starship flight that took off on Monday afternoon and is set to attempt the double-catch",
+      "title": "SpaceX Achieves Historic, Double-Catch Milestone in Starship Launch",
+      "summary": "SpaceX caught both the Starship Super Heavy booster and the Starship upper stage for the first time on Tuesday, in a milestone the company called the “holy grail” of rocketry.",
       "date": "2026-12-21",
       "link": "https://www.satellitetoday.com/launch/2026/12/21/spacex-catches-super-heavy-booster-and-sends-starship-to-orbit/"
     },
@@ -275,46 +282,39 @@
       "link": "https://www.satellitetoday.com/connectivity/2026/12/21/telco-jv-signs-first-satellite-d2d-partnership-with-ast-spacemoble/"
     },
     {
-      "sourceId": "viasat",
-      "title": "qBeam Details SDA-Compliant Space-to-Ground Optical Modem",
-      "summary": "Optical communications tech company qBeam has released a space-to-ground optical modem designed for optical ground stations, compliant with the Space Development Agency’s (SDA) optical standard. The product, released in November,",
-      "date": "2026-12-21",
-      "link": "https://www.satellitetoday.com/technology/2026/12/21/qbeam-details-sda-compliant-space-to-ground-optical-modem/"
+      "sourceId": "spacecom",
+      "title": "'Avengers: Doomsday' mid-credits and post-credits scenes explained",
+      "summary": "A tribute to a legendary actor and a big red dinosaur fulfill the film’s obligatory bonus content.",
+      "date": "2026-12-23",
+      "link": "https://www.space.com/entertainment/space-movies-shows/avengers-doomsday-mid-credits-and-post-credits-scenes-explained"
     },
     {
       "sourceId": "spacecom",
-      "title": "NASA looks to legendary Apollo director Gene Kranz for advice on Moon Base command and control",
-      "summary": "NASA welcomed back legendary Apollo flight director Gene Kranz for a discussion about the past and soon-to-be-future of command and control, with a focus on the moon.",
-      "date": "2026-12-22",
-      "link": "https://www.space.com/space-exploration/artemis/nasa-looks-to-legendary-apollo-director-gene-kranz-for-advice-on-moon-base-command-and-control"
+      "title": "NASA's X-59 jet makes its 50th flight | Space photo of the day for Dec. 23, 2026",
+      "summary": "NASA’s X-59 quiet supersonic research aircraft took to the air for the 50th time on Dec. 15, 2026, lifting off from NASA’s Armstrong Flight Research Center in Edwards, California.",
+      "date": "2026-12-23",
+      "link": "https://www.space.com/astronomy/earth/nasas-x-59-jet-makes-its-50th-flight-space-photo-of-the-day-for-dec-23-2026"
     },
     {
       "sourceId": "spacecom",
-      "title": "On this day in space! Dec. 22, 1966: The experimental HL-10 Lifting Body aircaft takes flight for the 1st time to test reentry vehicle concepts",
-      "summary": "On Dec. 22, 1966, the strange HL-10 Lifting Body took its first flight over the California desert. Here's why it mattered.",
-      "date": "2026-12-22",
-      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-22-2026"
+      "title": "100 new gravitational wave signals rang across the universe whispering the secrets of black holes",
+      "summary": "Scientists have \"heard\" 100 new gravitational wave signals that rang across millions of light-years whispering the secrets of black holes.",
+      "date": "2026-12-23",
+      "link": "https://www.space.com/astronomy/black-holes/100-new-gravitational-wave-signals-rang-across-the-universe-whispering-the-secrets-of-black-holes"
     },
     {
       "sourceId": "spacecom",
-      "title": "Let's take a 'marvel-ous' journey across multiverse science for 'Avengers: Doomsday'",
-      "summary": "As the heroes of the Marvel Cinematic Universe have discovered, the multiverse is a fascinating but dangerous concept. Space.com takes you on a trip through the multiverse, exploring scientific concepts of other universes.",
-      "date": "2026-12-22",
-      "link": "https://www.space.com/astronomy/dark-universe/lets-take-a-marvel-ous-journey-across-multiverse-science-for-avengers-doomsday"
+      "title": "5,253 days! NASA's Curiosity rover is now the longest-serving rover on Mars — and it's not done yet",
+      "summary": "NASA's Curiosity Mars rover is still going strong after operating for more than 5,200 days on the Red Planet, with plans to climb even higher on a big mountain.",
+      "date": "2026-12-23",
+      "link": "https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet"
     },
     {
       "sourceId": "spacecom",
-      "title": "'Spaceballs: The New One' mocks 'Avengers: Doomsday' and Infinity Vision with latest trailer (video)",
-      "summary": "\"We’re in the endgame now. Again.\"",
-      "date": "2026-12-22",
-      "link": "https://www.space.com/entertainment/space-movies-shows/spaceballs-the-new-one-mocks-avengers-doomsday-and-infinity-vision-with-latest-trailer-video"
-    },
-    {
-      "sourceId": "spacecom",
-      "title": "Goodbye, Terra! NASA satellite takes final look at Earth before powering off forever | Space photo of the day for Dec. 22, 2026",
-      "summary": "NASA's Terra satellite captured its last image of Earth in this snapshot, which shows the Gulf Coast from the Texas Coastal Bend to the Mississippi River Delta.",
-      "date": "2026-12-22",
-      "link": "https://www.space.com/astronomy/earth/goodbye-terra-nasa-satellite-takes-final-look-at-earth-before-powering-off-forever-space-photo-of-the-day-for-dec-22-2026"
+      "title": "On this day in space! Dec. 23, 1672: The 2nd largest moon of Saturn, Rhea, is discovered by Italian astronomer Giovanni Cassini",
+      "summary": "On Dec. 23, 1672, Italian astronomer Giovanni Cassini discovered Rhea, Saturn's second-largest moon. Here's why it mattered.",
+      "date": "2026-12-23",
+      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-23-2026"
     },
     {
       "sourceId": "rspace",
@@ -423,38 +423,38 @@
     },
     {
       "sourceId": "nasa",
-      "title": "Space Out in the Large Magellanic Cloud",
-      "summary": "The Large Magellanic Cloud (LMC) sparkles with stars in this image captured by NASA’s Nancy Grace Roman Space Telescope and released December 2026.",
+      "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+      "summary": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California.",
+      "date": "2026-12-23",
+      "link": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/"
+    },
+    {
+      "sourceId": "nasa",
+      "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+      "summary": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone.",
+      "date": "2026-12-23",
+      "link": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
+    },
+    {
+      "sourceId": "nasa",
+      "title": "Christmas in Low Earth Orbit",
+      "summary": "NASA astronaut Anil Menon posted this image to X on Dec. 17, 2026, with the caption ” It’s beginning to look a lot like Christmas in low Earth orbit….” International Space Station crews have marked Thanksgiving, Christmas, Hanukkah, the new year, birthdays, and national holidays…",
+      "date": "2026-12-23",
+      "link": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/"
+    },
+    {
+      "sourceId": "nasa",
+      "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
+      "summary": "APODScienceAPODAPOD: 2026 December 23 – The…Today’s APODArchiveSubmissionsSearch APODCalendarRSSEducationAboutDiscuss APOD Astronomy Picture of the Day Discover the cosmos!",
+      "date": "2026-12-23",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/"
+    },
+    {
+      "sourceId": "nasa",
+      "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+      "summary": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is targeting no earlier than 6 a.m. EST Monday, Dec.",
       "date": "2026-12-22",
-      "link": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/"
-    },
-    {
-      "sourceId": "nasa",
-      "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
-      "summary": "APOD Science APOD APOD: 2026 December 22 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
-      "date": "2026-12-22",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/"
-    },
-    {
-      "sourceId": "nasa",
-      "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
-      "summary": "Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec. 18, 2026 This week, we continued our climb up the “Valle Grande” feature in our continued quest for discovery in Gale crater.",
-      "date": "2026-12-21",
-      "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/"
-    },
-    {
-      "sourceId": "nasa",
-      "title": "NASA Awards Contracts to Expand Moon Base Development",
-      "summary": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development.",
-      "date": "2026-12-21",
-      "link": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/"
-    },
-    {
-      "sourceId": "nasa",
-      "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
-      "summary": "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and accompanied by their personal reflections.",
-      "date": "2026-12-21",
-      "link": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/"
+      "link": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/"
     }
   ]
 }
