@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T19:30:50.749Z",
+  "updated": "2026-12-26T17:57:24.166Z",
   "articles": [
     {
       "sourceId": "spacenews",
@@ -283,6 +283,27 @@
     },
     {
       "sourceId": "spacecom",
+      "title": "On this day in space! Dec. 26, 1974: The Soviet Union launches the Salyut 4 space station into orbit",
+      "summary": "On Dec. 26, 1974, Salyut 4, a Soviet space station, launched into orbit around Earth. Here's why it mattered.",
+      "date": "2026-12-26",
+      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-26-2026"
+    },
+    {
+      "sourceId": "spacecom",
+      "title": "January full moon 2027: When, where and how to see the Wolf Moon",
+      "summary": "Your guide to January's full Wolf Moon, from peak times to skywatching highlights.",
+      "date": "2026-12-26",
+      "link": "https://www.space.com/stargazing/january-full-moon-2027-when-where-and-how-to-see-the-wolf-moon"
+    },
+    {
+      "sourceId": "spacecom",
+      "title": "Don't miss the moon, Jupiter and Mars complete a stunning celestial lineup tonight",
+      "summary": "The gas giant Jupiter and the waning moon will meet for a gorgeous rendezvous overnight on Dec. 26-27. Here's how to see it.",
+      "date": "2026-12-26",
+      "link": "https://www.space.com/stargazing/dont-miss-the-moon-jupiter-and-mars-complete-a-stunning-celestial-lineup-on-dec-26-27"
+    },
+    {
+      "sourceId": "spacecom",
       "title": "Scientists make Dune sandworms a reality for underground and undersea exploration",
       "summary": "A self-burrowing probe inspired by the movement of sandworms from “Dune” could offer a new way to investigate what lies beneath Earth's surface.",
       "date": "2026-12-25",
@@ -294,27 +315,6 @@
       "summary": "Four Expedition 75 flight engineers pose for a festive holiday portrait inside the Unity node aboard the International Space Station.",
       "date": "2026-12-25",
       "link": "https://www.space.com/space-exploration/international-space-station/high-flying-holiday-portrait-space-photo-of-the-day-for-dec-25-2026"
-    },
-    {
-      "sourceId": "spacecom",
-      "title": "On this day in space! Dec. 25, 2004: Cassini spacecraft at Saturn deploys Huygens probe to land on Titan",
-      "summary": "On Dec. 25, 2004, NASA's Cassini spacecraft dropped a lander named Huygens at Titan, Saturn's largest moon. Here's why it mattered.",
-      "date": "2026-12-25",
-      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-25-2026"
-    },
-    {
-      "sourceId": "spacecom",
-      "title": "Explore the Christmas night sky: From a celestial cross to a heavenly manger",
-      "summary": "From Orion's festive Christmas package to the Three Kings and the Shepherd's Star, the December sky is brimming with seasonal celestial treasures.",
-      "date": "2026-12-25",
-      "link": "https://www.space.com/stargazing/explore-the-christmas-night-sky-from-a-celestial-cross-to-a-heavenly-manger"
-    },
-    {
-      "sourceId": "spacecom",
-      "title": "Astronauts beam Christmas cheer to the people of Earth: 'I've spent Christmas away a lot before, but never away from the planet' (video)",
-      "summary": "Astronauts on the International Space Station may not be home for Christmas, but they are spreading the cheer high above Earth.",
-      "date": "2026-12-25",
-      "link": "https://www.space.com/space-exploration/international-space-station/astronauts-beam-christmas-cheer-to-the-people-of-earth-ive-spent-christmas-away-a-lot-before-but-never-away-from-the-planet-video"
     },
     {
       "sourceId": "rspace",
@@ -423,6 +423,13 @@
     },
     {
       "sourceId": "nasa",
+      "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+      "summary": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+      "date": "2026-12-26",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/"
+    },
+    {
+      "sourceId": "nasa",
       "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
       "summary": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
       "date": "2026-12-25",
@@ -448,13 +455,6 @@
       "summary": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity…",
       "date": "2026-12-23",
       "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/"
-    },
-    {
-      "sourceId": "nasa",
-      "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
-      "summary": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California.",
-      "date": "2026-12-23",
-      "link": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/"
     }
   ]
 }
