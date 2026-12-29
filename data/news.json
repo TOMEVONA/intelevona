@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T23:36:14.316Z",
+  "updated": "2026-12-29T20:40:33.212Z",
   "articles": [
     {
       "sourceId": "spacenews",
@@ -213,6 +213,20 @@
     },
     {
       "sourceId": "dod",
+      "title": "Modern Technology Supports Historic Horse Cavalry Detachment Mission",
+      "summary": "Troopers assigned to the Army's 1st Cavalry Division Horse Cavalry Detachment are incorporating new technology to support maintenance, convoy navigation and horse care.",
+      "date": "2026-12-29",
+      "link": "https://www.war.gov/News/News-Stories/Article/Article/4686845/modern-technology-supports-historic-horse-cavalry-detachment-mission/"
+    },
+    {
+      "sourceId": "dod",
+      "title": "Deployed Maintainers Complete Expeditionary Refueling Boom Replacement",
+      "summary": "Air Forces maintainers replaced a KC-46 Pegasus refueling boom in about 30 hours, a first in the U.S. Central Command area of responsibility. The repair saved more than $400,000 and avoided more than 500 hours of aircraft downtime.",
+      "date": "2026-12-29",
+      "link": "https://www.war.gov/News/News-Stories/Article/Article/4686763/deployed-maintainers-complete-expeditionary-refueling-boom-replacement/"
+    },
+    {
+      "sourceId": "dod",
       "title": "Coast Guard Rescues Two Teenagers From Disabled Vessel in Ohio",
       "summary": "A Coast Guard helicopter crew hoisted two teenagers from a disabled vessel in Ohio's Sandusky Bay and flew them to Port Clinton for medical evacuation. No injuries were reported.",
       "date": "2026-12-28",
@@ -231,20 +245,6 @@
       "summary": "The War Department's 2026 Cyber Strategy calls for a bold transformation in how the department employs cyber power, said Katherine E. Sutton, assistant secretary of war for cyber policy.",
       "date": "2026-12-24",
       "link": "https://www.war.gov/News/News-Stories/Article/Article/4685805/new-strategy-positions-cyber-as-tool-for-national-power/"
-    },
-    {
-      "sourceId": "dod",
-      "title": "Hawaii National Guard Concludes Operation Ho'opauahi 2026",
-      "summary": "The Hawaii National Guard recently completed Operation Ho'opauahi 2026, an annual wildfire response initiative that kept Army aviation crews and helicopters ready to support county firefighters and emergency response agencies statewide.",
-      "date": "2026-12-23",
-      "link": "https://www.war.gov/News/News-Stories/Article/Article/4685402/hawaii-national-guard-concludes-operation-hoopauahi-2026/"
-    },
-    {
-      "sourceId": "dod",
-      "title": "Georgia National Guard, Argentina Mark 10-Year Partnership With Black Hawk Delivery",
-      "summary": "Argentina took delivery of two UH-60L Black Hawk helicopters, launching its army’s Black Hawk program as the country enters its 10th year of partnership with the Georgia National Guard.",
-      "date": "2026-12-23",
-      "link": "https://www.war.gov/News/News-Stories/Article/Article/4685386/georgia-national-guard-argentina-mark-10-year-partnership-with-black-hawk-deliv/"
     },
     {
       "sourceId": "viasat",
@@ -283,38 +283,38 @@
     },
     {
       "sourceId": "spacecom",
-      "title": "'Short stack' of giant SLS rocket rolls out | Space photo of the day for Dec. 28, 2026",
-      "summary": "NASA's Artemis III Space Launch System \"short stack\" is rolled out to Kennedy Space Center's Launch Pad 39B for a tanking test on Dec. 28, 2026.",
-      "date": "2026-12-28",
-      "link": "https://www.space.com/space-exploration/artemis/short-stack-of-giant-sls-rocket-rolls-out-space-photo-of-the-day-for-dec-28-2026"
+      "title": "On this day in space! Dec. 29, 1777: Captain James Cook observes an annular solar eclipse while searching for the Northwest Passage",
+      "summary": "On Dec. 29, 1777, Captain James Cook observed an annular solar eclipse, also known as a ring of fire in the sky. Here's why it mattered.",
+      "date": "2026-12-29",
+      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-29-2026"
     },
     {
       "sourceId": "spacecom",
-      "title": "The 10 best sci-fi movies of 2026: From 'Dune' to 'Project Hail Mary'",
-      "summary": "Our favorite sci-fi cinematic offerings of the last 12 months.",
-      "date": "2026-12-28",
-      "link": "https://www.space.com/entertainment/space-movies-shows/the-10-best-sci-fi-movies-of-2026-from-dune-to-project-hail-mary"
+      "title": "Birds of a different feather | Space photo of the day for Dec. 29, 2026",
+      "summary": "An osprey rests in the grass as NASA's Artemis III SLS (Space Launch System) \"short stack\" rocket rolls out to Kennedy Space Center's Launch Pad 39B in Florida on Dec. 28, 2026.",
+      "date": "2026-12-29",
+      "link": "https://www.space.com/space-exploration/artemis/birds-of-a-different-feather-space-photo-of-the-day-for-dec-29-2026"
     },
     {
       "sourceId": "spacecom",
-      "title": "AI agents helped researchers beat human competitors in top cosmology contest",
-      "summary": "With human help, AI agents built a machine learning model that can analyze deep-space images so well that it won in a competition.",
-      "date": "2026-12-28",
-      "link": "https://www.space.com/technology/ai-agents-helped-researchers-beat-human-competitors-in-top-cosmology-contest"
+      "title": "The 10 best sci-fi TV shows of 2026: Star Trek, Fallout, For All Mankind & more",
+      "summary": "Blast into the new year with our roundup of 2026's science fiction favorites and see who heads the list!",
+      "date": "2026-12-29",
+      "link": "https://www.space.com/entertainment/space-movies-shows/the-10-best-sci-fi-tv-shows-of-2026-star-trek-fallout-for-all-mankind-and-more"
     },
     {
       "sourceId": "spacecom",
-      "title": "2026: The year of the James Webb Space Telescope's Little Red Dots",
-      "summary": "Research and news surrounding the James Webb Space Telescope's Little Red Dots came in thick and fast over the last 12 months.",
-      "date": "2026-12-28",
-      "link": "https://www.space.com/astronomy/james-webb-space-telescope/2026-the-year-of-the-james-webb-space-telescopes-little-red-dots"
+      "title": "What has SpaceX become? How Elon Musk's company changed in a transformative 2026",
+      "summary": "In 2026, SpaceX caught both stages of its Starship megarocket, went public and made more money from AI than from rockets and satellites.",
+      "date": "2026-12-29",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/what-has-spacex-become-how-elon-musks-company-changed-in-a-transformative-2026"
     },
     {
       "sourceId": "spacecom",
-      "title": "NASA is rolling out 'short stack' Artemis III SLS rocket to launch pad today. Watch it live",
-      "summary": "NASA is rolling out its Artemis III Space Launch System (SLS) rocket to its launch pad on Monday, Dec. 28, 2026, to watch out for hydrogen leaks during a fueling test.",
-      "date": "2026-12-28",
-      "link": "https://www.space.com/space-exploration/artemis/nasa-is-rolling-out-short-stack-artemis-iii-sls-rocket-to-launch-pad-today-watch-it-live"
+      "title": "Astronauts successfully finish cooling system fix on 3rd of 3 ISS spacewalks",
+      "summary": "Two astronauts performed the third in a series of three spacewalks and replaced a failed coolant pump module outside of the International Space Station on Tuesday, Dec. 29, 2026.",
+      "date": "2026-12-29",
+      "link": "https://www.space.com/space-exploration/international-space-station/watch-live-as-2-astronauts-finish-coolant-pump-fix-on-iss-spacewalk-today"
     },
     {
       "sourceId": "rspace",
@@ -423,6 +423,27 @@
     },
     {
       "sourceId": "nasa",
+      "title": "Dramatic, Colorful Scene in Orion A",
+      "summary": "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star formation.",
+      "date": "2026-12-29",
+      "link": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/"
+    },
+    {
+      "sourceId": "nasa",
+      "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
+      "summary": "APOD Science APOD APOD: 2026 December 29 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+      "date": "2026-12-29",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/"
+    },
+    {
+      "sourceId": "nasa",
+      "title": "Counting Down to 2027: Three",
+      "summary": "The edge of Iceland’s Vatnajökull ice cap curves like the number “3” beside lava that erupted in 2014 and 2015.",
+      "date": "2026-12-29",
+      "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/"
+    },
+    {
+      "sourceId": "nasa",
       "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
       "summary": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration.",
       "date": "2026-12-28",
@@ -434,27 +455,6 @@
       "summary": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
       "date": "2026-12-28",
       "link": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/"
-    },
-    {
-      "sourceId": "nasa",
-      "title": "Webb Telescope Brings Hidden Stars to Light",
-      "summary": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA’s James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas crashed into one another.",
-      "date": "2026-12-28",
-      "link": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/"
-    },
-    {
-      "sourceId": "nasa",
-      "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
-      "summary": "APOD Science APOD APOD: 2026 December 28 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
-      "date": "2026-12-28",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/"
-    },
-    {
-      "sourceId": "nasa",
-      "title": "Counting Down to 2027: Four",
-      "summary": "The Bear River valley makes sharp bends and merges with tributaries to resemble the number “4” along the Utah–Wyoming border.",
-      "date": "2026-12-28",
-      "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/"
     }
   ]
 }
