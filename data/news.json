@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T21:01:04.854Z",
+  "updated": "2026-12-30T23:43:14.886Z",
   "articles": [
     {
       "sourceId": "spacenews",
@@ -213,6 +213,20 @@
     },
     {
       "sourceId": "dod",
+      "title": "Twin Brothers Celebrate Milestone Promotion With Shared Commitment to Service",
+      "summary": "Twin brothers Daniel and David Hibner were commissioned together as Army officers. At Fort Leonard Wood, Missouri, retired Army Col. David Hibner administered the oath of office as his brother was promoted to major general.",
+      "date": "2026-12-30",
+      "link": "https://www.war.gov/News/News-Stories/Article/Article/4687538/twin-brothers-celebrate-milestone-promotion-with-shared-commitment-to-service/"
+    },
+    {
+      "sourceId": "dod",
+      "title": "T-7A Red Hawk Links Simulators, Jets With Shared Software",
+      "summary": "At Joint Base San Antonio, the Air Force is testing a system that runs the same flight software in the T-7A Red Hawk and its ground simulators, allowing pilots on the ground and in the air to train together in real time.",
+      "date": "2026-12-30",
+      "link": "https://www.war.gov/News/News-Stories/Article/Article/4687460/t-7a-red-hawk-links-simulators-jets-with-shared-software/"
+    },
+    {
+      "sourceId": "dod",
       "title": "Modern Technology Supports Historic Horse Cavalry Detachment Mission",
       "summary": "Troopers assigned to the Army's 1st Cavalry Division Horse Cavalry Detachment are incorporating new technology to support maintenance, convoy navigation and horse care.",
       "date": "2026-12-29",
@@ -233,18 +247,11 @@
       "link": "https://www.war.gov/News/News-Stories/Article/Article/4686162/coast-guard-rescues-two-teenagers-from-disabled-vessel-in-ohio/"
     },
     {
-      "sourceId": "dod",
-      "title": "Trump: Precision Strike 'Successful' Against Cuban Drone Threat",
-      "summary": "A precision strike early this morning at the Port of Havana successfully destroyed the \"mother lode\" of targets related to Cuba's uncrewed weapons program, President Donald J. Trump said.",
-      "date": "2026-12-28",
-      "link": "https://www.war.gov/News/News-Stories/Article/Article/4686145/trump-precision-strike-successful-against-cuban-drone-threat/"
-    },
-    {
-      "sourceId": "dod",
-      "title": "New Strategy Positions Cyber as Tool for National Power",
-      "summary": "The War Department's 2026 Cyber Strategy calls for a bold transformation in how the department employs cyber power, said Katherine E. Sutton, assistant secretary of war for cyber policy.",
-      "date": "2026-12-24",
-      "link": "https://www.war.gov/News/News-Stories/Article/Article/4685805/new-strategy-positions-cyber-as-tool-for-national-power/"
+      "sourceId": "viasat",
+      "title": "Rocket Lab Ends 2026 With New Record of 26 Electron Launches",
+      "summary": "Rocket Lab launched its final Electron mission of 2026 on Dec. 27 in New Zealand, setting a new company record of 26 Electron launches in one year. The mission, named",
+      "date": "2026-12-30",
+      "link": "https://www.satellitetoday.com/launch/2026/12/30/rocket-lab-ends-2026-with-new-record-of-26-electron-launches/"
     },
     {
       "sourceId": "viasat",
@@ -275,46 +282,39 @@
       "link": "https://www.satellitetoday.com/finance/2026/12/22/seraphim-adds-nvidia-to-seraphim-new-space-index/"
     },
     {
-      "sourceId": "viasat",
-      "title": "Voyager to Deliver NASA Mission to Moon Base Under $160M Award",
-      "summary": "NASA awarded Voyager Technologies a $160 million contract on Dec. 21 to deliver a lunar demonstration to the Moon Base in a mission planned for 2029. In the mission, Voyager",
-      "date": "2026-12-22",
-      "link": "https://www.satellitetoday.com/government-military/2026/12/22/voyager-to-deliver-nasa-mission-to-moon-base-under-160m-award/"
+      "sourceId": "spacecom",
+      "title": "On this day in space! Dec. 30, 1930: US Army balloonist snaps 1st photo of the curvature of the Earth",
+      "summary": "On Dec. 30, 1930, the first-ever photo of the Earth's curvature was taken by a US Army Air Corps balloonist. Here's why it mattered.",
+      "date": "2026-12-30",
+      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-30-2026"
     },
     {
       "sourceId": "spacecom",
-      "title": "On this day in space! Dec. 29, 1777: Captain James Cook observes an annular solar eclipse while searching for the Northwest Passage",
-      "summary": "On Dec. 29, 1777, Captain James Cook observed an annular solar eclipse, also known as a ring of fire in the sky. Here's why it mattered.",
-      "date": "2026-12-29",
-      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-29-2026"
+      "title": "Home of human spaceflight... from space | Space photo of the day for Dec. 30, 2026",
+      "summary": "Houston, Texas, home of the U.S. human spaceflight program and Mission Control, is seen in a photo taken during a Dec. 27, 2026 spacewalk outside of the International Space Station.",
+      "date": "2026-12-30",
+      "link": "https://www.space.com/space-exploration/international-space-station/home-of-human-spaceflight-from-space-space-photo-of-the-day-for-dec-30-2026"
     },
     {
       "sourceId": "spacecom",
-      "title": "Birds of a different feather | Space photo of the day for Dec. 29, 2026",
-      "summary": "An osprey rests in the grass as NASA's Artemis III SLS (Space Launch System) \"short stack\" rocket rolls out to Kennedy Space Center's Launch Pad 39B in Florida on Dec. 28, 2026.",
-      "date": "2026-12-29",
-      "link": "https://www.space.com/space-exploration/artemis/birds-of-a-different-feather-space-photo-of-the-day-for-dec-29-2026"
+      "title": "Best spaceflight photos of 2026: 12 unforgettable moments from Artemis II to Mars and beyond",
+      "summary": "As these 12 photos show, 2026 was a year of historic firsts, ambitious rocket demonstrations and breathtaking views of our planet and the worlds beyond.",
+      "date": "2026-12-30",
+      "link": "https://www.space.com/space-exploration/launches-spacecraft/best-spaceflight-photos-of-2026-12-unforgettable-moments-from-artemis-ii-to-mars-and-beyond"
     },
     {
       "sourceId": "spacecom",
-      "title": "The 10 best sci-fi TV shows of 2026: Star Trek, Fallout, For All Mankind & more",
-      "summary": "Blast into the new year with our roundup of 2026's science fiction favorites and see who heads the list!",
-      "date": "2026-12-29",
-      "link": "https://www.space.com/entertainment/space-movies-shows/the-10-best-sci-fi-tv-shows-of-2026-star-trek-fallout-for-all-mankind-and-more"
+      "title": "Netflix unwraps a brutal battle for Earth in ‘3 Body Problem’ season 2 trailer (video)",
+      "summary": "“They’re afraid of what we’re doing, which means we’re doing something right.”",
+      "date": "2026-12-30",
+      "link": "https://www.space.com/entertainment/space-movies-shows/netflix-unwraps-a-brutal-battle-for-earth-in-3-body-problem-season-2-trailer-video"
     },
     {
       "sourceId": "spacecom",
-      "title": "What has SpaceX become? How Elon Musk's company changed in a transformative 2026",
-      "summary": "In 2026, SpaceX caught both stages of its Starship megarocket, went public and made more money from AI than from rockets and satellites.",
-      "date": "2026-12-29",
-      "link": "https://www.space.com/space-exploration/launches-spacecraft/what-has-spacex-become-how-elon-musks-company-changed-in-a-transformative-2026"
-    },
-    {
-      "sourceId": "spacecom",
-      "title": "The top 10 astronomical discoveries of 2026",
-      "summary": "From giant celestial surveys to myriad new exoplanets, and titanic galaxy mergers to cosmic explosions billions of light years away, 2026 had it all.",
-      "date": "2026-12-29",
-      "link": "https://www.space.com/astronomy/the-top-10-astronomical-discoveries-of-2026"
+      "title": "Best space and sci-fi games of 2026: Halo, Star Trek, Star Wars and more",
+      "summary": "Check ignition and prepare for blast-off as we launch into our ranking of the best sci-fi and space video games of 2026.",
+      "date": "2026-12-30",
+      "link": "https://www.space.com/entertainment/space-games/best-space-and-sci-fi-games-of-2026-halo-star-trek-star-wars-and-more"
     },
     {
       "sourceId": "rspace",
@@ -423,38 +423,38 @@
     },
     {
       "sourceId": "nasa",
-      "title": "Dramatic, Colorful Scene in Orion A",
-      "summary": "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star formation.",
-      "date": "2026-12-29",
-      "link": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/"
+      "title": "2026 NASA Engineering & Safety Center Honor Awards",
+      "summary": "NESC Leadership Award Janelle L. Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making. Susana P.",
+      "date": "2026-12-30",
+      "link": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/"
     },
     {
       "sourceId": "nasa",
-      "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
-      "summary": "APOD Science APOD APOD: 2026 December 29 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
-      "date": "2026-12-29",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/"
+      "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+      "summary": "Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versions of commercial human landing…",
+      "date": "2026-12-30",
+      "link": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/"
     },
     {
       "sourceId": "nasa",
-      "title": "Counting Down to 2027: Three",
-      "summary": "The edge of Iceland’s Vatnajökull ice cap curves like the number “3” beside lava that erupted in 2014 and 2015.",
-      "date": "2026-12-29",
-      "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/"
+      "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
+      "summary": "For more information, contact Kamili J. Shaw, Langley Research Center, kamili.j.shaw@nasa.gov. Download PDF here Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in elevated oxygen environments anticipated for future lunar and…",
+      "date": "2026-12-30",
+      "link": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/"
     },
     {
       "sourceId": "nasa",
-      "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
-      "summary": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration.",
-      "date": "2026-12-28",
-      "link": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/"
+      "title": "Snowy Chicago",
+      "summary": "A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this Dec. 16, 2026, photograph taken from the International Space Station as it orbited 259 miles above Earth.",
+      "date": "2026-12-30",
+      "link": "https://www.nasa.gov/image-article/snowy-chicago/"
     },
     {
       "sourceId": "nasa",
-      "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
-      "summary": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
-      "date": "2026-12-28",
-      "link": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/"
+      "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
+      "summary": "APOD Science APOD APOD: 2026 December 30 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+      "date": "2026-12-30",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/"
     }
   ]
 }
