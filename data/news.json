@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T23:43:14.886Z",
+  "updated": "2026-12-31T20:27:22.735Z",
   "articles": [
     {
       "sourceId": "spacenews",
@@ -178,6 +178,13 @@
     },
     {
       "sourceId": "ussf",
+      "title": "Space Force Year in Photos",
+      "summary": "The Space Force Year in Photos showcases the men and women of the U.S. Space Force participating in activities and operations necessary to develop and protect U.S. interests in space.",
+      "date": "2026-12-31",
+      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4685011/space-force-year-in-photos/"
+    },
+    {
+      "sourceId": "ussf",
       "title": "Space Force expands flexible career pathways for Guardians",
       "summary": "The effort advances a modern talent management model that encourages continued service through varying life and career trajectories.<br/> <img src='https://media.defense.gov/2026/Dec/21/2004048951/300/300/0/261208-F-YT028-1095.JPG' alt='U.S. Air Force Col.",
       "date": "2026-12-21",
@@ -205,11 +212,18 @@
       "link": "https://www.spaceforce.mil/News/Article-Display/Article/4674471/inaugural-guardian-week-strengthens-ties-across-a-growing-space-force/"
     },
     {
-      "sourceId": "ussf",
-      "title": "CMSSF highlights Guardian integration across joint, allied, industry partners at Spacepower 2026",
-      "summary": "During his keynote address at Spacepower Conference 2026, CMSSF Bentivegna emphasized the operational impact of embedding Guardians across the joint force, international coalitions and commercial industry.<br/> <img…",
-      "date": "2026-12-13",
-      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4674448/cmssf-highlights-guardian-integration-across-joint-allied-industry-partners-at/"
+      "sourceId": "dod",
+      "title": "Marine Transport Squadron Conducts Cold-Weather Training With Canadian Partners",
+      "summary": "U.S. Marines trained with Canadian forces in Ontario and Greenland, practicing aerial refueling and cargo delivery in subzero temperatures.",
+      "date": "2026-12-31",
+      "link": "https://www.war.gov/News/News-Stories/Article/Article/4687960/marine-transport-squadron-conducts-cold-weather-training-with-canadian-partners/"
+    },
+    {
+      "sourceId": "dod",
+      "title": "Military Police Hone Emergency Response Tactics in Germany",
+      "summary": "More than two dozen military police earned their annual, national emergency response certifications following an intensive five-day joint training exercise alongside civilian emergency personnel in Germany.",
+      "date": "2026-12-31",
+      "link": "https://www.war.gov/News/News-Stories/Article/Article/4687900/military-police-hone-emergency-response-tactics-in-germany/"
     },
     {
       "sourceId": "dod",
@@ -233,18 +247,32 @@
       "link": "https://www.war.gov/News/News-Stories/Article/Article/4686845/modern-technology-supports-historic-horse-cavalry-detachment-mission/"
     },
     {
-      "sourceId": "dod",
-      "title": "Deployed Maintainers Complete Expeditionary Refueling Boom Replacement",
-      "summary": "Air Forces maintainers replaced a KC-46 Pegasus refueling boom in about 30 hours, a first in the U.S. Central Command area of responsibility. The repair saved more than $400,000 and avoided more than 500 hours of aircraft downtime.",
-      "date": "2026-12-29",
-      "link": "https://www.war.gov/News/News-Stories/Article/Article/4686763/deployed-maintainers-complete-expeditionary-refueling-boom-replacement/"
+      "sourceId": "viasat",
+      "title": "Trump’s National Space Security Strategy Aims to Lead the World in Space Domain",
+      "summary": "The White House’s National Space Security Strategy (NSSS) under President Trump’s Executive Order 14369, released in late December, argues for continued U.S. supremacy in space. The report, issued Dec. 29,",
+      "date": "2026-12-31",
+      "link": "https://www.satellitetoday.com/government-military/2026/12/31/trumps-national-space-security-strategy-aims-to-lead-the-world-in-space-domain/"
     },
     {
-      "sourceId": "dod",
-      "title": "Coast Guard Rescues Two Teenagers From Disabled Vessel in Ohio",
-      "summary": "A Coast Guard helicopter crew hoisted two teenagers from a disabled vessel in Ohio's Sandusky Bay and flew them to Port Clinton for medical evacuation. No injuries were reported.",
-      "date": "2026-12-28",
-      "link": "https://www.war.gov/News/News-Stories/Article/Article/4686162/coast-guard-rescues-two-teenagers-from-disabled-vessel-in-ohio/"
+      "sourceId": "viasat",
+      "title": "FCC Approves Starcloud’s Data Center in Space Constellation of 88,000 Satellites",
+      "summary": "The FCC has issued a second approval for a massive satellite constellation — approving Starcloud to launch 88,000 satellites to form an orbital data center constellation. It is the second",
+      "date": "2026-12-31",
+      "link": "https://www.satellitetoday.com/connectivity/2026/12/31/fcc-approves-starclouds-data-center-in-space-constellation-of-88000-satellites/"
+    },
+    {
+      "sourceId": "viasat",
+      "title": "SpaceX Files for 605-Satellite Lunarlink Constellation Around the Moon",
+      "summary": "SpaceX has filed with the FCC for permission to launch a more than 600-satellite constellation for lunar communications called Lunarlink. The Dec. 28 FCC filing details plans for a high-capacity",
+      "date": "2026-12-31",
+      "link": "https://www.satellitetoday.com/connectivity/2026/12/31/spacex-files-for-605-satellite-lunarlink-constellation-around-the-moon/"
+    },
+    {
+      "sourceId": "viasat",
+      "title": "Japan’s All Nippon Airways to Adopt SES and Starlink IFC",
+      "summary": "Japanese airline All Nippon Airways (ANA) will adopt in-flight connectivity from both SES and SpaceX as it expands Wi-Fi access across its fleet. ANA will equip its core international and",
+      "date": "2026-12-31",
+      "link": "https://www.satellitetoday.com/mobility/2026/12/31/japans-all-nippon-airways-to-adopt-ses-and-starlink-ifc/"
     },
     {
       "sourceId": "viasat",
@@ -254,67 +282,39 @@
       "link": "https://www.satellitetoday.com/launch/2026/12/30/rocket-lab-ends-2026-with-new-record-of-26-electron-launches/"
     },
     {
-      "sourceId": "viasat",
-      "title": "Erin Carper Appointed as First Space Force Portfolio Acquisition Executive for SATCOM and PNT",
-      "summary": "Space Systems Command announced the appointment of Erin Carper to the Senior Executive Service during a promotion ceremony at Los Angeles Air Force Base on Dec. 3, following her appointment",
-      "date": "2026-12-23",
-      "link": "https://www.satellitetoday.com/government-military/2026/12/23/erin-carper-appointed-as-first-space-force-portfolio-acquisition-executive-for-satcom-and-pnt/"
-    },
-    {
-      "sourceId": "viasat",
-      "title": "Rocket Lab Launches LOXSAT Mission for NASA",
-      "summary": "Rocket Lab launched the LOXSAT mission for NASA on Dec. 23 — a mission that uses Rocket Lab’s Photon spacecraft. The LOXSAT mission stands for Liquid Oxygen Flight Demonstration. It",
-      "date": "2026-12-23",
-      "link": "https://www.satellitetoday.com/launch/2026/12/23/rocket-lab-launches-loxsat-mission-for-nasa/"
-    },
-    {
-      "sourceId": "viasat",
-      "title": "SpaceX Confirms It Slowed Ukraine’s Starlink Access",
-      "summary": "SpaceX confirmed it lowered speeds for Starlink service in Ukraine, in a statement released Dec. 23, more than two months after the disruptions began. SpaceX stated it made the restrictions",
-      "date": "2026-12-23",
-      "link": "https://www.satellitetoday.com/government-military/2026/12/23/spacex-confirms-it-slowed-ukraines-starlink-access/"
-    },
-    {
-      "sourceId": "viasat",
-      "title": "Seraphim Adds Nvidia to Seraphim New Space Index",
-      "summary": "Seraphim Space added Nvidia to its New Space Index during its annual reconstitution of the index, calling it an indication of the “the convergence of artificial intelligence and orbital infrastructure.”",
-      "date": "2026-12-22",
-      "link": "https://www.satellitetoday.com/finance/2026/12/22/seraphim-adds-nvidia-to-seraphim-new-space-index/"
+      "sourceId": "spacecom",
+      "title": "NASA's OSIRIS-APEX probe used Earth as a stand-in to practice hunting for habitable planets",
+      "summary": "NASA's OSIRIS-APEX studied Earth as if it were a distant exoplanet, using sunlight glinting off the oceans to help scientists search for habitable worlds.",
+      "date": "2026-12-31",
+      "link": "https://www.space.com/astronomy/earth/nasas-osiris-apex-probe-used-earth-as-a-stand-in-to-practice-hunting-for-habitable-planets"
     },
     {
       "sourceId": "spacecom",
-      "title": "On this day in space! Dec. 30, 1930: US Army balloonist snaps 1st photo of the curvature of the Earth",
-      "summary": "On Dec. 30, 1930, the first-ever photo of the Earth's curvature was taken by a US Army Air Corps balloonist. Here's why it mattered.",
-      "date": "2026-12-30",
-      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-30-2026"
+      "title": "Party at the Artemis launch pad | Space photo of the day for Dec. 31, 2026",
+      "summary": "NASA's employees and their families came out to celebrate the Artemis team’s accomplishments in 2026 on Tuesday, Dec. 29 at the Kennedy Space Center Launch Complex 39B in Florida.",
+      "date": "2026-12-31",
+      "link": "https://www.space.com/space-exploration/artemis/party-at-the-artemis-launch-pad-space-photo-of-the-day-for-dec-31-2026"
     },
     {
       "sourceId": "spacecom",
-      "title": "Home of human spaceflight... from space | Space photo of the day for Dec. 30, 2026",
-      "summary": "Houston, Texas, home of the U.S. human spaceflight program and Mission Control, is seen in a photo taken during a Dec. 27, 2026 spacewalk outside of the International Space Station.",
-      "date": "2026-12-30",
-      "link": "https://www.space.com/space-exploration/international-space-station/home-of-human-spaceflight-from-space-space-photo-of-the-day-for-dec-30-2026"
+      "title": "On this day in space! Dec. 31, 2004: NASA's Cassini spacecraft flies by Saturn's walnut moon Iapetus",
+      "summary": "On Dec. 31, 2004, NASA's Cassini spacecraft flew by Iapetus, Saturn's third largest moon. Here's why the flyby mattered.",
+      "date": "2026-12-31",
+      "link": "https://www.space.com/space-exploration/on-this-day-in-space-december-31-2026"
     },
     {
       "sourceId": "spacecom",
-      "title": "Best spaceflight photos of 2026: 12 unforgettable moments from Artemis II to Mars and beyond",
-      "summary": "As these 12 photos show, 2026 was a year of historic firsts, ambitious rocket demonstrations and breathtaking views of our planet and the worlds beyond.",
-      "date": "2026-12-30",
-      "link": "https://www.space.com/space-exploration/launches-spacecraft/best-spaceflight-photos-of-2026-12-unforgettable-moments-from-artemis-ii-to-mars-and-beyond"
+      "title": "15 must-see skywatching events in 2027, from supermoons to the 'eclipse of the century'",
+      "summary": "Two solar eclipses, a brilliant Mars and Jupiter, two supermoons and meteor showers under dark skies will make 2027 an exceptional year for skywatchers. Here are the dates you need to know.",
+      "date": "2026-12-31",
+      "link": "https://www.space.com/stargazing/15-must-see-skywatching-events-in-2027-from-supermoons-to-the-eclipse-of-the-century"
     },
     {
       "sourceId": "spacecom",
-      "title": "Netflix unwraps a brutal battle for Earth in ‘3 Body Problem’ season 2 trailer (video)",
-      "summary": "“They’re afraid of what we’re doing, which means we’re doing something right.”",
-      "date": "2026-12-30",
-      "link": "https://www.space.com/entertainment/space-movies-shows/netflix-unwraps-a-brutal-battle-for-earth-in-3-body-problem-season-2-trailer-video"
-    },
-    {
-      "sourceId": "spacecom",
-      "title": "Best space and sci-fi games of 2026: Halo, Star Trek, Star Wars and more",
-      "summary": "Check ignition and prepare for blast-off as we launch into our ranking of the best sci-fi and space video games of 2026.",
-      "date": "2026-12-30",
-      "link": "https://www.space.com/entertainment/space-games/best-space-and-sci-fi-games-of-2026-halo-star-trek-star-wars-and-more"
+      "title": "Travel through cosmic time with the best astronomy images of 2026",
+      "summary": "Let's take a cosmic walk down memory lane.",
+      "date": "2026-12-31",
+      "link": "https://www.space.com/astronomy/travel-through-cosmic-time-with-the-best-astronomy-images-of-2026"
     },
     {
       "sourceId": "rspace",
@@ -423,38 +423,38 @@
     },
     {
       "sourceId": "nasa",
+      "title": "What’s Up: January 2027 Skywatching Tips from NASA",
+      "summary": "A Supermoon, a Meteor Shower, and a Comet Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon. Then, look for comet Encke!",
+      "date": "2026-12-31",
+      "link": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/"
+    },
+    {
+      "sourceId": "nasa",
+      "title": "Artemis III SLS Short Stack Rolls Out",
+      "summary": "NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec. 28, 2026, photo in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B at NASA’s Kennedy Space Center in Florida.",
+      "date": "2026-12-31",
+      "link": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/"
+    },
+    {
+      "sourceId": "nasa",
+      "title": "APOD: 2026 December 31 – A Year of Launches",
+      "summary": "APOD Science APOD APOD: 2026 December 31 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+      "date": "2026-12-31",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/"
+    },
+    {
+      "sourceId": "nasa",
+      "title": "Counting Down to 2027: One",
+      "summary": "A long lenticular cloud over New Zealand’s South Island stretches into the shape of a “1.”",
+      "date": "2026-12-31",
+      "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/"
+    },
+    {
+      "sourceId": "nasa",
       "title": "2026 NASA Engineering & Safety Center Honor Awards",
       "summary": "NESC Leadership Award Janelle L. Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making. Susana P.",
       "date": "2026-12-30",
       "link": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/"
-    },
-    {
-      "sourceId": "nasa",
-      "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
-      "summary": "Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versions of commercial human landing…",
-      "date": "2026-12-30",
-      "link": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/"
-    },
-    {
-      "sourceId": "nasa",
-      "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
-      "summary": "For more information, contact Kamili J. Shaw, Langley Research Center, kamili.j.shaw@nasa.gov. Download PDF here Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in elevated oxygen environments anticipated for future lunar and…",
-      "date": "2026-12-30",
-      "link": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/"
-    },
-    {
-      "sourceId": "nasa",
-      "title": "Snowy Chicago",
-      "summary": "A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this Dec. 16, 2026, photograph taken from the International Space Station as it orbited 259 miles above Earth.",
-      "date": "2026-12-30",
-      "link": "https://www.nasa.gov/image-article/snowy-chicago/"
-    },
-    {
-      "sourceId": "nasa",
-      "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
-      "summary": "APOD Science APOD APOD: 2026 December 30 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
-      "date": "2026-12-30",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/"
     }
   ]
 }
